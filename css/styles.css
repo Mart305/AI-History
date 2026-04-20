@@ -690,3 +690,75 @@ html.theme-dark .theme-toggle__svg--moon {
     transition: none !important;
   }
 }
+
+@media print {
+  body {
+    background: #fff;
+    color: #000;
+    font-size: 11pt;
+    line-height: 1.5;
+  }
+
+  body::before,
+  body::after {
+    display: none !important;
+  }
+
+  .skip-link,
+  .read-progress,
+  .theme-toggle,
+  .chapter-rail,
+  .chapter-dock,
+  .to-top {
+    display: none !important;
+  }
+
+  .site-head {
+    padding-top: 1rem;
+    max-width: none;
+  }
+
+  .site-title {
+    color: #000;
+  }
+
+  .site-lede {
+    color: #333;
+  }
+
+  .timeline-layout {
+    display: block;
+    max-width: none;
+    padding: 0 0.5in 1in;
+  }
+
+  .chapter-stream {
+    max-width: none;
+  }
+
+  .chapter {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    box-shadow: none;
+    border: 1px solid #ccc;
+    background: #fff;
+    margin-bottom: 1.25rem;
+    padding: 1rem 0;
+  }
+
+  .chapter-title,
+  .chapter-kicker,
+  .pull,
+  .prose p {
+    color: #000;
+  }
+
+  .prose p {
+    orphans: 3;
+    widows: 3;
+  }
+
+  .pull {
+    border-left-color: #000;
+  }
+}

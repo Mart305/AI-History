@@ -38,6 +38,17 @@ git push -u origin main
 
 3. In the GitHub repo: **Settings → Pages → Build and deployment → Branch**: choose `main`, folder **`/` (root)**, save.
 4. After Pages builds, the site will be at `https://YOUR_USER.github.io/AI-History/` with `index.html`, `Readings/`, and assets together.
+5. Optional: in `index.html`, add `<meta property="og:url" content="https://YOUR_USER.github.io/AI-History/" />` so link previews resolve a canonical URL.
+
+## Push from a machine that already has commits
+
+```bash
+cd /path/to/AI-History
+git remote add origin https://github.com/YOUR_USER/AI-History.git
+git push -u origin main
+```
+
+If `origin` already exists, use `git push -u origin main` only.
 
 ## Layout
 
