@@ -1,0 +1,316 @@
+
+42 Earth
+from sight.”52 Addressing this energy-intensive infrastructure
+has become a major concern. Certainly, the industry has made
+significant efforts to make data centers more energy efficient
+and to increase their use of renewable energy. But already, the
+carbon footprint of the world’s computational infrastructure
+has matched that of the aviation industry at its height, and it
+is increasing at a faster rate.53 Estimates vary, with research-
+ers like Lotfi Belkhir and Ahmed Elmeligi estimating that the
+tech sector will contribute 14 percent of global greenhouse
+emissions by 2040, while a team in Sweden predicts that the
+electricity demands of data centers alone will increase about
+fifteenfold by 2030.54
+By looking closely at the computational capacity needed
+to build AI models, we can see how the desire for exponen-
+tial increases in speed and accuracy is coming at a high cost
+to the planet. The processing demands of training AI models,
+and thus their energy consumption, is still an emerging area of
+investigation. One of the early papers in this field came from
+AI researcher Emma Strubell and her team at the University
+of Massachusetts Amherst in 2019. With a focus on trying to
+understand the carbon footprint of natural language process-
+ing (NLP) models, they began to sketch out potential estimates
+by running AI models over hundreds of thousands of compu-
+tational hours.55 The initial numbers were striking. Strubell’s
+team found that running only a single NLP model produced
+more than 660,000 pounds of carbon dioxide emissions, the
+equivalent of five gas-powered cars over their total lifetime
+(including their manufacturing) or 125 round-trip flights from
+New York to Beijing.56
+Worse, the researchers noted that this modeling is, at
+minimum, a baseline optimistic estimate. It does not reflect
+the true commercial scale at which companies like Apple and
+Amazon operate, scraping internet-wide datasets and feeding
+Earth 43
+their own NLP models to make AI systems like Siri and Alexa
+sound more human. But the exact amount of energy consump-
+tion produced by the tech sector’s AI models is unknown; that
+information is kept as highly guarded corporate secrets. Here,
+too, the data economy is premised on maintaining environ-
+mental ignorance.
+In the AI field, it is standard practice to maximize com-
+putational cycles to improve performance, in accordance with
+a belief that bigger is better. As Rich Sutton of DeepMind de-
+scribes it: “Methods that leverage computation are ultimately
+the most effective, and by a large margin.”57 The computational
+technique of brute-force testing in AI training runs, or system-
+atically gathering more data and using more computational
+cycles until a better result is achieved, has driven a steep in-
+crease in energy consumption. OpenAI estimated that since
+2012, the amount of compute used to train a single AI model
+has increased by a factor of ten every year. That’s due to de-
+velopers “repeatedly finding ways to use more chips in paral-
+lel, and being willing to pay the economic cost of doing so.”58
+Thinking only in terms of economic cost narrows the view on
+the wider local and environmental price of burning computa-
+tion cycles as a way to create incremental efficiencies. The ten-
+dency toward “compute maximalism” has profound ecological
+impacts.
+Data centers are among the world’s largest consumers
+of electricity.59 Powering this multilevel machine requires
+grid electricity in the form of coal, gas, nuclear, or renewable
+energy. Some corporations are responding to growing alarm
+about the energy consumption of large-scale computation,
+with Apple and Google claiming to be carbon neutral (which
+means they offset their carbon emissions by purchasing cred-
+its) and Microsoft promising to become carbon negative by
+2030. But workers within the companies have pushed for re-
+44 Earth
+ductions in emissions across the board, rather than what they
+see as buying indulgences out of environmental guilt.60 More-
+over, Microsoft, Google, and Amazon all license their AI plat-
+forms, engineering workforces, and infrastructures to fossil
+fuel companies to help them locate and extract fuel from the
+ground, which further drives the industry most responsible for
+anthropogenic climate change.
+Beyond the United States, more clouds of carbon dioxide
+are rising. China’s data center industry draws 73 percent of its
+power from coal, emitting about 99 million tons of CO2 in
+2018.61 And electricity consumption from China’s data center
+infrastructure is expected to increase by two-thirds by 2023.62
+Greenpeace has raised the alarm about the colossal energy de-
+mands of China’s biggest technology companies, arguing that
+“China’s leading tech companies, including Alibaba, Tencent,
+and GDS, must dramatically scale up clean energy procure-
+ment and disclose energy use data.”63 But the lasting impacts
+of coal-fired power are everywhere, exceeding any national
+boundaries. The planetary nature of resource extraction and
+its consequences goes well beyond what the nation-state was
+designed to address.
+Water tells another story of computation’s true cost. The
+history of water use in the United States is full of battles and
+secret deals, and as with computation, the deals made over
+water are kept close. One of the biggest U.S. data centers be-
+longs to the National Security Agency (NSA) in Bluffdale, Utah.
+Open since late 2013, the Intelligence Community Comprehen-
+sive National Cybersecurity Initiative Data Center is impos-
+sible to visit directly. But by driving up through the adjacent
+suburbs, I found a cul-de-sac on a hill thick with sagebrush,
+and from there I was afforded a closer view of the sprawling
+1.2-million-square-foot facility. The site has a kind of symbolic
+power of the next era of government data capture, having been
+Earth 45
+featured in films like Citizenfour and pictured in thousands of
+news stories about the NSA. In person, though, it looks non-
+descript and prosaic, a giant storage container combined with
+a government office block.
+The struggle over water began even before the data cen-
+ter was officially open, given its location in drought-parched
+Utah.64 Local journalists wanted to confirm whether the esti-
+mated consumption of 1.7 million gallons of water per day was
+accurate, but the NSA initially refused to share usage data,
+redacted all details from public records, and claimed that its
+water use was a matter of national security. Antisurveillance
+activists created handbooks encouraging the end of material
+support of water and energy to surveillance, and they strate-
+gized that legal controls over water usage could help shut
+down the facility.65 But the city of Bluffdale had already made
+a multiyear deal with the NSA, in which the city would sell
+water at rates well below the average in return for the promise
+of economic growth the facility might bring to the region.66
+The geopolitics of water are now deeply combined with the
+mechanisms and politics of data centers, computation, and
+power—in every sense. From the dry hillside that overlooks
+the NSA’s data repository, all the contestation and obfuscation
+about water makes sense: this is a landscape with a limit, and
+water that is used to cool servers is being taken away from
+communities and habitats that rely on it to live.
+Just as the dirty work of the mining sector was far re-
+moved from the companies and city dwellers who profited
+most, so the majority of data centers are far removed from
+major population hubs, whether in the desert or in semi-
+industrial exurbs. This contributes to our sense of the cloud
+being out of sight and abstracted away, when in fact it is ma-
+terial, affecting the environment and climate in ways that are
+far from being fully recognized and accounted for. The cloud
+46 Earth
+is of the earth, and to keep it growing requires expanding re-
+sources and layers of logistics and transport that are in con-
+stant motion.
+The Logistical Layer
+So far, we have considered the material stuff of AI, from rare
+earth elements to energy. By grounding our analysis in the
+specific materialities of AI—the things, places, and people—
+we can better see how the parts are operating within broader
+systems of power. Take, for example, the global logistical ma-
+chines that move minerals, fuel, hardware, workers, and con-
+sumer AI devices around the planet.67 The dizzying spectacle
+of logistics and production displayed by companies like Ama-
+zon would not be possible without the development and wide-
+spread acceptance of a standardized metal object: the cargo
+container. Like submarine cables, cargo containers bind the
+industries of global communication, transport, and capital, a
+material exercise of what mathematicians call “optimal trans-
+port”—in this case, as an optimization of space and resources
+across the trade routes of the world.
+Standardized cargo containers (themselves built from
+the basic earth elements of carbon and iron forged as steel)
+enabled the explosion of the modern shipping industry, which
+in turn made it possible to envision and model the planet as
+a single massive factory. The cargo container is the single unit
+of value—like a piece of Lego—that can travel thousands of
+miles before meeting its final destination as a modular part of
+a greater system of delivery. In 2017, the capacity of container
+ships in seaborne trade reached nearly 250 million deadweight
+tons of cargo, dominated by giant shipping companies includ-
+ing Maersk of Denmark, the Mediterranean Shipping Com-
+pany of Switzerland, and France’s CMA CGM Group, each
+Earth 47
+owning hundreds of container vessels.68 For these commercial
+ventures, cargo shipping is a relatively cheap way to navigate
+the vascular system of the global factory, yet it disguises far
+larger external costs. Just as they tend to neglect the physical
+realities and costs of AI infrastructure, popular culture and
+media rarely cover the shipping industry. The author Rose
+George calls this condition “sea blindness.”69
+In recent years, shipping vessels produced 3.1 percent of
+yearly global carbon dioxide emissions, more than the total
+produced by Germany.70 In order to minimize their internal
+costs, most container shipping companies use low-grade fuel
+in enormous quantities, which leads to increased amounts of
+airborne sulfur and other toxic substances. One container ship
+is estimated to emit as much pollution as fifty million cars, and
+sixty thousand deaths every year are attributed indirectly to
+cargo- ship- industry pollution.71
+Even industry-friendly sources like the World Shipping
+Council admit that thousands of containers are lost each year,
+sinking to the ocean floor or drifting loose.72 Some carry toxic
+substances that leak into the oceans; others release thousands
+of yellow rubber ducks that wash ashore around the world over
+decades.73 Typically, workers spend almost six months at sea,
+often with long working shifts and without access to external
+communications.
+Here, too, the most severe costs of global logistics are
+borne by the Earth’s atmosphere, the oceanic ecosystem and
+low- paid workers. The corporate imaginaries of AI fail to de-
+pict the lasting costs and long histories of the materials needed
+to build computational infrastructures or the energy required
+to power them. The rapid growth of cloud-based computa-
+tion, portrayed as environmentally friendly, has paradoxically
+driven an expansion of the frontiers of resource extraction. It
+is only by factoring in these hidden costs, these wider collec-
+48 Earth
+tions of actors and systems, that we can understand what the
+shift toward increasing automation will mean. This requires
+working against the grain of how the technological imaginary
+usually works, which is completely untethered from earthly
+matters. Like running an image search of “AI,” which returns
+dozens of pictures of glowing brains and blue-tinted binary
+code floating in space, there is a powerful resistance to engag-
+ing with the materialities of these technologies. Instead, we
+begin with the earth, with extraction, and with the histories of
+industrial power and then consider how these patterns are re-
+peated in systems of labor and data.
+AI as Megamachine
+In the late 1960s, the historian and philosopher of technology
+Lewis Mumford developed the concept of the megamachine to
+illustrate how all systems, no matter how immense, consist of
+the work of many individual human actors.74 For Mumford,
+the Manhattan Project was the defining modern megama-
+chine whose intricacies were kept not only from the public but
+even from the thousands of people who worked on it at dis-
+crete, secured sites across the United States. A total of 130,000
+workers operated in complete secrecy under the direction of
+the military, developing a weapon that would kill (by conser-
+vative estimates) 237,000 people when it hit Hiroshima and
+Nagasaki in 1945. The atomic bomb depended on a complex,
+secret chain of supply, logistics, and human labor.
+Artificial intelligence is another kind of megamachine,
+a set of technological approaches that depend on industrial
+infrastructures, supply chains, and human labor that stretch
+around the globe but are kept opaque. We have seen how AI
+is much more than databases and algorithms, machine learn-
+Earth 49
+ing models and linear algebra. It is metamorphic: relying on
+manufacturing, transportation, and physical work; data cen-
+ters and the undersea cables that trace lines between the con-
+tinents; personal devices and their raw components; trans-
+mission signals passing through the air; datasets produced
+by scraping the internet; and continual computational cycles.
+These all come at a cost.
+We have looked at the relations between cities and mines,
+companies and supply chains, and the topographies of extrac-
+tion that connect them. The fundamentally intertwined nature
+of production, manufacturing, and logistics reminds us that
+the mines that drive AI are everywhere: not only sited in dis-
+crete locations but diffuse and scattered across the geography
+of the earth, in what Mazen Labban has called the “planetary
+mine.”75 This is not to deny the many specific locations where
+technologically driven mining is taking place. Rather, Labban
+observes that the planetary mine expands and reconstitutes
+extraction into novel arrangements, extending the practices
+of mines into new spaces and interactions around the world.
+Finding fresh methods for understanding the deep ma-
+terial and human roots of AI systems is vital at this moment
+in history, when the impacts of anthropogenic climate change
+are already well under way. But that’s easier said than done. In
+part, that’s because many industries that make up the AI sys-
+tem chain conceal the ongoing costs of what they do. Further-
+more, the scale required to build artificial intelligence systems
+is too complex, too obscured by intellectual property law, and
+too mired in logistical and technical complexity for us to see
+into it all. But the aim here is not to try and make these com-
+plex assemblages transparent: rather than trying to see inside
+them, we will be connecting across multiple systems to under-
+stand how they work in relation to each other.76 Thus, our path
+50 Earth
+will follow the stories about the environmental and labor costs
+of AI and place them in context with the practices of extrac-
+tion and classification braided throughout everyday life. It
+is by thinking about these issues together that we can work
+toward greater justice.
+I make one more trip to Silver Peak. Before I reach the
+town, I pull the van over to the side of the road to read a
+weather-beaten sign. It’s Nevada Historical Marker 174, dedi-
+cated to the creation and destruction of a small town called
+Blair. In 1906, the Pittsburgh Silver Peak Gold Mining Com-
+pany bought up the mines in the area. Anticipating a boom,
+land speculators purchased all of the available plots near Silver
+Peak along with its water rights, driving prices to record artifi-
+cial highs. So the mining company surveyed a couple of miles
+north and declared it the site for a new town: Blair. They built
+a hundred-stamp cyanide mill for leach mining, the biggest in
+the state, and laid the Silver Peak railroad that ran from Blair
+The ruins at Blair. Photograph by Kate Crawford
+Earth 51
+Junction to the Tonopah and Goldfield main line. Briefly, the
+town thrived. Many hundreds of people came from all over
+for the jobs, despite the harsh working conditions. But with so
+much mining activity, the cyanide began to poison the ground,
+and the gold and silver seams began to falter and dry up. By
+1918, Blair was all but deserted. It was all over within twelve
+years. The ruins are marked on a local map—just a forty-five-
+minute walk away.
+It’s a blazing hot day in the desert. The only sounds are
+the metallic reverberations of cicadas and the rumble of an
+occasional passenger jet. I decide to start up the hill. By the
+time I reach the collection of stone buildings at the top of the
+long dirt road, I’m exhausted from the heat. I take shelter in-
+side the collapsed remains of what was once a gold miner’s
+house. Not much is left: some broken crockery, shards of glass
+bottles, a few rusted tins. Back in Blair’s lively years, multiple
+saloons thrived nearby and a two-story hotel welcomed visi-
+tors. Now it’s a cluster of broken foundations.
+Through the space where a window used to be, the view
+stretches all the way down the valley. I’m struck by the real-
+ization that Silver Peak will also be a ghost town soon. The
+current draw on the lithium mine is aggressive in response to
+the high demand, and no one knows how long it will last. The
+most optimistic estimate is forty years, but the end may come
+much sooner. Then the lithium pools under the Clayton Val-
+ley will be exsanguinated—extracted for batteries that are des-
+tined for landfill. And Silver Peak will return to its previous
+life as an empty and quiet place, on the edge of an ancient salt
+lake, now drained.

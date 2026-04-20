@@ -1,0 +1,819 @@
+Why Computers Must Have Bodies in Order to Be Intelligent
+Author(s): Hubert L. Dreyfus
+Source:
+The Review of Metaphysics , Sep., 1967, Vol. 21, No. 1 (Sep., 1967), pp. 13-32
+Published by: Philosophy Education Society Inc.
+Stable URL: https://www.jstor.org/stable/20124494
+JSTOR is a not-for-profit service that helps scholars, researchers, and students discover, use, and build upon a wide
+range of content in a trusted digital archive. We use information technology and tools to increase productivity and
+facilitate new forms of scholarship. For more information about JSTOR, please contact support@jstor.org.
+Your use of the JSTOR archive indicates your acceptance of the Terms & Conditions of Use, available at
+https://about.jstor.org/terms
+Philosophy Education Society Inc. is collaborating with JSTOR to digitize, preserve and extend
+access to
+The Review of Metaphysics
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+WHY COMPUTERS MUST HAVE BODIES
+IN ORDER TO BE INTELLIGENT *
+HUBERT L. DREYFUS
+I
+In September 1957, Herbert Simon, a pioneer in cognitive simula
+tion, predicted that within ten years, i.e., by now, a computer
+would be world chess champion and would prove an important
+mathematical theorem. This prediction was based on Simon's
+early initial success in writing a program that could play legal chess
+and one able to prove simple theorems in logic and geometry.
+But the early successes turned out to be based on the solution of
+problems that were simple for machines, and further progress
+turned out to be more and more difficult, until recently it has begun
+to be obvious to interested observers, and even to some workers
+in the field, that the original optimism of Simon and company
+was unfounded.
+Similarly unfulfilled predictions have been made in the areas
+of pattern recognition and problem solving. But philosophers
+have other interests than to be the conscience of a technical field
+which has been lax in critically evaluating its failures. What
+should interest us is the philosophical significance of these unex
+pected difficulties: What underlying philosophical assumptions
+lead workers in artificial intelligence (AI) to interpret their ap
+parent failures as only temporary setbacks, and their modest suc
+cesses as justifying unbounded optimism? Can these assumptions
+be justified? If not, the stagnation of work in AI would cease to be
+surprising and, moreover, would give us new reasons to question
+the validity of the assumptions on which such work is based.
+* Copyright 1967 by Hubert L. Dreyfus. A more detailed analysis of
+the problems discussed in this article, as well as those in the fields of game
+playing and language translation, can be found in the author's paper,
+Alchemy and Artificial Intelligence, RAND paper, P 3244.
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+14 HUBERT L. DREYFUS
+AH AI work is done on digital computers because they are
+the only all-purpose information processing devices which we
+know how to design or even conceive of at present. All informa
+tion with which these computers operate must be represented in
+terms of binary digits, i.e., in terms of a series of yes's and no's,
+of switches being open or closed. The machine must operate on
+finite strings of these determinate elements as a series of objects
+related to each other only by rules. Thus, psychologically, the
+computer is a model of the mind as conceived of by associationists
+(for the elements) and intellectualists (for the rules). Both
+associationists and intellectualists share the traditional conception
+of thinking as data processing?a third person process in which the
+involvement of the "processor" plays no essential part. Moreover,
+since all information fed into such machines must be in terms of
+bits, the belief that such machines can be made to behave intel
+ligently presupposes that all relevant information about the world
+must be expressible in an isolable, determinate way.
+Thus given digital computers, workers in AI are necessarily
+committed to two basic assumptions:
+1. An epistemological assumption that all intelligent behavior
+can be simulated by a device whose only mode of information pro
+cessing is that of a detached, disembodied, objective observer.
+2. The ontological assumption, related to logical atomism,
+that everything essential to intelligent behavior can in principle be
+understood in terms of a determinate set of independent elements.
+In brief, the belief in the possibility of AI, given present com
+puters, is the belief that all that is essential to human intelligence
+can be formalized. This formalist aim has dominated philosophy
+since Plato, who set the goal by limiting the real to the intelligible,
+and the intelligible to that which could be made fully explicit, so
+as to be grasped by any rational being. Leibniz pushed this posi
+tion one step further by conceiving of a universal logical language
+capable of expressing everything in explicit terms, which would
+permit thinking to achieve its goal of becoming pure manipulation
+of this formalism. Digital computers and information theory have
+given us the hardware and the conceptual tools to implement
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+WHY COMPUTERS MUST HAVE BODIES 15
+Leibniz's vision. We are now witnessing the last act wherein this
+conception of man as essentially rational, and rationality as essen
+tially calculation, will either triumph or else reveal its inherent
+inadequacies.
+It has already produced a certain irony. Computer technology
+has been most successful in simulating the so-called "higher"
+rational functions?those which were once supposed to be uniquely
+human. Computers can deal brilliantly with ideal languages and
+abstract logical relations. (Wang's program has proved 200 theo
+rems from Principia Mathematica in less than three minutes.) It
+turns out that it is the sort of intelligence which we share with
+animals, such as pattern recognition, that has resisted machine
+simulation.
+Simon, who has been only slightly daunted by the failures of
+the last ten years, now feels that "machines will be capable, within
+twenty years, of doing any work that a man can do,"1 although he
+admits: "Automation of a flexible central nervous system will be
+feasible long before automation of a comparatively flexible sensory,
+manipulative, or locomotive system."2 But what if the work
+of the central nervous system depends on the locomotive system,
+or to put it phenomenologically, what if the "higher," determinate,
+logical, and detached forms of intelligence are necessarily derived
+from and guided by global and involved "lower" forms? Then
+Simon's optimism, as well as the two assumptions underlying AI
+and traditional philosophy, would be unjustified. It is this existen
+tialist thesis which I shall attempt to explain and defend.
+Each of the two AI assumptions has been criticized by a dif
+ferent school of phenomenology. Thus, in criticizing the assump
+tion that everything essential to intelligent behavior can be under
+stood in terms of the combination of isolable determinate elements,
+I will be able to adapt arguments used by Husserl and Gurwitsch,
+who call themselves transcendental phenomenologists. These
+transcendental phenomenologists, however, as their name is meant
+to indicate, share the first assumption with the workers in AI:
+1 Herbert Simon, The Shape of Automation for Men and Management
+(New York, 1965), p. 96. (My italics.)
+3 Ibid., p. 40.
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+16 HUBERT L. DREYFUS
+They believe that everything can be understood from the point
+of view of a detached objective thinker. To claim that this assump
+tion, too, is unjustified is therefore to criticize not only the workers
+in AI but one branch of phenomenology as well. To do this I
+will have to adapt and extend the arguments of existential pheno
+menologists such as Heidegger and Merleau-Ponty, who concen
+trate their attention on the crucial role of human involvement in
+making intelligent human behavior possible. Thus I am really
+trying to do two things at once in this paper: to use the work of
+phenomenologists to criticize the underlying assumptions of work
+ers in AI, and to use this new challenge to the arguments of the
+phenomenologists to help settle the issue which divides them.
+II
+I shall consider two areas in which work in AI has not ful
+filled early expectations: pattern recognition and problem solving.
+In each, I will try to account for the failure by arguing that the
+task in question cannot be formalized, and by isolating the non
+formal form of information processing necessarily involved. Fi
+nally, I will try to show that the non-formalizable form of informa
+tion processing in question is possible onlv for embodied beings,
+where being embodied does not merely mean being able to move
+and to operate manipulators.
+1. Pattern recognition. Work in pattern recognition is
+characteristic of work in all areas of AI. Some striking successes
+have been achieved, but they are based on techniques which, for
+practical reasons, do not seem to be generalizable, and the impor
+tant problems for pattern recognition, such as how to recognize
+objects or speech sounds, have so far proved intractable.
+There are pattern recognition programs now in operation
+which can recognize letters and numbers printed in various type
+fonts, and programs which can be taught to recognize the hand
+writing of specific persons. These all operate by searching for
+certain topological features of the characters to be recognized, and
+checking these features against pre-set or learned "definitions" of
+each letter in terms of these traits. The trick is to find relevant
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+WHY COMPUTERS MUST HAVE BODIES 17
+features, i.e., those that remain generally invariant throughout
+variations of size and orientation, and other distortions. This
+approach has been surprisingly successful where recognition
+depends on a small number of specific traits. The number of
+traits that can be looked up in a reasonable amount of time is
+limited, however, and present programs have already reached this
+technological limit.
+The restricted applicability of such programs suggests that
+human pattern recognition may proceed in some other way, and,
+indeed, phenomenologists such as Gurwitsch, as well as gestalt
+psychologists, have pointed out that our recognition of ordinary
+spatial or temporal objects does not seem to operate by checking
+off a list of isolable, neutral, specific traits. For example, in
+recognizing a melody, the notes get the values they have by being
+recognized as part of the melody, rather than the melody's being
+built up out of independently recognized notes. Likewise, in the
+perception of objects there are no neutral traits. The same hazy
+layer which I would see as dust if I thought I was confronting a
+wax apple might appear as moisture if I thought I was seeing a
+fresh apple. The significance of the details and indeed their very
+look is determined by my perception of the whole.
+The recognition of spoken language offers the most striking
+demonstration of this global character of our experience. From
+time to time brash predictions have been made about mechanical
+secretaries into which (or at whom) one could speak, and whose
+programs would analyze the sounds into words and type out the
+results. In fact, no one knows how to begin to make such a versa
+tile device. Current work has shown that the same physical
+constellation of sound waves is heard as quite different phonemes,
+depending on the expected meaning. As Anthony Oettinger of the
+Harvard Computation Laboratory has put it in a paper to be
+published by Bell Laboratories:
+The essentially discrete and invariant nature of the phoneme, so
+evident to the linguist concerned with the phonemic analysis . . . has
+turned out to be most unexpectedly elusive in the absence of a human
+agent.
+This leads Oettinger to the very phenomenological conclusion :
+Perhaps ... in perception as well as in conscious scholarly analysis,
+the phoneme comes after the fact, namely, ... it is constructed, if at
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+18 HUBERT L. DREYFUS
+all, as a consequence of perception not as a step in the process of per
+ception itself.
+This would mean that the total meaning of a sentence (or a melody
+or a perceptual object) determines the value to be assigned to the
+elements.
+Oettinger goes on reluctantly to suggest these conclusions:
+It may well be that an understanding of the meaning of a sentence
+is a precondition for . . . the analysis of the sentence into phonemic
+components. The possibility is a frightening one to face. . . . Yet
+the school boy asked to parse a sentence proceeds neither like a machine
+nor like a generative grammar, at least there is no evidence that he
+does. On the contrary, the scant evidence there is, suggests that he
+works backwards, going from meaning to structure.
+The phenomenologist who is not committed to breaking down
+the pattern so that it can be recognized by a digital computer is less
+frightened, but no less fascinated by this problem. In fact, it lies
+at the basis of Husserl's whole theory of perception. For Husserl
+argued that, in recognizing an object, we give a global meaning
+?a noema?to an otherwise indeterminate but determinable sensu
+ous matter. We then proceed to make this open global meaning
+more determinate by exploring what Husserl called its inner
+horizon.
+This process can best be noticed when it is breaking down. If
+you reach for a glass of water and get milk by mistake, on taking
+a sip your first reaction is total disorientation. You don't taste
+water, but you don't taste milk either. You have a mouthful of
+what Husserl would call pure sensuous matter (hyletic data), and
+naturally you want to spit it out. Or, if you find the right noema
+fast enough, you may recover in time to recognize, i.e., organize
+the milk for what it is. Its other characteristics, whether it is fresh
+or sour, buttermilk or skimmed milk, will then fall into place.
+One might well wonder how it is possible to avoid looking for
+some neutral features to begin this process of recognition. In fact,
+such a description may seem so paradoxical as to make us try to
+explain the phenomenon away. But we must bear in mind that
+each new meaning is given in a context which is already organized,
+and on the basis of which we have certain expectations. It is also
+important that we sometimes do give the wrong meaning ; in these
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+WHY COMPUTERS MUST HAVE BODIES 19
+cases the data coming in makes no sense at all, and we have to try
+a new total hypothesis.
+It is hard to imagine how a computer, which must operate on
+completely determinate data according to strictly defined rules,
+could be programmed to use an underdetermined expectation of the
+whole in order to determine the elements of that whole. But
+workers in AI might answer that, even if people do use some sort of
+holistic approach based on context which no one now knows how
+to program, there is no reason in principle why some alternative
+approach could not be discovered which would do the same job.
+One could, for example, deal more efficiently with a large number
+of specific traits, or one could develop a sort of anticipation which
+on the basis of certain traits in the context would assign an object
+to a class defined in terms of a large number of traits, which would
+then serve as hypotheses. This answer however, ignores a unique
+feature of human pattern recognition: our ability to recognize
+family resemblances where, as Wittgenstein points out, two indi
+viduals recognized as belonging to the same family need have no
+exactly similar traits in common. We can nonetheless recognize
+such similarities by picking out a typical case and introducing inter
+mediate cases. This use of paradigms and context rather than
+class definitions allows our recognition of patterns to be open
+textured in a way which is impossible for any recognition based
+on a specific list of traits.
+Oettinger is justified in concluding his paper on a pessimistic
+note : " If indeed we have an ability to use a global context without
+recourse to formalization . . . then our optimistic discrete enumer
+ative approach is doomed. ..."
+But how, then, do human beings operate with wholes, the
+elements of which cannot exhaustively be specified? Husserl has
+no answer beyond the assertion that we do: that transcendental
+consciousness has the "wunderbar" capacity for giving meanings
+and thus making possible the perception, recognition, and explora
+tion of enduring objects. There is no way to criticize this view
+except to say that it is frustrating. It states a problem without
+proposing any solution. For further help we must turn to the
+existential phenomenologists, and in particular to Merleau-Ponty,
+who postulates that it is the body which confers the meanings
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+20 HUBERT L. DREYFUS
+discovered by Husserl. Being prepared to feel silk, for example,
+is to move or be prepared to move our hand in a certain way, and
+to have certain expectations. As in the case of the milk, if we have
+the wrong expectations we experience only confused sensations. It
+is easiest to become aware of the role of the body in taste and
+touch, but seeing, too, is a skill that has to be learned. Focusing,
+getting the right perspective, picking out certain details, all involve
+coordinated actions and anticipations. As Piaget remarks, "Per
+ceptual constancy seems to be the product of genuine actions,
+which consist of actual or potential movements of the glance or of
+the organs concerned. . . . "3
+Moreover, as Merleau-Ponty as pointed out, the body is able
+to respond as a whole to its environment. When the percipient
+acquires a skill, he
+. . . does not weld together individual movements and individual
+stimuli but acquires the power to respond with a certain type of solu
+tion to situations of a certain general form. The situations may differ
+widely from place to place, and the response movements may be
+entrusted sometimes to one operative organ, sometimes to another,
+both situations and responses in the various cases having in common
+not so much a partial identity of elements as a shared significance.4
+Thus, an anticipation of an object does not arouse a single response
+or specific set of responses but a flexible skill that can be brought
+to bear in an indefinite number of ways. I can feel silk with either
+hand or even with my feet. As already noted these anticipations
+need not be completely specific, but can become more specific in
+the course of examining the object. Thus we give a global meaning
+to our perceptual experience by bringing to it a set of inter
+dependent and underdetermined skills which experience gradually
+fills in and makes more determinate.
+A human perceiver, like a machine, needs feedback to find
+out if he has successfully recognized an object. But there is an
+important difference in the feedback involved. A machine can, at
+best, make a specific set of hypotheses and then find out if they
+have been confirmed or refuted by the data. The body allows a
+much more flexible criterion of what fulfills its expectations. It
+3 Cf. J. Piaget. Psychology of Intelligence (New York, 1966), p. 82.
+4 Maurice Merleau-Ponty. Phenomenology of Perception (London,
+1962), p. 142.
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+WHY COMPUTERS MUST HAVE BODIES 21
+need not check for specific characteristics or a specific range of
+characteristics, but simply for whether, on the basis of its expecta
+tions, it is coping with the object. Furthermore, coping need not
+be defined by any specific set of traits but rather by an ongoing
+mastery which Merleau-Ponty calls maximum prise. Thus, where
+as present programs call for a machine to recognize an object in
+order to manipulate it, a human being can manipulate an object
+in order to recognize it.
+To conclude: Pattern recognition is relatively easy for digital
+computers if there are a few specific traits which define the pattern,
+but complex pattern recognition has proved intractable using these
+methods. Transcendental phenomenologists have pointed out that
+human beings recognize complex patterns by projecting a some
+what indeterminate whole which is progressively filled in by anti
+cipated experiences. Existential phenomenologists have related
+this ability to our active, organically interconnected body, set to
+respond to its environment in terms of a continual sense of its
+own functioning. This embodied sort of information processing
+makes possible the open texture of pattern recognition which would
+seem to be impossible for a system with a finite set of states.
+2. Problem solving. Again, an early success: In 1957 Newell,
+Shaw, and Simon's Logic Theorist, using heuristically guided trial
+and-error, proved 38 out of 52 theorems from Principia Mathe
+matica. Two years later the pretentiously named General Problem
+Solver (GPS), using more sophisticated means/end analysis, solved
+the "cannibal and missionary" problem and other problems of
+similar complexity.
+In 1961, after comparing a machine trace with a protocol that
+matched the machine output to some extent, Newell and Simon
+jubilantly announced:
+Subsequent work has tended to confirm [our] initial hunch, and
+to demonstrate that heuristics, or rules of thumb, form the integral
+core of human problem-solving processes. As we begin to understand
+the nature of the heuristics that people use in thinking, the mystery
+begins to dissolve from such (heretofore) vaguely understood processes
+as "intuition" and "judgment."5
+5 H. A. Simon. Modeling Human Mental Processes, The RAND
+Corporation, P-2221 (Feb. 20, 1961), p. 12.
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+22 HUBERT L. DREYFUS
+But as we have seen in the case of pattern recognition, diffi
+culties have an annoying way of reasserting themselves. This time,
+the "mystery" of judgment reappears in terms of the organizational
+aspects of the problem-solving programs. In "Some Problems of
+Basic Organization in Problem-Solving Programs" (Decem
+ber 1962), Newell discusses some of the problems which arise in
+organizing the Chess Program, the Logic Theorist, and especially
+the GPS with a candor rare in the field, and admits, "Most of them
+are unsolved to some extent, either completely, or because the
+solutions that have been adopted are still unsatisfactory in one way
+or another." 6 No further progress in solving these basic problems
+has been reported.
+What is lacking is any way of organizing the problem so that
+one can see which operations are significant and which trivial.
+Wertheimer, in his classic work Productive Thinking, points out
+that the associationist account of problem solving excludes the
+most important aspect of problem-solving behavior, viz., a grasp
+of the essential structure of the problem, which he calls "insight."
+In this operation one breaks away from the surface structure and
+sees the basic problem?what Wertheimer calls the "deeper struc
+ture"?which enables one to organize the steps necessary for a
+solution.
+This gestaltist conception may seem antithetical to the opera
+tional concepts demanded in artificial intelligence, but in fact this
+restructuring is surreptitiously presupposed by the work of Newell,
+Shaw, and Simon themselves. In The Processes of Creative Think
+ing, they introduce "the heuristics of planning" to account for
+characteristics of the subject's protocol which are lacking in a
+simple means/end analysis.
+We have devised a program ... to describe the way some of our
+subjects handle logic problems, and perhaps the easiest way to show
+what is involved in planning is to describe the program. On a purely
+pragmatic basis, the twelve operators that are admitted in this system
+of logic can be put in two classes, which we shall call "essential" and
+"inessential" operators, respectively. Essential operators are those
+which, when applied to an expression, make "large" changes in its
+8 Allen Newell. Some Problems of Basic Organization in Problem
+Solving Programs, The RAND Corporation, RM 3283-PR, Dec. 1962, p. 4.
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+WHY COMPUTERS MUST HAVE BODIES 23
+appearance?change "P v P" to "P," for example. Inessential operators
+are those which make "small" changes?e.g., change "P v Q" to
+"QvP." As we have said, the distinction is purely pragmatic. Of
+the twelve operators in this calculus, we have classified eight as
+essential and four as inessential. . . J
+No comment is necessary. We need only note that the classification
+of operators into essential and inessential, the function Wertheimer
+calls "finding the deeper structure" or "insight," is not part of the
+program. It is introduced by the programmers before the so-called
+planning program begins.
+No one has even tried to suggest how a machine could perform
+this structuring operation or how it could be learned; in fact, it is
+itself one of the conditions for learning from past experience. The
+ability to distinguish the essential from the inessential seems to be
+a uniquely human form of information processing, one not amen
+able to the mechanical search techniques which may operate once
+this distinction has been made. It is precisely this function of intel
+ligence which resists further progress in the problem-solving field.
+The difficulty becomes even more acute if one wishes to deal
+with everyday problems rather than formal ones. With formal
+problems, planning is a matter of practical necessity; in the case
+of ill-defined problems, it is necessary in principle. Since there is
+no limit to the amount of data which may be relevant for solving
+an ill-defined problem, one cannot even in principle try all the per
+mutations of possibly relevant data in seeking a solution. In such
+cases one must not only determine which operations bring about
+essential transformations, but which facts from the total context
+are relevant.
+Even in a non-formal game like playing the horses?which is
+still much more systematic than the everyday ill-structured prob
+lems that Simon once predicted machines would be able to handle
+?an unlimited set of conditions becomes relevant. In placing a
+bet we can usually restrict ourselves to facts about the horse's age,
+jockey, and past performance. Perhaps, if restricted to these facts,
+the machine could do fairly well, possibly better than an average
+7 Allen Newell, J. C. Shaw, and H. A. Simon, The Processes of Creative
+Thinking, The RAND Corporation, P-1320 (Sept. 16, 1958), pp. 43-44.
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+24 HUBERT L. DREYFUS
+handicapper; but there are always other factors such as whether
+the horse is allergic to goldenrod or whether the jockey has just
+had a fight with the owner, which may in some cases be decisive.
+If the machine were to examine explicitly each possibly relevant
+factor as a determinate bit of information, in order to determine
+whether to consider or ignore it, it could never complete the calcu
+lations necessary to predict the outcome of a single race. If, on the
+other hand, the machine systematically excluded possibly relevant
+factors in order to complete its calculations, then it would some
+times be incapable of performing as well as an intelligent human.
+The difficulties of simple means/end analysis suggest that, in
+order for the machine to structure its own data in terms of signifi
+cance and relevance, it is not sufficient for it to have an objective
+goal and to measure its progress towards this pre-set end. We
+have seen that "pragmatic considerations" were necessary to struc
+ture the logic program before it could begin, and that the end must
+not only serve as a test of progress but must modify our evaluation
+of the steps which lead to it.8 But what sort of information pro
+cessing can this be ?
+This time we can get little help from the transcendental pheno
+menologists. Husserl speaks of the teleology of perception, and
+his eidetic reduction is supposed to distinguish the essential from
+the accidental features of concepts, but neither of these notions is
+further explained. Husserl even notes in the Cartesian Meditations
+that in the natural attitude man is interested in his environment
+and that this interest remains even after the phenomenological
+reduction, but this interest remains unexamined and plays no
+crucial role in Husserl's philosophy.
+It is with Heidegger that the notion of significance and rele
+vance comes to the fore. This is only natural, since Heidegger's
+whole analysis is a pragmatic one, based on his analysis of a human
+being's need for self-understanding. By identifying this interest
+with the essence of man (Dasein is care, i.e., interestedness), Hei
+8 Samuel's checker program does this, but only by examining all per
+mutations of evaluations of moves and checking these evaluations against
+the outcome of play in each case. This is a successful ad hoc strategy, but it
+is only possible where there is a small and clearly defined set of evaluations
+and of alternatives to be evaluated.
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+WHY COMPUTERS MUST HAVE BODIES 25
+degger converts Husserl's phenomenology from transcendental to
+existential, and at the same time gives a detailed account of the
+source of significance in human experience. Dasein's ultimate
+concern is not just to achieve some goal which is the end of a series;
+rather, interest in the goal is present at each moment and structures
+the whole of experience, so that each detail is seen as relevant or
+irrelevant to that end. (Gf. Heidegger's analysis of the in-order-to
+and the for-the-sake-of structure of action.)
+However, Heidegger's account of the basic human need to
+understand oneself is very abstract. It accounts for significance
+?berhaupt but not for any specific goal or significance. Perhaps
+by leaving the goal indeterminate Heidegger hopes to account for
+an important feature of pragmatic problem solving completely
+neglected by workers in AI : in creative problem solving we do not
+know what our goal is until we have achieved it. We do not have
+a list of determinate objective specifications which the solution
+must fulfill.
+Still, our needs are determinate enough to give things specific
+meanings for us, and many of our goals are quite explicit. To
+understand this we require a more concrete phenomenological
+analysis of needs. My colleague Samuel Todes has provided just
+such an analysis. According to Todes, it is not the abstract Heideg
+gerian need to understand being that motivates human activity and
+gives us our sense of the task at hand, in terms of which our
+experience is structured as significant or insignificant. Rather, it
+is our concrete bodily needs. These needs have a very special struc
+ture, however. When we experience a need we do not at first
+know what it is we need. We must search to discover what allays
+our restlessness or discomfort. This is not found by comparing
+various objects and activities with some objective, determinate
+criterion, but through what Todes calls our sense of gratification.
+This gratification is experienced as the discovery of what we needed
+all along, but it is a retroactive understanding and covers up the
+fact that we were unable to make our need determinate without
+first receiving that gratification. The original fulfillment of any
+need is, therefore, what Todes calls a creative discovery. Only such
+an analysis of human needs can both account for our ability to
+order our experience in terms of relevance and significance and at
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+26 HUBERT L. DREYFUS
+the same time allow determination of the goal of creative problem
+solving to remain part of the problem-solving task.
+To summarize: The work in problem-solving programs has
+shown that we must structure our problems into essential (neces
+sary, indispensable, most needed) operations and accidental opera
+tions, and select the relevant data. Only an analysis of the gestalt
+ing process by which human interests structure human experience
+can account for these abilities. The crucial role of interests in
+determining relevance and significance has been neglected both by
+AI workers, who have unknowingly smuggled in their own inter
+ests, and by the transcendental phenomenologists, who argue that
+we must constitute the embodied ego and its interests as objects in
+the field of disinterested experience.
+Interests and goals cannot be simulated on a digital machine
+whose only mode of existence is a series of determinate states and
+which, like a disinterested observer, has, at best, specific targets
+rather than needs. Without this human form of information pro
+cessing, no digital computer can cope with the indefinite number
+of possibly relevant facts in the everyday world, or solve ill-defined
+problems.
+3. Mechanical bodies. Since it turns out that pattern recogni
+tion is a bodily skill, and since accident/essence discrimination
+seems to be based on bodily needs, the question of whether artificial
+intelligence is possible boils down to the question of whether there
+can be an artificial embodied agent. I will take up this question in
+the remainder of this paper. Remember, however, that the ques
+tion is philosophically interesting only if we restrict ourselves to
+asking if one can make such a robot by using a digital computer
+and mechanical hardware. (I assume there is no reason why, in
+principle, one could not construct an artificial embodied agent if
+one used components sufficiently like those which make up a
+human being.)
+A project to build such a digitally controlled robot is currently
+underway at M.I.T., and it is philosophically interesting to con
+sider its progress and its underlying assumptions. The project
+director, Marvin Minsky, is modestly trying to make only a mechan
+ical shoulder, arm, and hand, co-ordinated with a TV eye, but
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+WHY COMPUTERS MUST HAVE BODIES 27
+his none-too-modest ambition is to make it use tools to construct
+things. The first simple task is to program the robot arm to pick
+up blocks. This has indeed been accomplished and represents the
+typical early success one has learned to expect in the field. The
+problem which remains is, as usual, that of generalizing the present
+successful techniques. To bring a simple arm over to pick up a
+block requires locating the block in objective space, locating the
+arm in the same space, and then bringing the two together. This
+is already quite a feat. At present, it takes the machine minutes
+just to pick up a block. A more flexible arm endowed with more
+degrees of freedom will involve calculations requiring even longer
+computations. If one adds to this the fact that, in the case of any
+skill which takes place in real time (such as playing ping pong),
+these calculations must be completed before the ball arrives, the
+outlook is not very promising.
+In the light of these difficulties, what encourages researchers
+to devote their research facilities to such a project? Simply the
+conviction that since we are, as Minsky puts it, "meat machines"
+and are able to play ping pong, there is no reason in principle or
+in practice why a metal machine cannot do likewise. But before
+jumping to such a conclusion, particularly when time and money
+are at stake, the robot makers ought first to examine their underly
+ing assumption that no essential difference exists between meat
+machines and metal machines, between being embodied and con
+trolling moveable manipulators. How do human beings play ping
+pong, or to make the matter simpler, how do human beings use
+tools ?
+Heidegger, Merleau-Ponty, and Michael Polanyi have each
+devoted a great deal of thought to this question. They each discuss
+the important way that our experience of a tool we are using differs
+from our experience of an object. A blind man who runs his hand
+along the stick he uses to grope his way will be aware of its
+objective characteristics. When he is using it, however, he is not
+aware of its objective traits nor of the pressure in the palm of his
+hand. Rather, the stick has become, like his body, a transparent
+access to objects. As Polanyi puts it:
+While we rely on a tool or a probe, these are not handled as external
+objects . . . they remain on our side . . . forming part of ourselves, the
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+28 HUBERT L. DREYFUS
+operating persons. We pour ourselves out into them and assimilate
+them as parts of our existence. We accept them existentially by
+dwelling in them.9
+In this way we are able to bring the probe into contact with an
+object in physical space without needing to be aware of the physical
+location of the probe. Merleau-Ponty notes that:
+The whole operation takes place in the domain of the phenomenal; it
+does not run through the objective world, and only the spectator, who
+lends his objective representation of the living body to the active
+subject, can believe that . . . the hand moves in objective space.10
+But, as Merleau-Ponty admits, this ability seems ''magical"
+from the point of view of science and, rather than have no explana
+tion of what people are able to do, the scientist quite justifiably
+embraces the assumption that people are unconsciously running
+with incredible speed through the enormous calculation which
+would be involved in programming a computer to perform a similar
+task. However implausible, this view gains persuasiveness from
+the absence of an alternative account.
+To make embodiment an acceptable alternative we will have
+to explain how one could perform physical tasks without in any
+way appealing to the principles of physics or geometry. Consider
+the act of randomly waving my hand in the air. I am not trying to
+place my objective hand at an objective point in space. To perform
+this waving I need not take into account the geometry, since I am
+not attempting any specific achievement. Now suppose that, in
+this random trashing about, I happen to touch something, and that
+this satisfies and thereby makes partially determinate a need, a need
+to cope with things. I can then repeat ivhatever I did?this time in
+order to touch something?without appealing to the laws necessary
+to describe it as a physical motion. I now have a way of bringing
+two objects together in objective space without appealing to any
+principle except: "Do that again." This is the way skills are built
+up.11 The important thing about skills is that, although science
+9 Michael Polanyi. Personal Knowledge (London, 1958), p. 59.
+10 Op. cit., p. 106.
+11 Skills do not involve tacit knowledge of the objective laws, if by
+"tacit" one means that one is following "hidden rules," as Polanyi puts
+it at one point in Personal Knowledge (p. 53). This appeal to hidden rules
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+WHY COMPUTERS MUST HAVE BODIES 29
+requires that the skilled performance be described according to
+rules, these rules need in no way be involved in producing the per
+formance.12
+weakens the whole discussion of tacit knowledge and seems to play right
+into the AI workers' hands, for it is just such rules which AI researchers
+assume we are unconsciously following.
+Polanyi does have an answer of his own to the AI claim. He holds
+that "in an important sense" we do know the rules, but claims that "one
+cannot deal with this as if it were unconscious knowledge, for the point is
+that it is a (more or less unconscious) knowledge with a bearing on an end,
+It is this quality of the subsidiary awareness, its functionally performing
+quality, that the machine cannot duplicate, because the machine operates
+throughout on one single level of awareness" (Personal communication).
+This is an interesting intermediate position, but one still wonders why,
+granted this second kind of awareness, Polanyi feels it necessary to assume
+that we know the rules in any sense at all.
+12 This same analysis would reveal the mistaken assumptions under
+lying early optimism about language translation, a project which has ended
+in failure. At first it seemed that all one needed in order to translate were
+a mechanical dictionary and the rules of grammar, but it gradually became
+clear that language is highly ambiguous and that a digital language translat
+ing program would have to be able to take an infinity of facts into account
+in a rulelike way, in order to disambiguate particular utterances. Cf. my
+paper, "Phenomenology and Artificial Intelligence," in Phenomenology in
+America, ed. by James Edie (Chicago, 1967).
+If human beings had to store and assess an infinity of facts in order to
+understand a language, they would have as much trouble as machines. The
+native speaker, however, is not aware of having resolved these multiple
+ambiguities any more than he is aware of having picked out complex
+patterns by their traits or of having gone through the calculations necessary
+to describe the way he brings his hand to a certain point in objective space.
+Perhaps language, too, is a skill which we acquire by verbally thrashing
+around. Wittgenstein makes this point when he notes, "In general we
+don't use language according to strict rules?it hasn't been taught us by
+means of strict rules either." If language is understood as a motor skill, we
+can then understand how we can assimilate language and dwell in it the
+way we assimilate an instrument. As Polanyi puts it, "To use language in
+speech, reading and writing, is to extend our bodily equipment and become
+intelligent human beings. We may say that when we learn to use lan
+guage, or a probe, or a tool, and thus make ourselves aware of these things
+as we are of our body, we int?riorise these things and make ourselves dwell
+in them." Again, because we are embodied, the rules necessary to give an
+objective analysis of our competence need in no way be involved in our
+performance.
+Such a view is not associationism. Our ability to use language in a
+situation, like our capacity to acquire some skills and not others, and the
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+30 HUBERT L. DREYFUS
+Human beings are further capable of remembering, refining,
+and reorganizing these somewhat indeterminate motor schemata.
+Piaget has amassed an enormous amount of evidence tracing this
+development and has come to a gestaltist conclusion:
+The specific nature of operations . . . depends ... on the fact that
+they never exist in a discontinuous state. ... A single operation could
+not be an operation because the peculiarity of operations is that they
+form systems. Here we may well protest vigorously against logical
+atomism ... a grievous hindrance to the psychology of thought.13
+As we have seen, an analysis of the essential role of bodily
+skills in intelligent behavior is of little interest to transcendental
+phenomenologists. Since the transcendental ego is supposed to
+be the condition of the possibility of all empirical facts, its function
+ing cannot itself be dependent on an empirical entity. Thus the AI
+researcher and the transcendental phenomenologist share the
+assumption that there is only one way to deal with information : it
+must be made an object for the processor. For the transcendental
+phenomenologist this assumption makes the organization of our
+intelligent behavior unintelligible. For the AI researcher it seems
+to justify the assumption that intelligent behavior can be produced
+only by running through the calculations necessary to describe the
+objective performance. But, as we have seen, being embodied
+creates a second possibility: an active, involved agent can build
+holistic character of those skills in which the total function organizes and
+structures the components, cannot be accounted for in terms of the random
+association of determinate elements any more than it can be analyzed in
+terms of their combination according to rules.
+13 Op. cit., p. 35. These motor schemata must have their muscular
+and neural basis, but there is no reason to suppose that these physical
+correlates are reducible to a series of determinate states. Both the global and
+underdetermined character of the motor schemata argue against this pos
+sibility. D. M. MacKay, the one theoretician of AI who claims that a robot's
+model of the external world must be stored as motor schemata, recognizes
+this point. He warns: ". . . We on the circuit side had better be very
+cautious before we insist that the kind of information processing that a
+brain does can be replicated in a realizable circuit. Some kind of 'wet'
+engineering may turn out to be inevitable" (D. M. MacKay, "A Mind's Eye
+View of the Brain," in Progress in Brain Research, 17: Cybernetics of the
+Nervous System, [Amsterdam, 1965], p. 16). So far, the only entity
+which can meet these specifications is the human body.
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+WHY COMPUTERS MUST HAVE BODIES 31
+up skills and assimilate instruments as extensions of his body.
+Thus, an embodied agent can dwell in the world in such a way as
+to avoid the infinite task of trying to formalize everything.
+Conclusion. The force of my argument, insofar as it is an
+impossibility argument, depends on the open texture of pattern
+recognition, the infinity of facts that may be relevant in problem
+solving, and the correlative flexibility of bodily skills. If experience
+really has this open character, then any specific human intelligent
+performance could indeed be simulated on a computer after the
+fact, but fully intelligent behavior would be impossible in principle
+for a digital machine. This does not mean that some limited sort
+of artificial intelligence is impossible or even impractical. It
+remains an open question to what extent human performance can
+be simulated after the fact by finding rules to describe that perform
+ance and then programming them.
+I have, however, shown several serious difficulties in current
+AI work which suggest that, whatever rulelike way of processing
+information may yet be found, present techniques are inadequate.
+To simulate the gestalt character of pattern recognition and prob
+lem solving on a digital machine would require, at the very least,
+the storage and easy accessing of vast amounts of data. Only in
+this way could the computer begin to simulate the use of past
+experience and present context to structure present experience, a
+process which seems to be necessary for any complex pattern
+recognition or problem-solving task.
+No such data-processing techniques exist at present and, once
+the traditional philosophical assumptions underlying work in AI
+have been called into question, there is no reason to suppose that
+such techniques will ever be powerful enough to cope with the
+amount of data involved.14 In fact, it would be more reasonable
+to suppose they will never be. The human world with its recogniz
+14 There is no reason to take any comfort from the fact that human
+beings perform these remarkable tasks, since the body is certainly not a
+digital computer and the latest work in neurophysiology has produced
+convincing evidence that the digital computer is not an adequate model
+of the brain.
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms
+32 HUBERT L DREYFUS
+able objects is organized by human beings using their embodied
+capacities, to satisfy their embodied needs. There is no reason to
+suppose that a world organized in terms of the body should be
+accessible by other means.
+Massachusetts Institute of Technology
+This content downloaded from
+108.239.241.20 on Fri, 27 Feb 2026 03:47:36 UTC
+All use subject to https://about.jstor.org/terms

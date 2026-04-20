@@ -1,0 +1,1062 @@
+We are still living out the history of 1492. . . . The possibilities that were
+overlooked and unseen 500 years ago must re-emerge as humanity’s project
+over the next 500 years.
+—Ashis Nandy, Merryl Wyn Davies, and Ziauddin Sardar1
+3
+IN SID MEIER’S STRATEGY VIDEO GAME Civilization IV: Colonization, you—the hu-
+man—can choose to play Spain, England, France, or the Netherlands in a
+battle to colonize the New World. The colonized, though, are represented
+by “nonplayer characters” controlled by the game’s algorithms. Your role
+is to oversee an expanding territory from an omniscient “God view” per-
+spective, allocating resources and squelching insurrections. Meanwhile,
+the only reason nonwhite people and their lands exist is to be conquered
+and used, making at least that aspect of the simulation seem authentically
+colonial. Rated E for “Everyone,” the game whitewashes the truly horren-
+dous aspects of colonialism: the slavery, the rape, the genocide.2 And per-
+haps because of this level of sanitization, the game-play quickly becomes
+boring and repetitive, falling into the established 4X pattern that charac-
+terizes strategy video games: explore, expand, exploit, and exterminate.
+It is not surprising that strategy video games, which are all about the
+expedient management of resources in the context of colonization, should
+follow this 4X model. But what of data colonialism? In this chapter, we use
+the framework of exploring, expanding, exploiting, and exterminating to
+conduct a transhistorical comparison of dispossession that will reveal con-
+tinuities between historical colonialism and today’s data colonialism. To
+truly recognize the injustices of today, we need to look at them through the2019. Stanford University Press.
+All rights reserved. May not be reproduced in any form without permission from the publisher, except fair uses permitted under U.S. or applicable copyright law.
+EBSCO Publishing: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY 2160834; Nick Couldry, Ulises A. Mejias; The
+Costs of Connection : How Data Is Colonizing Human Life and Appropriating It for Capitalism Account:ehost.
+84 Chapter 3
+eyes of yesterday. By understanding the detailed parallels, we can uncover
+fully the coloniality3 of data relations, a concept that points to the broader
+continuities in how the legacy of historical colonialism resonates in the
+present—in this case, through social relations as abstracted and commod-
+ified by data.
+Of course, we know that historical colonialism was anything but a
+game. On the American continent alone, of the 145 million people living
+in the hemisphere before the conquest, 90–95 percent had been extermi-
+nated by 1691.4 Most of the survivors were condemned to poverty. Around
+the time Columbus arrived in America, a typical European had an aver-
+age per capita income three times that of someone living in what is now
+sometimes called the Global South. By 1850, that ratio had increased to
+five to one. By the early to mid-twentieth century, when around 85 per-
+cent of the world was under some form of colonial rule, the ratio was four-
+teen to one.5 The inequality that plagues us today is not entirely the result
+of colonialism but at the same time cannot be explained without it. From
+the perspective of postcolonial and decolonial studies (the disciplines that
+consider critiques of colonialism and capitalism from the viewpoint of the
+colonized), it is impossible to understand most aspects of our contempo-
+rary world—including, we propose, the role of data in our lives—without
+considering the unfinished history of colonialism and how it continues
+to shape former colonizers and the formerly colonized. We will be argu-
+ing in this chapter that the social relations embodied in data are part of a
+broader colonial (and not merely capitalist) legacy. This legacy involves a
+more extreme degree of alienation than usually recognized within a tra-
+ditional Marxist perspective, because subjects are estranged not only from
+the products of their labor but from their own personhood, their basic re-
+alities as living beings. They are, in short, dispossessed of something ba-
+sic that belongs to them, through an appropriation carried out through the
+extraction of data.
+Media studies have occasionally concerned themselves with colonial-
+ism but mostly through approaches such as area studies or a critique of me-
+dia and cultural imperialism. These kinds of efforts examine why, for in-
+stance, media has developed in a particular way in former colonies or how
+Western media culture has saturated global markets. Although our en-EBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+The Coloniality of Data Relations 85
+gagement with colonialism is much more direct, we reiterate that we wish
+to avoid simplistic metaphors when comparing historical colonialism and
+data colonialism. Rather, what is proposed in this chapter is that the dis-
+possession inherent in data relations can be better understood through a
+careful analysis of how extraction worked in historical colonialism. Spe-
+cifically, this chapter will argue that historical colonialism and data colo-
+nialism share some fundamental structures that ground the resource ap-
+propriations and social relations of each: the way the colonized subject is
+conceptualized and how colonialism shapes the way the colonized think of
+themselves; the naturalization of certain modes of ruling subjects; and the
+legitimation of certain types of knowledge with their associated claims to
+power, including a specific conceptualization of time and space that ends
+up universalizing a specific worldview.
+If historical colonialism was an appropriation of land, bodies, and nat-
+ural resources, data colonialism can be understood as an appropriation of
+social resources, one that represents both a progression of capitalism and
+its return, potentially, to more brutal forms of exploitation. It is because
+the dispossession of social resources today operates in ways that replicate
+how the dispossession of natural resources once worked that we argue data
+relations re-create a colonizing form of power. Data relations—as defined
+in chapter 1—are new types of human relations that give corporations a
+comprehensive view of our sociality, enabling human life to become an
+input or resource for capitalism. In this neocolonial scheme, the colony
+is not a geographic location but an “enhanced reality” in which we con-
+duct our social interactions under conditions of continuous data extrac-
+tion. The resources that are being colonized are the associations, norms,
+codes, knowledge, and meanings that help us maintain social connections,
+the human and material processes that constitute economic activity, and
+the space of the subject from which we face the social world.
+When speaking in general terms about the exploitation of social re-
+sources, we don’t mean to imply that the social constitutes a “pure” do-
+main that somehow should exist outside of power and appropriation. As
+the history of capitalism shows, political and economic forces have en-
+deavored for a long time to dominate different aspects of human life and,
+in so doing, have produced particular social domains. Thus, under capi-EBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+86 Chapter 3
+talism, social interactions became progressively commodified, with every-
+day social interactions increasingly embedded in economic relations.6 The
+data colonialism of our time expands this commodification by an unprec-
+edented order of magnitude. In this new world, corporations act as col-
+onizers that deploy digital infrastructures of connection to monetize so-
+cial interactions, and the colonized are relegated to the role of subjects
+who are driven to use these infrastructures in order to enact their social
+lives. Just as, to meet the requirements of industrial capitalism, all eco-
+nomic relations were transformed into market relations via the medium
+of money,7 today social relations and human life in general are increas-
+ingly transformed into potential market relations through the medium of
+data. Because it is very often the stuff of a subject’s own life that is being
+exchanged, data relations comprise what in the perspective of colonial his-
+tory can be seen as an embryonic “mode of production,” a new form of
+tributary relationship between colonizer and colonized.
+In Marxist theory, a “mode of production” is a concept used to differ-
+entiate the way that the economy of a historically specific society is orga-
+nized in contrast to other societies. Human beings plan and organize their
+labor—that is, the extraction of sustenance from nature—and in the pro-
+cess shape their reality. Each mode of production thus represents a histori-
+cally specific organization of labor: a unique arrangement of tools, knowl-
+edge, and social structures that constitutes a particular kind of reality. We
+are not arguing here that data colonialism represents a new, fully formed
+mode of production. Rather, we are proposing that data colonialism rep-
+resents a transformation that will eventually result in a new mode of pro-
+duction. In other words, we are at the cusp of a radical expansion of the
+processes of capitalist production and the factors that contribute to it; this
+expansion will entail, over time, a complete reorganization of social re-
+lations and a transformation of what counts as economic resources. Al-
+though it is too early to describe the contours of this new mode of pro-
+duction and to predict how exactly it will shape society in the long run,
+what is already evident is that the shift entails much more than the emer-
+gence of digital labor that so many critics have discussed.8 Just as histori-
+cal colonialism reorganized all aspects of the lives of its subjects (from the
+economic and political to the psychological and spiritual), data colonial-EBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+The Coloniality of Data Relations 87
+ism makes the entirety of our existence available to capitalism. Capitalism
+continuously seeks to integrate as many dimensions of life as possible into
+the production process, but what is concerning at the moment is the speed
+at which areas of sociality previously cordoned off from capitalism are be-
+ing commodified.
+In order to explain why and how this is happening, we need to rethink
+how we see colonialism and capitalism as apparently distinct and, indeed,
+incompatible modes of production. Instead of looking at them as discrete
+and separate moments in history, it is more productive to look at colonial-
+ism as an “uncivilized” mode of production allowed to operate at the mar-
+gins of a more “civilized” capitalism. Let us then conceive of colonialism
+and capitalism as two sides of the same coin: one side enacting dispos-
+session in a brutal and rampant manner and the other normalizing this
+process by relegating it to the outside (outside the present, outside the civ-
+ilized, outside the measurable, and so on). All the while, however, the pro-
+cess of dispossession itself is presented as a necessary and beneficial step
+in human progress. Various critics of neoliberalism and datafication9 have
+already recognized in our times a renewed race to amass wealth through
+new kinds of dispossession. But to understand why this form of accumula-
+tion is a continuation and not a break with the historical arc of the past five
+centuries, we need to look more closely at the history of colonialism and its
+role within capitalism.
+One of the goals of this chapter is thus to bring critical research on co-
+lonialism and critical internet studies into conversation with each other,
+methodologically and politically. To accomplish this, the chapter begins
+with an assessment of the continuities and discontinuities involved in the
+kind of appropriation that is at work in historical and data colonialism. We
+then proceed to analytically compare the historical correspondences be-
+tween the past and the present in terms of the aforementioned 4X’s of colo-
+nialism: exploration, expansion, exploitation and extermination. This will
+allow us to begin to formulate a framework for theorizing alternatives or
+what we call “counterpresents” to data colonialism, a task to which we will
+return more fully in the last section of the book but which we need to start
+here before analyzing in the second part of the book the threats to human
+sociality and autonomy that data colonialism poses.EBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+88 Chapter 3
+Data Colonialism as Appropriation and Neoextractivism
+Colonialism, in its old and new forms, operates through the disposses-
+sion of resources. This dispossession happens through the appropriation
+of things that belong to someone else and through the extraction of value
+from the appropriated resources. By doing this, the natural and the social
+worlds are implicated in new modes of production, transformed into fac-
+tors in ever-changing capitalist cycles of production. Put differently, ap-
+propriation and extraction convert life, particularly human life, into profit
+centers for capitalism. We will discuss appropriation first and extraction
+second.
+Appropriation frames resources as naturally occurring, free for the
+taking. Let us recall that historical colonialism dispossessed indigenous
+people of their land before they could conceive of it as private wealth in the
+way that the colonizers conceived of it as private wealth. The colonizers
+first appropriated the land based on a particular legal and social framing
+of the land; then they gave the land value by putting it to use in a partic-
+ular way, that is, as private property. By the time indigenous people un-
+derstood the concept of private property, it was too late: their land had
+acquired new value, this value had been stolen from them, and they them-
+selves had been overpowered and enslaved by the new system. In a similar
+vein, our social lives are not material “wealth” to us, like money and prop-
+erty are. But once they are datafied, they cease to be just life and become a
+source of wealth.
+For personal data to be freely available for appropriation, it must fi rst
+be rendered as a natural resource, a resource that is just there, ready to be
+extracted. This is where the logic of colonialism comes into play; the idea
+is reinforced that the depletion of resources by those who find them is nat-
+ural. There is a parallel here with how capitalism has appropriated natu-
+ral resources, which is by framing their state of readiness for exploitation
+through legal, linguistic, and other means. Jason Moore10 describes how
+this process has worked, arguing that capitalism has so far depended on
+the availability of cheap nature: natural resources that are abundant, easy
+to appropriate from their rightful owners, and whose depletion is seen asEBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+The Coloniality of Data Relations 89
+unproblematic. The resources are not cheap per se, but legal and philo-
+sophical frameworks are established to rationalize them as such. Extermi-
+nating natives and chopping down trees is accomplished “cheaply” only
+when a certain ideological, legal, cultural, and even religious system of be-
+liefs is put in place.
+Today, what we have is a different version of the same fundamental
+move: the collection of cheap social data, an abundant “natural” resource.
+We can see this rationalization operating in the metaphors used to de-
+scribe data extraction. A World Economic Forum report stated that “per-
+sonal data will be the new ‘oil’—a valuable resource of the 21st century. It
+will emerge as a new asset class touching all aspects of society.”11 The al-
+lusion to petroleum seemed to be particularly evocative in the early 2010s,
+as evidenced by the number of times it was employed by CEOs and ana-
+lysts. The CEO of Tresata said, “Just like oil was a natural resource power-
+ing the last industrial revolution, data is going to be the natural resource
+for this industrial revolution.”12 The vice president of the European Com-
+mission responsible for the Digital Agenda claimed that “data is a precious
+thing. . . . That’s why I’ve called data the new oil. Because it’s a fuel for in-
+novation, powering and energizing our economy.”13
+Like oil, data needs to be processed. But unlike oil, data is not a sub-
+stance found in nature at all. It is the by-product of social interactions that
+are mediated by digital technologies, a by-product that is captured and
+processed by a third party that is not intimately involved with the peo-
+ple in the interaction and indeed can operate at many removes from them
+through the market for selling data. The first use of the metaphor of data
+as the “new oil” is attributed to Clive Humby, the conceptual grandfather
+of the loyalty shopping-club card, who in 2006 said, “Data is the new oil.
+It’s valuable, but if unrefined it cannot really be used. It has to be changed
+into gas, plastic, chemicals, et cetera to create a valuable entity that drives
+profitable activity; so must data be broken down, analyzed for it to have
+value.”14 Data must thus be presented as an ownerless resource that can be
+exploited only by certain parties (what Julie Cohen calls data refineries).15
+A few excerpts from a report by the Organization for Economic Coopera-
+tion and Development are worth quoting at length.EBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+90 Chapter 3
+Data are an intangible asset; like other information-related goods, they can
+be reproduced and transferred at almost zero marginal costs. So in contrast
+to the concept of ownership of physical goods, where the owner typically has
+exclusive rights and control over the good—including for instance the free-
+dom to destroy the good—this is not the case for intangibles such as data. . . .
+Data ownership can be a poor starting point for data governance, and can
+even be misleading. . . . The important question isn’t who owns the data. Ul-
+timately, we all do. A better question is who owns the means of analysis? Be-
+cause that’s how . . . you get the right information in the right place. The
+digital divide isn’t about who owns data—it’s about who can put that data
+to work.16
+What is suggested by this kind of discourse is that data “oil” needs corpo-
+rations to transform it into something useful. Thus, the appropriation of
+this resource is presented as something natural, with benefits for all of us.
+The transformation of “raw” data into a resource from which corpo-
+rations can derive value is possible only through a material process of ex-
+traction, the second of the concepts we are discussing. As Naomi Klein
+observes, extractivism implies a “nonreciprocal, dominance-based rela-
+tionship with the earth” that creates sacrifice zones, “places that, to their
+extractors, somehow don’t count and therefore can be . . . destroyed, for the
+supposed greater good of economic progress.”17 But extraction has also ac-
+quired new horizons. Whereas authors like Alberto Acosta18 use the term
+neoextractivism to refer to the appropriation of natural resources in neo-
+colonial settings (conducted by authoritarian or even progressive govern-
+ments stuck in relations of dependency with the Global North), the term
+can also be used to describe the shift from natural to social resources in
+the colonial process of dispossession. Today the new sacrifice zone is social
+life. It is this shift that makes data colonialism such a threat to human life,
+for as Leanne Betasamosake Simpson argues, “The act of extraction re-
+moves all of the relationships that give whatever is being extracted mean-
+ing.”19 Life, extracted through data relations, acquires a devalued meaning
+and becomes a mere factor in capitalist production.
+Warnings about the perils of data extractivism are not new, as Evgeny
+Morozov reminds us.20 But we can now be more specific about how thisEBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+The Coloniality of Data Relations 91
+process unfolds through a series of extractive rationalities that further jus-
+tify exploitation, including
+• economic rationalities that frame the data we produce and the labor
+we contribute as valueless because they are generated through so-
+cialization and not paid work and therefore are available for capi-
+talization by other parties;
+• legal rationalities that, as Julie Cohen argues,21 frame data as own-
+erless, redefining notions of privacy and property in order to estab-
+lish a new moral order that justifies the appropriation of data;
+• developmental rationalities that present data colonialism as a civi-
+lizational project, carried out on behalf of underdeveloped subjects
+in the name of progress and safety;
+• cultural rationalities that promote “sharing” while lowering the value
+of privacy and raising the value of competitive self-presentation; and
+• technical rationalities that frame data appropriation as a legitimate
+goal of science, entrepreneurship, and human creativity.
+These rationalities are more practical and specific than are the broad ide-
+ologies of data colonialism mentioned in chapter 1. They help make all
+the small choices involved with data relations seem rational and common
+sense.
+The 4X’s of Data Extractivism
+Looking at data relations with colonial precedents explicitly in mind, as
+we do in this section, helps us see how it is that the extractive rationalities
+mentioned above are being actualized in the banal habits of data relations.
+Our goal in doing so is not to provide a conclusive compendium of ana-
+logues but rather to select certain moments in the history of colonialism
+and describe their reverberations today in a way that evokes the persis-
+tence of appropriation and extraction. To achieve this, we have organized
+our analysis in terms of the 4X’s of strategy video games mentioned at the
+beginning of the chapter.EBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+92 Chapter 3
+Explore
+Extractivism began at the point of contact between the colonizer and the
+colonized. This initial encounter contained within it the terms of exploi-
+tation to be deployed as the colonizers explored and “discovered” new re-
+sources. Consider the Spanish Requerimiento of 1513, a document read by
+conquistadors to newly found subjects, who were abruptly informed that
+their lands belonged not to them but in reality to the spiritual leader of the
+explorers, someone called the pope, successor to Saint Peter and leader of
+the Catholic Church:
+Of all these nations God our Lord gave charge to one man, called St. Peter,
+that he should be Lord and Superior of all the men in the world, that all
+should obey him, and that he should be the head of the whole Human Race,
+wherever men should live, and under whatever law, sect, or belief they should
+be; and He gave him the world for his kingdom and jurisdiction.22
+The document also informed indigenous people that if they willingly
+subjected to this strange order, their lives, property, and religious beliefs
+would be respected and left alone. Sensing that not many natives would
+avail themselves of this option, however, the Requerimiento spelled out
+what would happen to those who refused.
+But, if you do not do this, and maliciously make delay in it, I certify to you
+that, with the help of God, we shall powerfully enter into your country, and
+shall make war against you in all ways and manners that we can, and shall
+subject you to the yoke and obedience of the Church and of their Highnesses;
+we shall take you and your wives and your children, and shall make slaves
+of them, and as such shall sell and dispose of them as their Highnesses may
+command; and we shall take away your goods, and shall do you all the mis-
+chief and damage that we can.23
+The irony, of course, is that voluntary submission was not even a real op-
+tion, because this was a document read in Spanish to non-Spanish-speaking
+peoples. Even if they could have accessed a limited translation, they proba-
+bly would not have understood the legal and theological concepts by which
+they were suddenly and forcefully dispossessed of their property, or evenEBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+The Coloniality of Data Relations 93
+understood “property” in the same way as did the invaders. The quick an-
+nexation of resources was justified by means of these abstract rationaliza-
+tions that needed to make some sort of sense only to the colonizer.
+The Requerimientos of our times are known as end-user license agree-
+ments (EULA) or statements of rights and responsibilities (SRR). These
+documents spell out how newly discovered resources and their presumed
+owners are to be treated by colonizers. For instance, an earlier version of
+Google Chrome’s EULA stated that “you give Google a perpetual, irre-
+vocable, worldwide, royalty-free, and non-exclusive license to reproduce,
+adapt, modify, translate, publish, publicly perform, publicly display and
+distribute any Content which you submit, post or display on or through,
+the Services.”24 Meanwhile, Facebook’s privacy-settings page reassuringly
+informs users that “you’re in charge. We’re here to help you get the ex-
+perience you want.”25 The actual SRR tells a different story, however (the
+agreement was last revised on April 2018, making the language more clear
+and accessible but not significantly changing the terms of use). By agreeing
+to use Facebook’s platform, users have little control over things like how
+their location is monitored, how their behavior is tracked for advertising
+purposes, or what information about them is shared to companies outside
+of Facebook. Users can opt out of some of these practices, but by default
+new accounts are set to share as much information as possible with Face-
+book.26 At least according to European law, “opting out” does not meet the
+requirements for legally valid consent.27
+Users give Facebook permission to use, for commercial or noncom-
+mercial purposes, whatever content they upload to the platform, including
+photos and videos. What is less well known is that the license that users
+give Facebook, as specified in the SRR, is transferable (which means com-
+panies affiliated with Facebook also own the content), worldwide (which
+means it applies to all Facebook users, regardless of the laws in the places
+where they live), and royalty-free (which means users are not entitled to
+any remuneration). As Van Alsenoy and colleagues argue, this agreement
+might be in violation of EU laws, including copyright laws and those that
+the European Court of Human Rights established about the right of in-
+dividuals to control the use of their images.28 Arguing that Facebook is
+bound only by California law is in itself a violation of the EU concept thatEBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+94 Chapter 3
+consumer contracts shall be governed by the laws of their countries of res-
+idence. Taking the laws and rationalities of one location and attempting to
+apply them universally to the rest of the world is a very colonial move, on
+par with the Requerimiento.
+But that’s not all. The SRR also informs users of the following:
+• “Facebook is not responsible for the actions, content, information,
+or data of third parties, and you release us, our directors, officers,
+employees and agents from any claims and damages, known and
+unknown, arising out of or in any way connected with any claim
+you have against any such third parties.”
+• “We do not guarantee that Facebook will always be safe, secure or
+error-free.”
+• “If you violate the letter or spirit of this Statement, or otherwise cre-
+ate risk or possible legal exposure for us, we can stop providing all
+or part of Facebook to you.”29
+Such blanket and overreaching clauses—which are standard in the social
+quantification sector—are not only legally dubious but as full of hubris as
+the Requerimiento was. Companies reserve the right to modify agreements
+at any time, and users are expected to preemptively agree to any changes,
+no matter when and how often they are implemented. Because the lan-
+guage is so incomprehensible, most users simply scroll to the bottom of
+the document and click the “I agree” button without so much as a quick
+glance.30
+“Exploration” and territorial annexation in historical colonialism were
+enacted by advances in the technologies of transportation and the sciences
+of management. Following the “discovery” of the Americas, a global net-
+work for the flow of goods and information began to take shape, a network
+whose infrastructure continues to be visible today and whose develop-
+ment was part and parcel of the growth of Western science and technol-
+ogy. Francis Bacon, for instance, made an explicit connection between
+long-distance travel (that is, colonial expansion and the knowledge trans-
+fers it unleashed) and the growth of various scientific disciplines.31 Since
+the colonies could not be managed directly by the metropolis, they had toEBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+The Coloniality of Data Relations 95
+be objectified through scientific means and represented through emerg-
+ing forms of records that could travel through time and space and thus
+conquer complexity. Principal among these new methods of management
+were two important technologies: maps (representations of the space to be
+colonized and managed) and surveys (mechanisms to extract data that can
+be analyzed in order to manage colonized spaces). Cartography, of course,
+had a long history preceding colonialism. But according to Cole Harris,
+modern maps “conceptualized unfamiliar space in Eurocentric terms, sit-
+uating it within a culture of vision, measurement, and management.”32
+Like the network visualizations of today, colonial maps illustrated a
+form of knowledge that can be described as nodocentric.33 The maps showed
+the location of mines, ports, towns, and other resources that were crucial
+to the operation of the empire; they isolated and represented the points or
+nodes that had value and rendered everything else invisible. A network
+diagram performs very similar functions. Only nodes and their connec-
+tions are prioritized, giving us a reality in which nodes can only “see” other
+nodes, and only nodes deserve to be accounted for. In essence, the colonial
+maps of the past and the network diagrams of the present function as spa-
+tial representations of a power structure that in each case submits to a cap-
+italist and a colonialist logic. They connect peripheral resources to process-
+ing centers or network hubs while depicting intermediary spaces as empty
+or dead.34 Locations that hold no value to the colonial enterprise, just like
+individuals who are not users of the platform, practically disappear from
+the map or diagram.
+Speaking of processing centers, it is important to note the role in ex-
+ploration that the metropolis played as the centralized data bank in which
+information about colonized territories would be collected, analyzed, and
+used to assemble maps and other documents. Institutions such as the Casa
+de la Contratación de las Indias and the Consejo Real y Supremo de las In-
+dias in Spain or the Royal Geographical Society in London would function
+as information repositories and map production centers at which stan-
+dardized survey data would be organized into chorographic records and
+reports on the natural and social history of colonized territories. Other
+institutions such as the Dutch East India Company maintained extensive
+botanical gardens to collect knowledge about plant species from the colo-EBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+96 Chapter 3
+nies. Centers such as the Society of Jesus in Rome served as clearinghouses
+of new medical knowledge based on remedies made from New World in-
+gredients, knowledge that would then be disseminated through the con-
+nections of these centers to universities.35 Today, data centers serve similar
+functions by storing data and “mining” it—a pertinent colonial meta-
+phor—to produce new knowledge for the benefit of corporations.36
+The creation of a global network that facilitated colonial exploration
+was presented as further proof of the superiority of Europeans over non-
+Western peoples.37 This network started to acquire a more familiar shape
+with the more recent commercialization of the telegraph and the tele-
+phone starting in the nineteenth century. As the planet became criss-
+crossed with an infrastructure that continues to account for 80 percent
+of global information flows today, the geography of the cable system rep-
+licated the mercantile routes established during historical colonialism,38
+and colonial maps continued to exert their influence. For example, Britain
+forced companies that operated transatlantic submarine cables to use Lon-
+don as their connection hub (after World War I, the epicenter for global
+communications shifted from England to the United States).39 Owner-
+ship of the new communication infrastructure continued to follow colo-
+nial models as well by concentrating it in the hands of a few multinational
+consortia of state and private-sector corporations. When independence
+was finally achieved, former colonies simply inherited the infrastructure
+of the colonizers and in many cases were pressured to allow foreign com-
+panies to continue to control and profit from that infrastructure. To at-
+tempt to intervene with that model could have potentially disastrous re-
+sults, as evidenced by the extreme example of Chile, where the US-based
+International Telephone & Telegraph corporation played a crucial role in
+the CIA-backed overthrow of the government in 1973 after democratically
+elected president Salvador Allende threatened, among other measures, to
+nationalize the telecom industry.
+We would do well to remember, however, that even when infrastruc-
+ture came under the control of independent governments in postcolonial
+times, it did not necessarily represent gains for the average citizen. As Miri-
+yam Aouragh and Paula Chakravartty40 remind us, calls by former colo-
+nies for the democratization of global media systems often went hand inEBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+The Coloniality of Data Relations 97
+hand with efforts by those same governments to silence dissent at home.
+In most cases, the censorship and antidemocratic regulation undertaken
+by authoritarian regimes was backed by the United States and other West-
+ern powers; commitment by the West to “freedom of information” consis-
+tently took second place to the support of oppressive regimes that pushed
+the West’s agenda of modernization.41
+By considering these precedents, we can see that the social quantifica-
+tion sector’s exploration of the exploitable regions of our social lives ad-
+heres in large part to colonial patterns of infrastructure development and
+ownership, intelligence gathering, and imperial politics. One need only
+consider Facebook’s Free Basics project. According to its own PR, Face-
+book is “helping people around the world access impactful local services,
+including health resources, education and business tools, refugee assis-
+tance sites, and more.”42 But the NGO Global Voices calls the program an
+instance of “digital colonialism” that, under the guise of bringing “free”
+internet to underdeveloped countries, locks its fi ft y million users into the
+company’s extraction model. The Global Voices report43 looked at the suc-
+cess of the program in Colombia, Ghana, Kenya, Mexico, Pakistan, and
+the Philippines and found that Free Basics is not always customized to fea-
+ture local content or use local languages. Additionally, the program breaks
+net neutrality principles by preventing users from browsing the internet
+openly, and, more importantly, it collects data about all the activities of us-
+ers (restricted as they are), not just those conducted on Facebook. Because
+most users of Free Basics are people already connected to the internet who
+merely want to lower their data-plan bills, the report concludes that the
+program is motivated more by the desire to capture new audiences and less
+by a desire to help people bridge the digital divide. That is probably why in
+2016, civil society in India organized to force the government to prevent
+Free Basics from being offered in that country,44 a move that drove Marc
+Andreessen (cofounder of Netscape and a Facebook investor) to lecture In-
+dian civil society via Twitter on the economic futility of anticolonialism.45
+Expand
+Indians have plenty of reason to be suspicious of foreign corporations.
+Founded in 1600, the East India Company by the year 1833 controlled fiveEBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+98 Chapter 3
+hundred thousand square miles of territory in South Asia, encompassing
+93.7 million subjects paying 22,718,794 pounds a year to the British empire
+in taxation. At its height, the Company controlled about half of the world’s
+trade, specializing in basic commodities such as tea, textiles, and spices.
+The power of the East India Company was secured by its own military and
+paramilitary armies, which served not only to protect its interests and en-
+force compliance with its decrees but also to collect revenue and perform
+police duties.46
+Along with military force, the East India Company relied on techno-
+logical innovation to expand and manage its empire. A perfect example of
+this is the railroad, which in the nineteenth century came to embody co-
+lonialism’s hunger and capacity for growth, not to mention its “civilizing”
+mission. Roads and maritime routes had already established flows of in-
+formation and wealth even before colonialism, but the railroad was seen
+as a dramatic representation of the gap between civilized and noncivilized
+people. British civil servants, for instance, condescendingly joked that all
+signs of civilization disappeared beyond one hundred yards on either side
+of the railway track in India.47 This attitude can perhaps be explained by
+the fact that the railroad embodied most of what was seen as revolution-
+ary in the industrial era: metal instead of wood as the primary construc-
+tion material, mechanized power, unprecedented speed (which redefined
+the scale of distance and time), and a logic of rationality and precise tim-
+ing.48 The effect of the railroad on the expansion of empire stemmed from
+its role not just as transportation technology but also as a means of eco-
+nomic development, state building, and information distribution. The be-
+ginnings of cybernetics can be traced to the information-overload crisis
+that the railroad introduced and that demanded new methods of control.49
+Domestic and international markets emerged thanks to the railroad, and
+states acquired cogency and identity in part due to the regular connec-
+tions it made possible. The railroad as transportation and communication
+technology enhanced colonial governance by improving and extending
+tax collection and information flows, making centralization more efficient
+and allowing for the rapid deployment of military resources.50
+Idealistic colonizers believed that the railroad, by bringing different so-
+cial groups together as they traveled in proximity, would eventually erodeEBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+The Coloniality of Data Relations 99
+caste divisions and barriers imposed by religious beliefs51 (although, cu-
+riously, this idealism did not extend to the divisions between colonizers
+and colonized). Karl Marx himself believed the railroad and the newspaper
+would help to politically unify India.52 This list of effects and hopes seems
+to closely mirror those surrounding the internet. During rosier times,
+many believed that the internet would transform economies by creating
+and redistributing new wealth, that it would facilitate new levels of inter-
+cultural understanding by creating more opportunities for dialogue, that it
+would democratize governance and topple authoritarian regimes, and that
+it would lead to a renaissance of journalism.53
+Other nineteenth-century innovations—surveillance and population-
+control technologies—also had a profound impact on the expansion of co-
+lonialism. Surveillance technologies are complementary to the use of force
+but are distinct from them. They function as a prelude or threat to the ac-
+tual use of violence, keeping certain elements of the population in check.
+In the case of colonialism, they also aimed to shape the modes of living
+of the colonized and rearrange these modes according to principles based
+on Western notions of progress. Often, the colonies served as laboratories
+to experiment with these methods before importing them to the home-
+land. Surveillance technologies such as the panopticon, which Foucault
+described as an exemplary illustration of modern disciplinary power, were
+first tried in India and then imported to the United Kingdom.54 Finger-
+printing was also first applied in South Asia in the mid-nineteenth cen-
+tury by William J. Herschel as a means of controlling prisoners, pension-
+ers, and contractors. Only later did the practice reach England. Along
+with other forms of identification that were introduced in the colonies, the
+point of fingerprinting was not primarily to identify unknown subjects
+(who hadn’t been fingerprinted yet) but to extend police power over groups
+who were already under suspicion and already indexed by the system.55
+Through technologies that made it easier to control the population, colo-
+nial power could be expanded to new provinces and social domains and,
+indeed, introduced at home.
+Colonial implementations of these surveillance technologies continue
+to reverberate today in digital data and privacy issues. Similarly, digital
+methods of “fingerprinting” (capturing a unique computer identity in-EBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+100 Chapter 3
+stead of an impression of unique finger ridges) are an essential component
+of computer-based surveillance systems that aim to track all activity in or-
+der to identify threats.56 Initiatives such as the Aadhaar system in India
+(discussed in the next chapter) assign a universal identification number
+to every citizen based on biometric data, supposedly to improve the dis-
+tribution of social benefits but also to generate new commercial and secu-
+rity streams of data.57 Meanwhile in China, where 530 patents were fi led
+in 2017 alone for camera- and video-surveillance technologies,58 the state
+is rapidly approaching its goal of providing continuous and total surveil-
+lance in public spaces. Even public toilets in some locations are equipped
+with facial-recognition soft ware to dispense only the allowed amount of
+toilet paper to users, ensuring they don’t go above their quota within a cer-
+tain time frame.59
+Of course, no system of surveillance is perfect and all-encompassing,
+which is why the ultimate goal of a monitoring system is for the subject to
+internalize the disciplinary gaze of the authorities, as Foucault described
+in his analysis of the panopticon.60 But even before the panopticon, meth-
+ods such as taxation and the confession of sins were used during histori-
+cal colonialism to ensure that colonial subjects felt an obligation to behave
+as though everything, from their material possessions to their innermost
+thoughts and desires, was open for scrutiny and auditing and had to be re-
+ported to the corresponding secular or religious authorities.61
+Similarly, obedience to authority in data colonialism is promoted
+through a quasi-paranoid self-monitoring feeling that “we live in public”
+but that we need not worry too much about it because everyone else is also
+being watched. We need not worry, that is, as long as we have “done noth-
+ing wrong.” If the panopticon effect relied on our inability to tell exactly
+when we were being watched, so that we behaved all the time as though we
+were, the “inverse panopticon effect”62 of pervasive data surveillance re-
+lies on us knowing that we are being watched all the time but lapsing into
+behaving as though we are not, thus naturalizing acceptance of a world
+in which surveillance and continuous tracking operate unnoted in the
+background.
+In this manner, the technologies of data colonialism become what
+Ashis Nandy called (in the context of historical colonialism) our most in-EBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+The Coloniality of Data Relations 101
+timate enemies—internalized overseers that we carry with us even when
+we are not connected to the network. As Nandy observes, colonialism is a
+“state of mind” that requires a “shared culture” between the colonizer and
+the colonized.63 Our comfortable acceptance, at least until recently, of the
+extractive rationalities of data colonialism indicates the extent to which
+our subjectivities had already been utterly occupied by data colonialism’s
+norms and ideologies.
+Exploit
+Whereas exploration and expansion involve the “discovery” of new re-
+sources and the extension of ideological frameworks for marking such re-
+sources as available for appropriation, exploitation constitutes the actual
+work of extraction and formalizes a new type of relation within society, a
+new social contract.
+Natural resources, or cheap nature, could be exploited by colonialists
+and capitalists only through employing cheap labor, which framed the pro-
+ductive capacity of a certain class of human beings (first slaves and then
+workers) as exploitable also. Like cheap nature, cheap social data can be
+fully capitalized only through the exploitation of cheap labor. But as we ar-
+gued in chapter 1, data relations are not labor relations in the strict sense
+of the word. Jason Moore explains that “capitalism must commodify life/
+work but depends upon the ‘free ride’ of uncommodified life/work to do
+so.”64 Similarly, with data colonialism, the exploitation that occurs through
+social quantification has less to do with the kind of exploitation that hap-
+pens in a factory and more with the “free ride” that capitalism benefits
+from when extracting wealth from our broader social lives.
+Words such as exploitation and labor have very specific meanings in
+Marxist theory, so it is worth discussing how they might be employed in
+the context of datafication. Strictly speaking, as Nick Srnicek observes, in-
+ternet users do not receive wages, and their work is not used to lower pro-
+duction costs, increase productivity, and so on, so “it is hard to make the
+case that what they do is labor, properly speaking.”65 Thus, from a Marxist
+perspective, internet users cannot be said to form part of a working class,
+and we can’t say they are exploited in the traditional sense. But theorists
+argue that media consumers are exploited not because they literally workEBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+102 Chapter 3
+for media companies but because as an audience they become a commod-
+ity sold to advertisers without themselves benefiting at all (for researcher
+and activist Dallas Smythe, for instance, watching advertisements was a
+form of labor and exploitation).66
+Our argument is that data colonialism expands the domain of produc-
+tion in our capitalist society in a more fundamental way, giving way to
+an emerging new order, a new structuring of social relations. Individu-
+als continue to work and sell their labor per the traditional dynamics of la-
+bor relations, but now they are implicated in capitalism in other ways that
+do not even require them to work for anyone. They simply need to par-
+ticipate in social life, as they ordinarily would, in order to generate value
+for the capitalist. Datafication thus meets Lawrence Crocker’s necessary
+and sufficient conditions for exploitation: “That there be a surplus product
+[data] which is under the control of a group [the social quantification sec-
+tor] which does not include all the producers of that surplus [the public].”67
+Capitalists also continue to exploit workers in the traditional way (by col-
+lecting more in profit than they pay in wages), but now they are able to ex-
+ploit individuals who do not even work for them and to whom they do not
+pay anything. Thus, while the original Marxist definitions of exploitation
+should be respected, the important point is that the absence of direct ex-
+ploitation (that is, through a regular job) does not mean exploitation is not
+happening indirectly (by workers being “excluded from the means of pro-
+duction and from their benefits,”68 as Raymond Murphy observes).
+For these reasons, the thesis that datafication technologies can have
+democratic potential must be treated with extreme suspicion. It has be-
+come acceptable (even fashionable) to admit that while the platforms of the
+Cloud Empire are exploitative, they can still be used as ad hoc tools in the
+fight against capitalism. Although the short-term achievements that plat-
+form activism can facilitate are important, we must be vigilant that these
+technologies do not become what Ellen Meiksins Wood calls an alibi for
+capitalism.69 When people insist that these platforms are an important
+“civic” space of resistance against the power of the state and of corpora-
+tions, they are in fact weakening and corrupting our conceptualization of
+what a “civic” space must be. As Meiksins Wood argues, this reconstituted
+civic space is framed from the beginning as a new form of social power “inEBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+The Coloniality of Data Relations 103
+which many coercive functions that once belonged to the state [are] re-
+located in the ‘private’ sphere, in private property, class exploitation, and
+market imperatives.”70 In that way, platforms are machines for turning the
+social into a form “adequate to capital,” as Marx would put it.71 Describ-
+ing the commercialized civic space of 1990s capitalism in terms that might
+as well refer to the Cloud Empire, Meiksins Wood says of this supposedly
+civic and public space:
+We are being asked to pay a heavy price for the all-embracing concept of “civil
+society. . . .” No ancient despot could have hoped to penetrate the personal
+lives of his subjects—their choices, preferences, and relationships—in the
+same comprehensive and minute detail, not only in the workplace but in ev-
+ery corner of their lives.72
+More bluntly, if the price of new tools for “overthrowing capitalism” is to
+annex all of social life to capitalism, then the deal is a bad one.
+As with previous stages of colonialism and capitalism, exploitation cre-
+ates and exacerbates inequalities between metropolis and colonies, between
+“developed” and “underdeveloped” worlds. The flow of data between the
+Global North and the Global South exemplifies the inequalities that still
+plague neocolonial relations, especially since the circulation of digital data
+is becoming just as important as the circulation of material goods in inter-
+national trade. Cross-border data exchanges represented an overall traffic
+flow of 211.3 terabytes per second (TBps) in 2014 (up from 4.7 TBps in 2005)
+and were valued at $7.8 trillion in that year alone. But a closer look reveals
+that exchanges are highly uneven: while flows between North America and
+Europe jumped from 1,000 TBps to more than 20,000 TBps between 2005
+and 2014, the flow between North America and Latin America, for exam-
+ple, increased only from 500 TBps to 5,000 TBps during that time, and the
+flow between Asia and Africa (to illustrate flows between the Global South)
+went from less than 50 TBps to no more than 500 TBps.73 An overwhelm-
+ing majority of all cross-border data traffic passes through the United
+States and is subject to whatever surveillance and collection methods that
+government deems necessary. Thus, the Global North still assumes the role
+of gatekeeper, as it did in the days of the telegraph and the telephone, and
+data flows continue to replicate the movement of resources from colony toEBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+104 Chapter 3
+metropolis. There seems to be, however, an imminent shift in the struggle
+for global dominance at a time of accelerating ambitions for artificial intel-
+ligence. According to the McKinsey Global Institute’s Connectedness In-
+dex, which measures the size of inflows and outflows of goods, services, fi-
+nance, people, and data relative to a country’s GDP, China has climbed
+from number twenty-five to number seven in recent years.74
+The inequalities in terms of data flows can be seen as part of a larger
+structure of exploitation. In a study on development and growth, Steven
+Weber75 describes the economic imbalance that can result when one side
+(the colonized) provides the “raw” data, and the other does all the cap-
+turing, the processing, the analysis, and the creation of value-added prod-
+ucts that the colonized cannot develop on their own and which they must
+buy at a disadvantage. As has been the case throughout the history of co-
+lonialism, this results in the colonizers becoming richer and more power-
+ful, and the colonized underdeveloped and dependent. “The users in [dis-
+advantaged] countries get to consume the products but are shut out of the
+value-add production side of the data economy,” Weber writes.76 He also
+points out that the distribution of influential platform businesses is any-
+thing but balanced. While enjoying global reach, most data empires are
+concentrated in the United States and China; other countries may contrib-
+ute a few notable competitors (Spain’s travel website ODIGEO and Brazil’s
+e-commerce platform B2W, for example), but their international reach is
+much more limited.77 According to 2017 figures, three out of the top four
+revenue-earning IT companies in the world were US based, and one was
+Chinese; four out of the top five “traditional” media companies were also
+US based.78 The extractive reach of these companies may be global (more
+so for US companies at the moment, with China close behind), but it is
+somewhat misleading to think of them as “transnational” corporations:
+most of their decision power, employment, capital expenditures, and prof-
+its are kept close to home.79 The model of a few global empires dividing the
+world among themselves seems destined to hold; it is just that the empires
+are no longer confined to “the West.” As Kai-Fu Lee, CEO of a Chinese
+venture capital firm, says, “All the rest of the world will basically be a land
+grab between the US and China.”80EBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+The Coloniality of Data Relations 105
+The last area we will discuss in which exploitation becomes visible at a
+global/neocolonial level is the negotiations around free-trade agreements,
+especially as they pertain to the regulation of data flows and e-commerce.
+Not surprisingly, the United States, China, and other developed countries
+have been pressuring developing and poor countries to open their digi-
+tal borders in ways that benefit the social quantification sector. This usu-
+ally means a number of lopsided trade tactics: antilocalization laws that
+prevent countries from demanding that data should be stored within their
+boundaries; fewer privacy requirements, which allows companies in the
+Global North to collect all sorts of information about users in the Global
+South; strict copyright measures to protect the intellectual property (in-
+cluding media content and proprietary source code) of the companies in
+the Global North; and tax breaks that allow consumers to buy directly
+from foreign platforms such as Amazon without having to pay custom
+duties.81
+This kind of deregulation is already being proposed in agreements such
+as the Trans-Pacific Partnership Agreement (TPP) and the renegotiated
+North American Free Trade Agreement (NAFTA). The rationale is not
+new and has been ideologically framed since the 1990s in terms of “non-
+discrimination” (the Clinton and Obama administrations were enthusias-
+tic proponents of it), meaning that in the name of “free trade,” corpora-
+tions should be allowed to colonize markets in the Global South in order
+to officially increase competition, provide better services, and incentivize
+innovation.
+This does not mean, of course, that governments have not tried to resist
+this push. Countries such as China have stringent protectionist policies
+(not least to protect their homegrown data industries), and others (includ-
+ing Russia, the EU, Nigeria, Vietnam, and Australia)82 have data localiza-
+tion laws. As Indian policy analyst Anita Gurumurthy and her colleagues
+argue,83 the notion that the free flow of data will benefit everyone is a myth,
+as the companies and countries that sign these “free” trade agreements
+are in very unequal positions. It is a myth we already heard loudly in the
+nineteenth-century liberal discourse on free trade that was so important
+to the expansion of industrial capitalism and historical colonialism.EBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+106 Chapter 3
+Exterminate
+It is estimated that 185,000 kilograms of gold and 16,000,000 kilograms
+of silver flowed from Latin America to Spain during the sixteenth and
+early seventeenth centuries, coming principally from mines in Bolivia
+and, later, Mexico.84 A Catholic priest described these mines as verita-
+ble mouths of hell, in which slave or indentured laborers—men, women,
+and children treated “like stray animals”—died from exhaustion, abuse,
+or poisoning within four years of arriving.85 In an ironic and cruel twist,
+however, Spanish law (the Compilations of the Laws of the Indies) prohib-
+ited the exploitation of the “Indians” working in the mines and granted
+them the right to own and profit from them.86 In other words, while in re-
+ality indigenous people were being worked to death, the letter of the law
+treated them as rightful owners of the mines, explicitly denying the fact of
+their extermination.
+The mission statements of social quantification companies do not men-
+tion anything about extermination of natives, but like Spanish law, they
+adopt a very generous and helpful attitude toward those whom they seek
+to subjugate. They purport to “bring the world closer together” (Facebook)
+and to “enable people and businesses throughout the world to realize their
+full potential” (Microsoft). They also aim to “give everyone the power to
+create and share ideas and information instantly, without barriers” (Twit-
+ter). Google has policies that promote values of transparency, user choice,
+and responsibility—including a “responsible manufacturing” policy and
+even a “conflict minerals” policy,” both of which regulate the sourcing of
+manufacturing materials from war-free locations. Amazon wants to be a
+place where “customers can find and discover anything they might want to
+buy online,” and Airbnb imagines a “magical world” in which “everyone of
+us can belong anywhere” and we “can be anything we want.” Intuit, which
+sells financial soft ware to individuals, declares that they want to change
+their users’ lives “so profoundly, they couldn’t imagine going back to the
+old way.”87
+Granted, none of these companies is setting out to commit genocide.
+But while physical violence is the feature we most often associate with co-
+lonialism, economic violence can also have disastrous and lasting effectsEBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+The Coloniality of Data Relations 107
+on a society. Undeniably, extermination was a key component in the pro-
+cess of extraction and appropriation during historical colonialism. But as
+the system “evolved” to one characterized by the organized economy of in-
+dustrial capitalism, the need for applying physical violence was reduced.
+Systemic violence is a costly strategy, to be applied only when there is a de-
+monstrable “return on investment,” (when the costs of the large-scale bru-
+talization of native populations still translates into profits for the empire).
+But a point can be reached when these costs become too high, economi-
+cally but also ethically, since empires can present themselves as righteous
+while engaging in genocide only for so long. At such moments, direct sys-
+temic violence is gradually replaced with indirect and interpersonal forms
+of localized cruelty (as between masters and slaves) and eventually elimi-
+nated and replaced with entirely different social relations, such as labor or
+data relations.
+Thus, extermination in data colonialism is better understood not as
+the elimination of entire peoples but as the gradual elimination of social
+spaces that can exist outside data relations. We know from looking at the
+legacy of historical colonialism that genocide always entailed the oblitera-
+tion of cultures, languages, and ways of life. In that sense, data colonialism
+continues mass media’s project of homogenization, a project whereby dif-
+ference is subdued in the interest of conformity. The actual extermination
+of subjects becomes unnecessary once the elimination of forms of life that
+do not exist merely as inputs for capitalism is achieved.
+The pervasiveness of data relations does not mean, however, that the
+subjects of data colonialism are all treated the same. During colonialism,
+the social relations of exploitation were defined primarily by race in the
+colonies, by class in the metropolis, and by gender across all locations. One
+category of subjects, affluent white males, was placed at the top of the hi-
+erarchy, and everybody else was arranged below them. Today, it would
+superficially seem as though we are all equal subjects of data colonialism,
+so that economic violence is diff used almost to imperceptible levels. But in
+fact we are still unequally positioned by our class, race, and gender in re-
+lation to the global infrastructures and categorizing practices of the Cloud
+Empire, as chapters 4 and 5 explain. Our identity still functions within the
+new platforms to determine how we are categorized, what information weEBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+108 Chapter 3
+encounter or is hidden from us, and what we are allowed to do with that
+information. In other words, class, race, and gender (the whole trajectory
+of historical exploitation) still determine the extent to which we are ex-
+ploited through use of the data we create.
+The colonial drive for extermination is concealed in ways too subtle
+even for the masters of the social quantification sector to recognize. Con-
+sider Amazon’s MTurk, mentioned earlier. The platform that essentially
+launched the gig economy was named after the Mechanical Turk, an eigh-
+teenth-century chess-playing automaton that became somewhat of a sen-
+sation in Europe. Walter Benjamin described the contraption as follows:
+It is well-known that an automaton once existed, which was so constructed
+that it could counter any move of a chess-player with a counter-move, and
+thereby assure itself of victory in the match. A puppet in Turkish attire,
+water-pipe in mouth, sat before the chessboard, which rested on a broad ta-
+ble. Through a system of mirrors, the illusion was created that this table was
+transparent from all sides. In truth, a hunchbacked dwarf who was a master
+chess-player sat inside, controlling the hands of the puppet with strings.88
+The fact that the automaton represented a Turk was anything but acciden-
+tal, since as Jonathan Gil Harris points out, there is a long European tra-
+dition stretching back to the Middle Ages of producing Muslim-looking
+puppets or homunculi to suggest that Islam is an artificial or fake religion
+and that its adherents are incapable of autonomous thought or action.89
+By reclaiming this imagery, MTurk unconsciously implies that exploitable
+humans can perform machinelike functions behind the scenes, and that
+the “puppets” doing this work belong to a subhuman category that can be
+exploited and economically marginalized.
+What the 4X’s Will Mean to Digital Natives
+Imagine a product designed to enforce the long-distance economic dom-
+inance of one group over another, a product that creates passivity and de-
+pendence on the part of those who consume it, that can be used to destabi-
+lize the economic and political relations within a society, and whose usage
+entails an exploitative chain of transnational dimensions. The fact that weEBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+The Coloniality of Data Relations 109
+could just as easily be talking about opium or the latest app from the social
+quantification sector suggests how much things have not changed in colo-
+nial relations over the last two centuries.90
+Around 1800, Britain was consuming a lot of Chinese tea and other
+Chinese products and was therefore becoming increasingly indebted to
+that country (while goods flowed from China to Britain, considerable
+amounts of silver flowed from Britain to China). In order to fi x this trade
+imbalance, Britain decided to try something different. Instead of the terri-
+torial colonization they had practiced in India and the Americas, the East
+India Company was mobilized to attempt a financial conquest of China
+through the trade of a highly addictive drug that “targeted the biology
+of the Chinese population.”91 Since opium could not be grown legally in
+China, the East India Company moved all of its production to India, be-
+coming a monopsony for the poppy plant: “If a peasant decided to be in
+the business of producing opium, he had no option but to deal with the
+Company. . . . The entire output of the drug would have to be handed over
+to the Company through a contractor at a price determined unilaterally
+for the year.”92 Two wars later, the Chinese had been forced to open their
+territory to trade and had ceded Hong Kong to the British, and the East In-
+dia Company had saturated the market with the drug, devastating Chi-
+nese society. By 1825 the opium trade was generating enough funds to pay
+for all the Chinese tea Britain consumed, and on top of material commod-
+ities the British were taking large numbers of indentured laborers from
+China (“coolies”) to work in their colonies.
+The products of the social quantification sector do not have such visible
+and dire effects, but we must still question the ways in which they are al-
+tering social fabrics and widening inequalities. Although not exactly nar-
+cotics, some of the products generated by the Cloud Empire are notorious
+for their addictive and exploitative nature. Consider the teen drama Skam,
+a social media series that started on Norwegian public TV and is now a
+very successful Facebook franchise airing in the United States, France,
+Germany, and Italy (and watched all over the world by millions of teenag-
+ers). Skam did not invent the use of personal surveillance as a mode of so-
+cial interaction, but it definitely promotes and rewards it by encouraging
+viewers to stalk or “play detective” with fictional characters on FacebookEBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+110 Chapter 3
+and Instagram as a way to drive the narrative forward (Instagram, cur-
+rently a very popular platform with young people, is owned by Facebook).
+The fact that Facebook can create realistic profiles for fictional characters,
+complete with histories and timelines that can be modified by the corpora-
+tion to augment credibility, illustrates Facebook’s ability to manipulate re-
+ality for profit. And the illusion proves too hard to resist for many. Events
+in the drama unfold almost in real time and are highly localized; for in-
+stance, characters post updates about getting ready to attend a concert just
+as the actual concert is about to take place. Characters also comment on
+real current events as they unfold, and viewers can respond and interact
+with the characters, which leads many viewers to assume the show is real,
+at least at the beginning.
+The result is a fictional drama inserted into the nonfictional social me-
+dia realities of teens in a way that risks becoming highly addictive, consid-
+ering that young people already spend about nine hours per day consum-
+ing media. And the formula is very successful. The US launch of the series
+was viewed 7.4 million times (compared to 2.3 million views for a typical
+teen TV show such as Riverdale).93 Skam is a global phenomenon beyond
+the countries in which it plays and even beyond Facebook (clips from the
+Norwegian version were viewed in China 180 million times). Furthermore,
+it is promoted without any advertising, essentially through word of mouth.
+The marketing, in other words, is done by users themselves (although “in-
+fluencers” are hired by Facebook to promote the show to their peers). The
+designed addictiveness of the show is an attempt by Facebook to retain
+young users at a time when many are spending more time on platforms
+like YouTube. Skam’s ability to create addiction in vulnerable audiences,
+reorganize reality for profit, reduce social life to social media life, derive
+value from the resources of users, and mobilize global markets makes it a
+good example of data colonialism in action.
+How can such invasions into our social lives be countered? The project
+of challenging data colonialism can and must draw inspiration from de-
+coloniality, the study of the legacy of colonialism as it continues to shape
+modern social relations. Territorial and data colonialisms represent both
+a continuity and a disruption within capitalism, and as decolonial move-
+ments have shown us, the responses must equally take into account theEBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+The Coloniality of Data Relations 111
+past while going beyond it to imagine alternative presents and futures. If
+we fail to do that, the term digital natives (generations who have always
+grown up with the internet) starts to take on a more sinister meaning:
+those whom data relations have dispossessed.
+From Counterhistories to Counterpresents
+In their responses to historical colonialism, postcolonial studies have
+helped us frame counterhistories, or alternative versions of history that re-
+claim elements erased by Eurocentrism. Similarly, a decolonial approach
+to data can help us frame counterpresents, alternative understandings of
+our current social realities that allow us to see ourselves as more than mere
+inputs for capitalism.
+In order to articulate these positions, what are needed are methods for
+denaturalizing the logic of data and critiquing data colonialism. We must
+then use the results of those methods to reimagine different forms of so-
+cial and economic relations and connections outside of Western notions of
+modernity. The project of creating these alternate versions of modernity is
+what Enrique Dussel calls a “worldwide ethical liberation project”94 that
+challenges the universalism of a Western form of reason. In essence, cre-
+ating counterpresents implies engaging in media practices that question
+how notions of “progress,” “civilization,” or “innovation” are equated with
+data relations as conceptualized by corporate interests. Creating counter-
+presents would also mean reclaiming the agency of the colonized data sub-
+ject. The colonial project granted subjecthood to dominated individuals,
+but it did not grant them equality.95 Counterpresents would allow the sub-
+jects of data colonialism to imagine a different worldview in which they
+can locate themselves as fully autonomous actors, beyond data’s “horizon
+of totality”96 and with a fully recognized right to challenge the progress of
+data colonialism.
+An important reason for undertaking all of this urgently is that data
+colonialism is a period of transition. It is not here to stay; its patterns sim-
+ply announce an emerging order that is yet to come. As discussed in chap-
+ter 1, historical colonialism served as a prelude to modern industrial cap-
+italism. The eighteenth-century abolition of colonial slavery solidified theEBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.
+112 Chapter 3
+British empire’s transition in the nineteenth century to a new form of im-
+perialism based on liberal values such as free trade. Th is in turn allowed
+the empire to reimagine itself at the center of a global network of com-
+merce in manufactured goods—the beginning of what we would recog-
+nize today as modern capitalism.97 In short, historical colonialism was not
+just about systematic and global extraction and appropriation but about
+reimagining those things as progress and enforcing a new world order in
+which colonizers could continue to rule with decreased (yet still preva-
+lent) levels of violence but also with increased legitimacy. They would rule,
+in fact, by disavowing violence and declaring themselves the defenders of
+human values. In light of this history, we must reassess recent statements
+made by commentators following the Cambridge Analytica scandal ex-
+pressing dissatisfaction with the corrupt data extraction system but assur-
+ing the public that it can be reformed and salvaged so that the march of
+progress may continue.
+In the next section of the book, we continue the analysis by looking at
+data colonialism not just as a comparative template but as a specific or-
+der of extraction, as a particular process for producing knowledge that re-
+defines the social world and circumvents our capacity to act autonomously
+in that world. We turn, in other words, to the new social order that is being
+built all around us through data colonialism.EBSCOhost: eBook Collection (EBSCOhost) printed on 1/10/2026 8:43:08 PM UTC via WASHINGTON UNIVERSITY. All use subject to
+https://www.ebsco.com/terms-of-use.

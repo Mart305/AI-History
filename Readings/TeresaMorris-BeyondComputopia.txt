@@ -1,0 +1,672 @@
+BEYOND
+COMPUTOPIA
+Information, Automation and
+Democracy in Japan
+Tessa Morris-Suzuki
+KEGAN PAUL INTERNATIONAL
+London and New York
+5 Information Capitalism: an
+Alternative Analysis of the
+Information Society
+History is full of instances where classes or interest groups,
+attempting merely to defend their positions in a changing economic
+environment, have become the catalysts of social transformation.
+So corporations in Japan and other advanced industrialised
+countries, by reacting to the economic challenges of the late 1960s
+and early 1970s, have brought about a technological transformation
+which has had profound implications for the social system. The
+outcome of this transformation is the structure which Masuda,
+Hayashi and others call ‘information society’, but which I should
+like here to analyse, in a slightly different way, by using the notion
+of ‘information capitalism’.
+The contrast between the two terms reflects an issue which is a
+recurring theme of this discussion: the issue of technological
+determinism. While the phrases ‘industrial society’, ‘information
+society’ and so on imply an indeterminate ‘society’ being structured
+by the dominant technology, ‘information capitalism’ suggest the
+interaction of a particular form of technology with a particular
+social and economic system; in this case, a system in which the
+ownership and control of the means of production confers on
+private individuals the power to appropriate the surplus wealth
+created by society. This social system constrains the range of
+alternatives for the development and application of technology
+just as much as technology defines the possible futures for the
+social system.
+But ‘information capitalism’ also suggests a type of capitalism
+recognisably different from those which have existed in the past.
+In this sense, to use the term is to contradict the views, quite
+70
+Information Capitalism: an Alternative Analysis
+widespread among socialists, either that current technological
+changes involve no real qualitative change in the pattern of wealth
+creation and exploitation, or that they herald the final death-agony
+of the capitalist system.1
+If we describe the system which is emerging in Japan and other
+advanced societies as ‘information capitalism’, what does this really
+mean about the ways in which the system works, the ways in which
+profits are generated and growth pursued? To try to explain this,
+I shall take a popular radical description of modern capitalism -
+the one outlined by Baran and Sweezy in their book Monopoly
+Capital, 2 and then show how information capitalism seems to me
+to differ from this description. Like all models abstracted from the
+real world by social scientists, this outline of information capitalism
+is not intended to be a full description of reality. The present-day
+economic system of Japan is of course an immensely complex
+combination of decaying and emerging elements. This sketch is
+intended only to pick out particularly important parts of the whole
+and indicate their relationship to one another. In later chapters I
+shall try to link the main features of this sketch to certain trends
+in contemporary Japanese society.
+Monopoly Capitalism
+Baran and Sweezy begin their analysis of monopoly capital with
+the concept of economic surplus.3 In order for a capitalist economy
+to generate profits and to grow, it is necessary that, in any given
+period, everything used up in the processes of production should be
+replaced, and something additional should remain. This ‘something
+additional’ is the economic surplus which provides the source both
+of income for the property-owning classes and of new private
+investment (as well as of government spending, economic waste
+and so on).
+According to Baran and Sweezy, the age of monopoly capitalism
+is one in which this economic surplus becomes progressively
+greater, and the problems of putting it to use become commensur-
+ately more serious.4 The reasons for this trend, very briefly, are
+these. The modern industrial economy is dominated by large
+managerial firms, each of which is aware of the prices charged by
+its major competitors, and is able to adjust its own prices and
+71
+Beyond Computopia
+output accordingly. In this oligopolistic situation there are strong
+economic pressures against raising prices, while lowering prices
+tends to lead to mutually destructive price-cutting wars. Large
+firms tend to hold their prices relatively steady, and compete by
+perpetually striving to reduce their costs of production. This is
+achieved mainly by labour-saving innovation, which makes it
+possible to reduce the wage bill and so increase the surplus left
+over at the end of the production process.5 Because big corpor¬
+ations hold their prices constant while their costs of production fall,
+this ever-expanding surplus is not distributed evenly throughout
+society, but remains concentrated within the corporate sector, and
+much of Monopoly Capital is devoted to an analysis of the
+problems which large firms face in using this surplus without either
+undermining their own political power or triggering a crisis of
+under-consumption.
+One point which needs to be made about this model of monopoly
+capitalism is its ambiguous approach to technological change.
+Technological innovation, as the main means by which costs are
+cut, clearly lies at the heart of the whole analysis. And yet in many
+sections of their book Baran and Sweezy appear curiously reluctant
+to recognise the innovative force of the large corporation. They
+specifically reject Schumpeter’s visions of ‘gales of creative destruc¬
+tion’ created by ‘competition from the new commodity, the new
+technology, the new source of supply, and the new type of
+organisation’. 6 Instead, they argue that the large corporation’s
+desire to maintain market stability will restrain it from entering
+into fierce competition based on product innovation. The research
+and development programmes of large firms are therefore regarded
+as being, to a large extent, glorified sales promotion the result of
+which is not so much technological innovation as the creation of a
+‘profitable “product-mix’”.7 This approach has been disputed by
+other radical analysists such as Andre Gorz, who suggests that
+in the post-war period product innovation became increasingly
+important as large firms sought to ward off the spectre of market
+saturation.8 Baran and Sweezy’s view of innovation, therefore,
+may even have been inappropriate to the society which they were
+analysing. As we shall see, it is certainly inappropriate to the
+analysis of information capitalism.
+Monopoly Capital explicitly excludes detailed discussion of the
+labour process, and, as a result, its comments on class formation
+are also rather fragmentary. These points, however, were later
+72
+Information Capitalism: an Alternative Analysis
+taken up by other writers, most notably by Harry Braverman,
+whose book Labour and Monopoly Capital offers a clear and
+richly documented analysis of the labour process under monopoly
+capitalism. Braverman’s central argument is this. In order to
+reduce costs, large corporations need not only to make labour
+more productive but also to maximise managerial control over the
+labour process. The result (exemplified in Taylorism) is an extreme
+form of the division of labour, where physical work is reduced to
+its most deskilled and degraded form, while the tasks of planning,
+control and decision making are removed from the workers and
+concentrated in the hands of an expanding managerial and technical
+hierarchy.9 To support this hierarchy, a growing stratum of white-
+collar office workers is required, but here again cost-cutting
+pressures cause deskilling, and the office worker is reduced to a
+level little better (and sometimes worse) than that of the factory
+labourer.10
+Braverman does not see this expanding mass of deskilled labour
+as containing much revolutionary potential. On the contrary, he
+implies that the almost irresistible dominance of monopoly capital
+is depriving workers of the power to influence their own lives. The
+new technical and professional strata, meanwhile, are in an
+ambivalent position - at once exploited and exploiting - and
+therefore unlikely to provide a catalyst for the overthrow of the
+system.11 In this respect he differs from those who, like Serge
+Mallet,12 have seen technicians as a ‘new working class’ possessing
+the power and motivation to effect radical social change.
+Very briefly, then, the model of monopoly capital derived from
+Baran and Sweezy and Harry Braverman can be seen to consist
+of these main elements:
+1 an economy dominated by large corporations whose com¬
+petitive instincts are constrained by a powerful urge to
+mutual self-preservation;
+2 an ever-increasing economic surplus channelled to non¬
+productive uses (the sales effort, militarism and waste) and
+yet always threatening to engulf the system;
+3 a managerial ruling class whose ownership of capital has
+been generalised (i.e. the class as a whole owns most of
+the capital as a whole, but individuals do not normally own
+the particular fragment of capital which they manage);
+4 a large, deskilled and generally passive working class; and
+73
+Beyond Computopia
+5 a stratum of technical and professional workers who, in
+Braverman’s words, constitute a ‘real middle class’, that is,
+their economic position is in effect an intermediate one
+between the controllers and the controlled.
+Automation and Information Capitalism
+The most vital distinction between this model of monopoly
+capitalism and information capitalism lies in the labour process.
+In the pursuit of cost-cutting and automation, something crucially
+important has happened to labour itself.
+In essence, all labour involves the purposeful application of
+human knowledge to the natural world. In its simplest form, this
+application occurred directly, without the intervention of tools
+or machinery. All knowledge was contained within the human
+community, and passed on directly from one generation to another.
+Little by little, however, knowledge came to be embodied and
+stored in other forms. There were two ways in which this occurred:
+firstly, through the development of tools and machinery. These
+not only contained ‘congealed labour power’ but also preserved
+and transmitted accumulating knowledge in such a way as to make
+the process of production easier (and, often, less skilled) for the
+human producer.
+The second way in which knowledge was stored was in written
+form, and later through other visual and auditory media. These
+made it possible for productive information to be transmitted from
+one human being to another without face-to-face contact. Since
+information stored in this way could only be understood by human
+beings, however, it was necessary for people to absorb the
+knowledge (by reading, learning and so on) before it could be put
+to use. Whereas the storing of knowledge in machines tended to
+deskill labour, the storing of knowledge in books increased levels
+of learning. The mechanisation and deskilling of relatively routine
+tasks went hand in hand with a demand for increased levels of
+‘book learning’ in the spheres of supervisory and technical work.
+The central innovation which accompanied the development of
+computing, however, was that recorded instructions (software)
+could now be ‘read’ directly by the machine (hardware) without
+being interpreted by a human intermediary.
+74
+Information Capitalism: an Alternative Analysis
+This innovation has proved to have enormously wide impli¬
+cations. It means, in the first place, that a single machine may be
+made to perform a variety of tasks without alteration to its
+mechanical structure. The wave of computer-based automation
+which is currently occurring in Japan and elsewhere is, for
+this reason, quite different in nature from earlier phases of
+mechanisation which were based on knowledge embodied in the
+structure of the machine.
+Secondly, the information which is fed into the machine enters
+it in the form of impulses which can be transmitted over long
+distances. Even though a human worker is still required to enter
+new instructions into the machine or to alter old ones, the worker
+can now perform these tasks while physically far removed from
+the machine itself. The development of new communications
+networks will greatly increase the practical possibility of this
+separation of worker from machine.
+Ultimately, and most importantly, the creation of software
+implies a revolutionary fission of labour itself. For any task which
+involves logical sequences of thought or movement, it is now
+conceptually possible to extract the knowledge of how to perform
+the task from the mind of the human worker and transfer it directly
+to the machine. In the past, Braverman could correctly observe
+that
+labour, like all life processes and bodily functions is an
+inalienable property of the human individual. Muscle and
+brain cannot be separated from the person possessing
+them. . . . Thus, in the exchange [of labour for wage] the
+worker does not surrender to the capitalist his or her capacity
+to work. The worker retains it, and the capitalist can take
+advantage of the bargain only by setting the worker to work. 13
+But with the use of software in production the situation is
+fundamentally altered. The worker for example, who programs
+the playback robot by guiding its arm through a series of movements
+(which it will then endlessly repeat) does in a very real sense
+‘surrender to the capitalist his or her capacity for work’. The
+physical coming together of worker and machine is sundered,
+and we are left with, on the one hand, machines which work
+automatically, endlessly responding to the instructions provided
+by workers who may be physically far removed from the production
+75
+Beyond Computopia
+site; and, on the other, the increasing channelling of living labour
+into the process of designing, composing and altering those
+instructions themselves. 1 4
+The Production of Information
+The outcome of this fission is that the centre of economic
+gravity shifts from the production of goods to the production of
+innovation - that is, of new knowledge for the making of goods.
+This happens for two main reasons. Firstly, the process of auto¬
+mation enormously increases the speed and reduces the cost
+with which goods can be produced. Given the existing physical
+restrictions on the size of the market, this would rapidly result in
+market saturation and stagnation if corporations did not devote a
+growing share of their resources to the continual alteration and
+upgrading of their products.15 Secondly, as fewer and fewer
+workers are required in the production of goods themselves, so it
+becomes increasingly difficult for corporations to extract profits
+from the exploitation of their manufacturing workforce. Socialist
+analyses of capitalism have generally rested on the idea that this
+exploitation was the primary source of profit. It therefore seems
+to follow that, as the workforce shrinks, either profits will dwindle
+or the level of exploitation will have to rise to impossible levels.
+The inescapable conclusion, some writers believe, is that auto¬
+mation will lead to the spontaneous collapse of capitalism. 16
+Perpetual innovation, however, offers a way out of this trap.
+For one thing, it means that, while the number of people producing
+material goods shrinks, the number of producers of knowledge
+grows. The commodities made by these workers (inventions,
+programs for automated equipment and so on), however intangible
+they may appear, can be bought and sold at a price. The
+corporation, therefore, can exploit the knowledge-producer’s
+labour to create a profit in just the same way as it could exploit
+the labour of the industrial blue-collar worker. But the shift
+towards the production of innovation not only provides a means
+of continuing the traditional methods of exploitation. It also opens
+up a new method for the private appropriation of the economic
+surplus: one which has extremely far-reaching social and economic
+implications. In a moment, we shall examine the way in which this
+76
+Information Capitalism: an Alternative Analysis
+new source of profits works; but first it is necessary to illustrate
+and analyse the tendency for corporations to become producers
+of innovation.
+This tendency underlies the frequent emphasis, in Japanese
+writings on the information society, upon the shift from large-scale,
+standardised production to small-scale, diversified production.
+Rather than concentrating on the cheapest possible production of
+a particular line of goods, the enterprise concentrates on the
+perpetual alteration of product specification and design, so that
+no item is ever allowed to become standardised. This is made
+possible by the new organisational structure suggested by MITI
+(see Figure 2.1, page 12), where computer-automated production
+is closely integrated with a hierarchy of computer-aided design,
+research and management centres.
+Although fully computer-integrated enterprises of the type
+envisaged by MITI have barely begun to take shape in the real
+world, the tendency towards perpetual innovation is already
+evident in automating factories. Take, for example, Masuda
+Seisakusho, a subcontracting company making parts for Honda
+motorcycles. From 1980 the firm’s Hamamatsu factory began to
+introduce robots in arc welding and later in metal pressing. The
+immediate effect of this was to reduce their workforce by 10 per
+cent and the cost of their products by about 30 per cent. With
+further automation, the firm calculated, the unit cost of their
+motorcycle parts could be cut by as much as 50 per cent. 17
+However, this is not the end of the story. As their future plans
+for 90 per cent automation of the factory advance, the company’s
+activities will shift increasingly to software production. In the
+words of the factory manager: ‘While the functions [of robots]
+improve, so the relative importance of the software section
+increases, and we must make preparations so as not to be left
+behind by this trend.’ 18
+In response to these predictions, the company had already (by
+1983) trained 13 of its shop-floor workers in software engineering.
+Falling costs of production, therefore, were going hand in hand
+with increasing emphasis on design and on the diversification of
+products.
+The company has a future policy of strengthening small-scale,
+diversified production by means of robotisation. In this
+factory in particularly . . . preparations are being made in
+77
+Beyond Computopia
+response to the growing variety of makes of motorcycles.
+The main reason given for this is that ‘the need to adjust to
+product diversification’ makes robotisation absolutely
+necessary, and since ‘teaching’ [the robot] is simple, if the
+factory has a positive attitude it can always be ready to meet
+the challenge of the increasingly multiform specification of
+parts. 1 9
+The interpretation implicit in this quotation is that the company
+was obliged to introduce robots in order to keep pace with rapidly
+changing consumer demand. But an alternative interpretation is
+possible: namely, that product diversification is the consequence,
+rather than the cause, of automation.
+When parts for a new model of motorcycle are first developed,
+a good deal of design and programming is necessary. Possi¬
+bilities therefore exist for extracting profit from the labour of
+the workers. Besides, the newly designed parts, when they first
+appear on the market, will probably be unique. Until competitors
+begin to produce similar parts, the company will enjoy a temporary
+monopoly, which will enable it to charge relatively high prices.
+Once automated production is in full swing, however, the situation
+changes. Designs and computer programs, like all forms of
+knowledge, can be used over and over again in the production
+process without ever being ‘used up’. After the new product is
+launched, therefore, hardly any labour is required, as the parts
+pour out in an unending stream from the computer-controlled
+equipment. Competitors may also begin to emulate the design,
+and to produce their own versions at lower prices. The company
+loses its monopoly, and, incidentally, is left with the problem of
+how to employ its now redundant design and programming staff.
+All these pressures will force the company to continue the
+innovative process, perpetually putting employees to work to
+design new parts for different machines, to compose new programs
+for the manufacturing equipment, and so recreate its market,
+restore its monopoly position and maintain the possibility of
+extracting profit from labour.
+This process is not just occurring in Masuda Seisakusho or in
+the motorcycle industry as a whole. It is reflected in the trend
+observed by Hayashi, when he suggested that the ‘information
+costs’ of products would rise relative to their material costs.20
+Many Japanese surveys since then have confirmed the tendency
+78
+Information Capitalism: an Alternative Analysis
+towards what they term the ‘softening of the economy’ - that is,
+the growing importance of ‘soft’ inputs such as research and
+design as against ‘hard inputs’ such as raw materials and direct
+manufacturing labour. Between 1968 and 1978, it is estimated that
+the percentage of workers in all enterprises engaged in indirect
+labour (management, clerical work, planning, design, program¬
+ming and so on), as opposed to direct production, rose from 37
+per cent to 52 per cent.21 A study by MIT1 shows that the main
+areas of growth have been research and development, planning
+and information management.22
+Knowledge and Exploitation
+The discussion so far has been based on the assumption that the
+profitability of enterprises in information capitalism rests on the
+forms of accumulation emphasised by traditional radical theories:
+the exploitation of labour (further refined by the charging of
+monopoly prices). But it is crucial to recognise that the shift in
+emphasis from the production of goods to the production of
+innovation has opened up a quite different source of profit: the
+private expropriation of social knowledge.
+There is, after all, one fundamental difference between the
+commodity production of innovation and the commodity produc¬
+tion of physical objects. In the case of physical objects, various
+sorts of raw materials are used in production. As long as these
+materials are bought in a competitive market, they must be paid
+for at a price which approximates to their cost of production. So,
+when people seek the sources of exploitation in capitalism, they
+normally look for them, not in the methods by which raw materials
+are obtained, but in the labour process by which these materials
+are turned into finished products.
+But in the production of knowledge the main raw material is
+. . . knowledge itself. In other words, new ideas are formed by
+combining existing ideas and data in ways which are (sometimes)
+undreamed-of or (far more often) merely superficially different.
+Whereas the knowledge which comes out of this commercial
+production process is the private property of the corporation,
+fenced around with monopoly barriers which endow it with market
+value, the knowledge which goes in as raw material is mostly social
+79
+Beyond Computopia
+knowledge, produced and owned jointly by society as a whole.
+The process which uses social knowledge to create private know¬
+ledge can generate profits far larger than those which could be
+obtained from the simple exploitation by the corporation of its
+workforce.
+To explain this more clearly, we might consider an example
+such as the projects sponsored by the Japanese government for
+the development of new materials for integrated circuit (IC)
+production (see page 37). These projects clearly involve fairly
+substantial investments in laboratory buildings and equipment, but
+ultimately the crucial element in their success is the knowledge
+which the research team can bring to their task. This knowledge
+can be envisaged as consisting of two levels. The lower level is the
+basic ‘infrastructure’ of general knowledge - the understanding of
+language, the rules of social behaviour and so forth - upon which
+more specialised scientific knowledge is constructed. This lower
+level of knowledge is mostly acquired outside the framework of
+economic exchange, through parental education, social intercourse
+and so on. The higher level of knowledge consists of scientific
+expertise itself: knowledge, perhaps, of chemistry or electronic
+engineering. This, too, is in theory freely available: most of it is
+contained in textbooks to which the reader can have free access
+in libraries. In practice, however, its very complexity means that
+only a privileged few can obtain this knowledge, normally through
+the state-financed but highly selective education system.
+The secret of large enterprises (in this case, heavily backed by
+the government) is their ability to bring together a number of
+highly educated individuals whose knowledge, of limited use when
+dispersed, can when pooled produce very profitable results. The
+recruitment of these research workers may not even be an
+extremely expensive process for the corporations concerned.
+Scientists in Japan are reasonably well paid, but are often more
+interested in the quality of the working environment than in
+financial reward alone. The average yearly income of an ordinary
+research worker in 1982 was around US$17,000, far lower than
+that of a manager or doctor, and not much different from that of
+a bus driver. Researchers on prestigious projects like the next-
+generation IC projects can expect considerably higher incomes,
+but these are mere drops in the ocean when compared to the
+enormous monopoly profits which firms can expect to reap from
+the patenting and application of new IC technology.
+80
+Information Capitalism: an Alternative Analysis
+Information economist Imai Kenichi observes that there is a
+perpetual tendency for ‘private knowledge' to become ‘public
+knowledge’. New ideas inspire imitation; patents and trade secrets
+cannot be maintained for ever. For this reason, information flows
+from the private control of large corporations into the ever-
+deepening pool of social knowledge, and so, Imai believes, the
+power of economic oligopoly is diluted.23 But in this respect Imai’s
+analysis is rather like the observation of a meteorologist who sees
+rain falling from clouds but does not see the process by which
+evaporation from the earth replenishes the clouds. Corporations
+use their power to draw from the pool of social knowledge the
+information needed to create innovation, and it is only when they
+have extracted monopoly profits from that innovation that they at
+last allow it to flow back into the realms of public knowledge. To
+put it another way, corporations make use of existing knowledge -
+which has use value but not exchange value - in inventive activity.
+This activity is supported (as K. J. Arrow puts it) ‘by using the
+invention to create property rights’.24 Property rights enable the
+corporation to fence off the new corner of knowledge from the
+public and to make a profit from its application, and it is only
+when profits have been obtained and the invention is obsolescent
+that it is returned to the domain of public use.
+Information capitalism, therefore, not only exploits the labour
+of those directly employed by corporations, but also depends,
+more than any earlier form of economy, on the indirect exploitation
+of the labour of everyone involved in the maintenance, transmission
+and expansion of social knowledge: parents, teachers, journalists-
+in the end, everybody. The old society in which the microcosmic
+exploitation of the worker by her/his boss precisely mirrored the
+macrocosmic exploitation of the proletariat by the ruling classes is
+replaced by a society where the crucial struggle (in Alain Touraine’s
+words) is that ‘between the different kinds of apparatus and user -
+consumers or more simply the public - defined less by their
+specific attributes than by their resistance to domination by the
+apparatus’.25
+More precisely, the economic system itself becomes a vast
+mechanism for converting the knowledge created by society into
+a source of corporate profits: profits which are then redistributed
+to the few on the basis of their financial stake in the corporate
+system.
+81
+Beyond Computopia
+Competition and Information Capitalism
+The picture of competition which emerges from this analysis, then,
+is distinctly different from the picture suggested by Baran and
+Sweezy. Theirs is essentially an oligopolistic model, where a
+handful of giant firms, producing relatively standardised products,
+conspire either overtly or covertly to maintain prices at a particular
+level. In information capitalism, however, we have something
+much closer to the classical model of monopolistic competition, in
+which the corporation’s ability to market a product slightly different
+from anything offered by its competition allows it temporarily to
+reap monopoly profits. If the product is successful, however,
+competitors will rapidly imitate it (or, more probably, produce
+their own slightly improved version). Prices and profits will fall,
+and the development of new products will be necessary to restore
+the profitability of the innovating corporation.
+This perpetual leap-frogging of innovation, where firms inces¬
+santly strive to keep one step ahead of their competitors and so
+avoid the trap of falling prices, is vividly illustrated by the case of
+the microchip industry, which follows regular cycles of boom and
+crisis as new products come on to the market and old products
+lose their value.
+From this it will be clear that Baran and Sweezy’s concept of a
+rising economic surplus is invalid in the context of information
+capitalism. Here, the processes of research and development,
+design and marketing are not unnecessary excrescences which
+serve only to absorb the cancerous growth of monopoly profits,
+but are an absolutely vital source of profit itself.
+On the other hand, this analysis offers no support for the
+theories of those, like Imai, who have argued that current techno¬
+logical change is reducing monopoly power and re-creating a
+competitive form of capitalism.26 Imai reaches this conclusion by-
+contrasting traditional heavy industries, where massive capital
+investment raised high barriers to entry, with the new ‘information¬
+intensive’ industries, where capital costs may be lower and markets
+therefore more ‘contestable’.2 7 But this approach fails to recognise
+that, in the environment of perpetual innovation, the main barrier
+to entry arises from the large corporations’ power to mobilise
+knowledge resources (in the form of research teams, patents,
+accumulated know-how, data collections and so on) which their
+82
+Information Capitalism: an Alternative Analysis
+small competitors cannot hope to emulate. The power of know¬
+ledge to protect monopoly is clearly illustrated by the case of the
+Japanese trading sector, where accumulated know-how rather than
+high capital costs have for many years ensured the continued
+dominance of the ‘big six’ trading companies.
+The emergence of information capitalism, then, does not have
+an immediate or obvious tendency either to increase or to decrease
+the economic surplus, but instead sets in motion two counteracting
+forces. On the one hand, the automation of production, and the
+accompanying mechanisation of many administrative, research and
+design activities, lowers the costs of ‘reproducing the system’ -
+that is, of producing the goods consumed by the workforce and of
+replacing old machinery with new. From this point of view, the
+processes which Baran and Sweezy saw as inflating the economic
+surplus continue and are actually intensified. But at the same time
+the shift towards knowledge production has a quite different effect
+on the costs of production. The growth of a stratum of research
+and design workers requires the associated development of an
+expanding sphere of education and service activities. From the
+employer’s viewpoint the cost of a scientific or technical worker is
+inevitably higher than that of an unskilled manual worker, for the
+scientific worker must not simply be fed and clothed but also
+provided with a steady flow of information through books, mass
+media and so forth, and offered a living environment conducive
+to mental effort. In macroeconomic terms, the self-replication of
+information capitalism involves not only the replacement of the
+physical factors of production (machinery and labour) but also the
+conservation and transmission from one generation to another of
+the complex structure of knowledge, technology and culture which
+makes perpetual innovation possible.
+Summary
+The main characteristics which separate information capitalism
+from Baran and Sweezy’s model of monopoly capitalism, then,
+can be summed up like this:
+1 In information capitalism, the progressive automation of
+manufacturing causes a shift in the focus of corporate
+83
+Beyond Computopia
+activity from the production of goods to the production of
+new information.
+2 This results in a corporate structure where large firms,
+rather than colluding to maintain oligopoly prices, use their
+innovative activity to acquire temporary monopolies of
+particular areas of production.
+3 In this situation, oligopoly no longer results in an ever-
+rising surplus. Rather, corporations are able to tap a new
+source of profit by their use of freely obtained social
+knowledge to create private knowledge.
+4 Information capitalism forms a complex and apparently
+self-regulating system in which profit derived both from
+the direct exploitation of the corporate workforce and from
+the indirect exploitation of a mass of ancillary service
+workers is channelled through large firms into the hands
+of the managerial ruling class.
+Whereas most writings on the information society present a
+picture of a harmonious system where social conflicts diminish and
+technological change brings equal benefits to all, this alternative
+analysis obviously implies the survival, in new forms, of old
+antagonisms between those at the top and those at the bottom of
+the economic structure. Whether the new technologies will affect
+the working lives of those at the bottom in the ways predicted by
+Braverman is a question which we shall need to explore in later
+chapters. At present it is sufficient to suggest that, although the
+new technologies bring many genuine social benefits, neither the
+benefits nor the costs are equally distributed throughout society.
+Like older forms of capitalism, the new system is a paradoxical
+one. By linking profit to innovation, it gives new impetus to the
+eternal human desire to discover and create new knowledge, but
+at the same time, the content of this new knowledge is distorted
+precisely by the fact that it emerges from the pursuit of profit.
+Information capitalism not only exploits the mass of social know¬
+ledge but also alters its structure and influences the patterns of
+the development of knowledge. It possesses the potential to liberate
+human individuals from material want and physical drudgery, but
+incorporates them more firmly than ever into a pervasive, complex
+and exploitative social system whose workings are difficult to
+unravel and to challenge.
+In spite of this, the system is not an all-powerful or an
+84
+Information Capitalism: an Alternative Analysis
+indestructible one. In fact, in many ways it is very fragile. Its
+survival rests, not only on the ability of corporations to produce a
+never-ending stream of innovation, but also (most importantly)
+on the capacity of the market to absorb the never-ending stream
+of new products. This is made more difficult by the fact that
+automation is being applied to the production of information as
+well as to the production of material goods. The spectres of a
+shrinking workforce, unemployment and under-consumption are
+always present. Japan so far has avoided these evils, but even
+there (as we shall see in the next chapter) the problems are
+somewhat greater than they at first appear.
+Notes
+1 For example, E. Mandel, Late Capitalism, London, New Left Books,
+1975; Tokita, Yoshihisa, Gendai Shihonshugi to Rodosha Kaikyu,
+Tokyo, Iwanami Shoten, 1982.
+2 P. Baran and P. M. Sweezy, Monopoly Capital, Harmondsworth,
+Pelican Books, 1968.
+3 Ibid., pp. 23-4.
+4 Ibid., ch. 3.
+5 Ibid., pp. 78-80.
+6 J. Schumpeter, Capitalism, Socialism and Democracy , quoted in
+Baran and Sweezy, Monopoly Capital, p. 81.
+7 Ibid., p. 134.
+8 A. Gorz, ‘Technology, Technicians and Class Struggle’ in A. Gorz
+(ed.). The Division of Labour, Brighton, Harvester Press, 1978,
+pp. 163-4.
+9 H. Braverman, The Degradation of Work in the Twentieth Century
+Labour and Monopoly Capital, New York and London, Monthly
+Review Press, 1974, Parts I and II.
+10 Ibid., ch. 15.
+11 Ibid., ch. 18.
+12 S. Mallet, La Nouvelle Classe Ouvriere, Paris, Editions du Seuil,
+1963.
+13 Braverman, Degradation of Work, p. 54.
+14 The preceding paragraphs are adapted from my earlier article,
+‘Robots and Capitalism’, New Left Review, no. 147, 1984, 109-21.
+15 Gorz, ‘Technology, Technicians and Class Struggle’, p. 164.
+16 E.g. Mandel, Late Capitalism.
+17 This description is derived from Seisan Kikaku Chosakai (ed.),
+85
+Beyond Computopia
+Nihon no Robotto, Tokyo, Seisan Kikaku Chosakai, 1983, pp. 113—
+18.
+18 Quoted in ibid., p. 112.
+19 Quoted in ibid., p. 112.
+20 Hayashi Yujiro, Johoka Shakai, Tokyo, Kodansha, 1969, pp. 64—5.
+21 Mirai Kogaku Kenkyu-sho, Kimmu Taiyo to Komyunikeshon ni
+Kansuru Shoraigata no Kenkyu, Tokyo, Mirai Kogaku Kenkyu-
+sho, March 1983, p. 28.
+22 Ibid., p. 29.
+23 Imai Kenichi, Joho Nettowaku Shakai, Tokyo, Iwanami Shinsho,
+1984, pp. 55, 142.
+24 K. J. Arrow: ‘Economic Welfare and the Allocation of Resources
+for Invention’ in D. M. Lamberton (ed.), Economics of Information
+and Knowledge, Harmondsworth, Penguin Books, 1971, pp. 141-59
+(quotation is from p. 149).
+25 A. Touraine, The Voice and the Eye (trans. A. Duff), Cambridge,
+Cambridge University Press, 1981, p. 7.
+26 Imai, Joho Nettowaku Shakai.
+27 Ibid., pp. 137-42.
+86

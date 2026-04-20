@@ -1,0 +1,1307 @@
+A Brief History of
+Chinese Cybernetics
+To open a Chinese-language work on urban management or artifi-
+cial-intelligence-augmented planning is to encounter a cybernetic
+world that is both familiar and unfamiliar. The transliterated names
+of American and European theorists and thinkers will soon be-
+come recognizable, but they will sit alongside names—Chinese, of
+course, but also foreign figures—mostly unknown outside of the Chi-
+nese-speaking world, as well as concepts that do not have an obvious
+correlative in translation. This world is not often represented in En-
+glish-language accounts of cybernetics.
+Beginning from the foundation of the American scientists and
+mathematicians who were involved in the wartime establishment and
+post-war promotion of the field,1 and continuing through the transdis-
+ciplinary fragmentation of the 1960s and 1970s, popular histories of
+cybernetics may have room for experiments beyond the industrialized
+West, but, despite Chinese engagement with cybernetics in theory and
+practice since the 1950s, these works do not offer serious treatments
+of Chinese cybernetics. 2 Chinese experiments with and applications
+of cybernetics seem to represent a scholarly lacuna in English. Since
+cybernetics has been embedded so deeply in Chinese popular, sci-
+entific, and political thought, scholarly work on other topics has
+1 Yehuda Rav, ‘Perspectives on the History of the Cybernetics Movement:
+The Path to Current Research Through the Contributions of Norbert Wiener,
+Warren McCulloch, and John von Neumann’. Cybernetics and Systems 33, no. 8
+(2002): 779–804, is typical of histories of the field in starting with Norbert Wiener
+(1894–1964), since he coined the term ‘cybernetics’. The other key figures are
+Warren McCulloch (1898–1969), pioneer of neural modeling, mathematician John von
+Neumann (1903–1957), and Claude Shannon (1916–2001), the theorist who gave us
+what we now call information theory (he is kept out of the title of the article but given
+equal standing in the text).
+2 Ronald R. Kline’s The Cybernetics Moment, or Why We Call Our Age the
+Information Age (Baltimore: Johns Hopkins University Press, 2017), for example,
+mentions cybernetic experiments in the Soviet Union and Chile, but China is only
+referred to in passing as a Cold War rival of the United States. The same is true
+for Thomas Rid’s Rise of the Machines: A Cybernetic History. (New York: W.W.
+Norton & Company, 2017). These are popular works on the subject, not necessarily
+pitched at an academic readership, but there is little scholarly work to fill the gap.
+Dylan Levi King
+172 A BRIEF HISTORY OF CHINESE CYBERNETICS
+touched on the expanded uses of control theory, 3 but there are few
+accounts of Chinese cybernetics that spread across disciplines and
+time periods. 4
+This begs the question: Is there something called ‘Chinese cy-
+bernetics’, a discrete technical practice, or should we understand it as
+merely a department of Western cybernetic thought? To make a pitch
+based solely on novel terminology and unfamiliar thinkers will not be
+enough to convince either the sceptic or those who might be open to
+considering the uniqueness of Chinese cybernetics. This essay is, rath-
+er than a definitive answer to the question, simply an invitation to go
+a few layers deeper; to scan through the recent history of cybernetic
+thought and consider the implications of its role in Chinese politics and
+culture (and also to think about the influence of Chinese politics and
+culture on cybernetic thought).
+My account of Chinese cybernetics begins in familiar territory.
+The figure of Qian Xuesen, who laboured alongside his fellow cyber-
+neticists in the American defence establishment, will be our guide. He
+will take us from early cybernetic experiments in rocket guidance and
+firing controls, back to China, where his involvement in the state scien-
+tific apparatus and close contact with the leadership of the Communist
+Party of China reveals the cybernetic basis of events as diverse as the
+Great Leap Forward, the management of marketization during the Re-
+form and Opening, the 1983 Strike Hard Campaign, and the introduc-
+tion of restrictive family planning policy.
+Unwrapping Qian’s theoretical contributions to cybernetics in
+the form of systems engineering, metasynthetic wisdom, and open,
+complex, giant systems, provides an entry point to unfold what seems
+to be a distinctly Chinese form of cybernetic thought and concep-
+tion of cybernetics. Qian’s detour into parapsychology is sometimes
+dropped from other accounts of his life, perhaps out of a sense of
+3 I am thinking here of books by Susan Greenhalgh and Xiao Liu. In Just
+One Child: Science and Policy in Deng’s China (Berkeley: University of California
+Press: 2008), Greenhalgh introduces the idea of ‘sinified cybernetics’, which I
+am expanding on here, in the book’s chapter on missile scientist and population
+control planner Song Jian. Xiao Liu’s Information Fantasies: Precarious Mediation
+in Postsocialist China (Minneapolis, University of Minnesota Press, 2019) covers at
+length the adoption of information theory in the culture fever ‘wenhuare’ of the 1980s.
+4 At present, the most ambitious and focused account of Chinese cyber-
+netics can be found in Wang Hongzhe and Jiang Yuan, ‘Seeking for a Cybernetic
+Socialism: Qian Xuesen and the Transformation of Information Politics in Socialist
+China’, CAC Editorial 1 (2019): 127–53.
+173DYLAN LEVI KING
+embarrassment, but it is included here as it provides important insights
+in to his later work. The account closes with the state’s response to
+the COVID-19 pandemic, which offers an opportunity to see Chinese
+cybernetics in an advanced state. It also provides an opening to evalu-
+ate the successes and failures of Chinese cybernetics since the 1950s.
+A Chinese Norbert Wiener?
+Cybernetics in China does not begin or end with Qian Xuesen. There is
+a prehistory, of course, that includes Li Yurong, the brilliant mathema-
+ticians of Tsinghua, who welcomed Norbert Wiener to the country in
+1936; 5 one could even count the engineers of clockwork devices in pre-
+modern China as part of this history. Qian, however, is a key !gure, given
+that he was present at the wartime moment in American cybernetics and
+carried his version of that particular technical practice back to China.
+Born in 1911, Qian was the son of a provincial official who took up
+a post in the government of the Republic of China. Qian went to the
+capital’s top schools. His first love was locomotives, followed by an
+interest in aeroplanes. In 1935 he received a Boxer Indemnity Scholar-
+ship funded by the US government, and jumped at the chance to study
+aeronautical engineering. After a brief stint at MIT, he left for the West
+Coast to join Caltech’s Guggenheim Aeronautical Laboratory and work
+under theoretician Theodore von Kármán.
+Those who recall their time with Qian in Pasadena and Cambridge
+describe him as a genius. He rubbed shoulders with luminaries like Jack
+Parsons, who would fall to the occult, and Frank Malina, who would be
+lured away by utopian communism. Qian, meanwhile, cut a conven-
+tional figure. He held himself aloof from worldly affairs. He was an en-
+gineer; he built what he was asked to build, without too much concern
+for what uses it might be put to. He worked as diligently for Franklin
+Roosevelt and Harry Truman as he did—once the Americans ejected
+him—for Mao Zedong and Deng Xiaoping. In 1945, he met Wernher von
+Braun in Bavaria; they spoke about wind tunnels. 6 The only reason the
+US generals trusted a ‘resident alien’ to come along on the Nazi debrief
+5 Wei Hongsen, ‘Norbert Wiener at Qinghua University’, in Chinese Studies in
+the History and Philosophy of Science and Technology, ed. Dainian Fan and Robert
+S. Cohen (Dordrecht: Springer, 2013), 447–51.
+6 Iris Chang, Thread of the Silkworm (New York: Basic Books, 1999), 112.
+174 A BRIEF HISTORY OF CHINESE CYBERNETICS
+was that he was disinterested, but not disloyal. In his five years working
+with the highest levels of military clearance, there was never even a
+rumour of espionage.
+In 1949, the FBI checked up on Qian. Their job was to smear him as
+a communist, but they could not find much. With Caltech professors,
+finding a cause was usually easy enough; attendance at the wrong
+Young Democrats function or a favourable opinion of Stalin expressed
+to a friend would suffice. Qian, though, spent his free time at home
+with his wife and young son, and was not known for sharing political
+remarks of any sort. Caltech chemist Gustav Albrecht admitted in an FBI
+interview that he tried to sell his Chinese colleague on the Soviet worker’s
+utopia, but recalled Qian reacting with a ‘typical aloof oriental attitude’.7
+His work with the government was itself a twist of fate. Within a
+year of Qian’s arrival, late in 1936, the military and their contractors
+turned up at Caltech, answering the call to discreetly ensure the coun-
+try was on a par with the German military. When war was declared,
+funding poured into Guggenheim Aeronautical Laboratory at the Cali-
+fornia Institute of Technology (GALCIT) from the military, and his work
+was deemed indispensable to the American war effort. Qian found him-
+self among the scientists and strategists who had, in the final years
+of the war, worked on crafting military-industrial policy for future con-
+flicts. He worked with von Kármán on an ambitious classified report
+for the Army Air Forces Scientific Advisory Group; titled Toward New
+Horizons, it extrapolated a radical vision of what aerial warfare might
+look like decades in the future. He had access to classified defence
+projects, a seat on the US Air Force Scientific Advisory Board, and a
+gig consulting on the Manhattan Project.
+The agents tailing Qian as he meandered around Pasadena in his
+Buick could not have known much about this classified work. Their job
+was to rebalance the post-war political order; Hoover and McCarthy
+had begun rooting out suspected communists and their sympathizers.
+At Caltech, the investigation focused on Sidney Weinbaum, a member
+of the Jet Propulsion Laboratory. A Ukrainian Jew who had fled the Bol-
+sheviks in the 1920s, Weinbaum was accused of having concealed his
+membership of the Communist Party of the United States (CPUSA) to
+receive clearance for wartime defence contracts. Weinbaum and Frank
+Malina were comrades, and it was Malina who had introduced Qian
+7 Federal Bureau of Investigation, ‘Tsien Hsue-Shen’ FOIPA No. 1126972-000, 26.
+175DYLAN LEVI KING
+to Weinbaum. 8 It was the sort of connection McCarthy’s agents were
+trained to sniff out.
+After the FBI knocked on his door in the summer of 1950, Qian
+tendered his resignation to Caltech and made ready to return to China.
+Even his FBI files detailed that he was never a fellow traveller, but he
+could predict the treatment he would receive regardless. When the Im-
+migration and Naturalization Service got wind that Qian was planning
+to leave, they detained him based on testimony from informants that he
+had joined CPUSA in 1938. Qian and his family were kept in legal limbo
+for five years. The Americans feared that Qian would carry his knowledge
+of ballistic missiles off to China or the Soviet Union, so they wanted to
+put him on ice until his knowledge became obsolete. But his knowledge
+of American defence technology—probably less sophisticated than that
+already possessed by the Soviet's People's Commissariat for Internal
+Affairs (NKVD)—was secondary to his abilities. During the years of qua-
+si-house arrest, he began a dive into the novel !eld that would undergird
+his work in decades to come: cybernetics.
+He had first been exposed to Wiener’s theories of cybernetics
+in his aerospace work. It was how missiles were guided: a controller
+receives information about velocity and pitch, sends information to
+servomechanisms to make changes, and then receives updated in-
+formation in a feedback loop. Engineering Cybernetics, a book Qian
+wrote during his detention and published in 1954, theorized control of
+complex and interrelated systems. His conception of engineering cy-
+bernetics, or systems engineering (xitong gongcheng) as it came to be
+known, was not merely an application of cybernetics to engineering,
+but an engineering science that subsumed control theory altogether. 9
+In the end, his limbo was resolved when the Americans traded
+Qian in a prisoner exchange in late 1955. One of the greatest minds of
+the US defence establishment was swapped for eleven pilots captured
+by the People’s Liberation Army in Korea.
+8 Chang, Silkworm, 82.
+9 While this term, ‘systems engineering’, has some overlap with the engineer-
+ing management field of systems engineering, it has come to mean something
+closer to what is referred to in English as ‘systems cybernetics’, which refers to
+the marriage of control theory, second-order cybernetics, systems theory, and
+information theory. In Angela Xiao Wu’s look at communication theory in China
+(‘Journalism via Systems Cybernetics, The Birth of the Chinese Communication
+Discipline and Post-Mao Press Reforms’, History of Media Studies 2 (2022)), she
+suggests that the terms ‘systems engineering’ and ‘systems cybernetics’ can be
+used interchangeably.
+176 A BRIEF HISTORY OF CHINESE CYBERNETICS
+Advising a nuclear China and the Great Leap Forward
+Qian Xuesen's return to China was as unwittingly well-timed as his arrival
+at Caltech. The ideological reform movement that targeted previous re-
+turnees had died down. The Science Planning Commission of the State
+Council made use of his assistance in putting together a twelve-year
+programme for scienti!c development.10 Qian knew that China’s priority
+had to be nuclear weapons and a ballistic missile to deliver them. He told
+the leadership that they needed two bombs—the atomic bomb and the
+intercontinental ballistic missile—and one satellite. The Soviet Union had
+supported the construction of a reactor in Gansu to enrich uranium, and
+eventually gave tentative support for a weapons programme. They passed
+along rockets, as well as plans for their !rst-generation RDS-1 nuclear war-
+head.11 Soviet engineers had used plans li#ed by communist agents from
+the same Anglo-American programme that Qian had consulted on.12 So-
+viet support soon dried up, however. The Second Taiwan Straits Crisis in
+1958 rattled Nikita Khrushchev. With visions of Chairman Mao sending a
+Tupolev bomber equipped with a doomsday device over Taipei and trig-
+gering Armageddon, he ordered a pause on nuclear assistance.13
+To take up the slack, the Chinese government sanctioned tri-
+al-and-error approaches. The efforts of Qian and his colleagues were
+successful; the first bomb went off in 1964. That was not yet enough.
+Two years later, they strapped a nuclear warhead to a Dongfeng-2 me-
+dium-range ballistic missile, launched it from a pad in Inner Mongolia,
+and struck a test site in Xinjiang, a testament to the skill of Chinese
+10 Qian was nominally in charge of aeronautical work at the Institute of
+Mechanics, but his advisory work took precedence. Many of Qian’s recommenda-
+tions were contained in a text he submitted to the Science Planning Commission
+of the State Council, outlining proposals for building a national aerospace indus-
+try, but he consulted on other aspects, as outlined in Zhang Jiuchun and Zhang
+Jiuchun, ‘Guihua kexue jishu, 1956–1957 nian kexue jishu fazhan yuanjing guihua de
+zhiding yu shishi’ (Planning science and technology: the formulation and imple-
+mentation of the 1956–1957 long-range plan for scientific and technological devel-
+opment), Zhongguo kexueyuan yuankan 34, no. 9 (2019): 983. His ideas for the plan
+went far beyond the modest suggestions of Chinese and Soviet experts. He had
+a direct hand in writing ballistic missiles, computers, semiconductor technology,
+wireless control systems, automation, and atomic energy into the plan; see He
+Zuoxiu, ‘Qian Xuesen yu shi’er nian kexue guihua’ (Qian Xuesen and the twelve-
+year programme for scientific development), Kexue shibao (Science times), 19
+September 2011.
+11 Shen and Xia, ‘Between Aid and Restriction’, 97.
+12 Pondrom, The Soviet Atomic Project, 224.
+13 Shen and Xia, ‘Between Aid and Restriction’, 110.
+177DYLAN LEVI KING
+control theorists.14 Qian’s role in helping China develop the bomb is
+still widely celebrated, but concurrent events would serve to give him
+a black mark in the history books.
+The Great Leap Forward was underway at the same time. Today, it
+is not a period typically associated with scientific progress, but at the
+time, the Leap was tied to the technological Marxist utopianism of the
+Twelve-year Plan, faith in the potential of central industrial planning,
+and, through Qian, cybernetic projects. The Great Leap Forward was
+based on two central projects: mass mobilization for industrial prog-
+ress, and optimization of agricultural production. Its industrialization
+efforts proceeded from the idea that bottlenecks could be eliminat-
+ed with mobilization. The Great Leap Forward’s agricultural schemes,
+meanwhile, drew on scientific theories; Chinese agronomists devised
+‘deep ploughing’, while experiments in animal husbandry were under-
+written by Trofim Lysenko’s genetic theories.15
+In a 1958 article, Qian proposed a series of advances that he be-
+lieved could be made in agriculture within the next ten years. The future,
+he said, would see artificial weather modification, industrial process-
+es introduced to farming, biomass fuel solving the energy shortages,
+a healthier diet via advances in algae farming, and a systemic under-
+standing of solar energy boosting agricultural productivity.16 The article
+closed with a diagram drawing on Qian’s ideas about systems engineer-
+ing. He illustrated agriculture as a complex, holistic system, with solar
+energy connected through agriculture and industry to food, culture, and
+clothing. It is clear that Qian saw the Great Leap Forward as a potential
+revolution in the application of technology—including cybernetics and
+systems theory—to economic, social, and cultural problems.
+The realities of the Great Leap Forward are now infamous. In the
+countryside, Lysenkoist schemes led to chronic soil infertility, and
+crops were occasionally left to rot on the field. Peasants starved on
+14 Minor, ‘China’s Nuclear Development Program’, 573.
+15 For a discussion of those theories as deployed by Chinese agronomists,
+see Zhu Xianling, Ding Zhaojun and Hu Huakai. ‘The Deep Plowing Movement of
+the “Great Leap Forward”’. In Agricultural Reform and Rural Transformation in
+China since 1949, edited by Thomas DuBois and Huaiyin Li, 74–100 (Leiden: Brill
+Academic, 2016)
+16 Qian Xuesen’s 1958 article for Science for the Masses (Kexue dazhong)
+is titled ‘Looking ten years into the future—after the outline for development of
+agriculture is realized’ (‘Zhanwang shi nian—nongye fazhan gangyao shixian yihou’.
+The title of the article makes clear that these were predictions for the future, but
+this aspect was downplayed when it was reprinted.
+178 A BRIEF HISTORY OF CHINESE CYBERNETICS
+collective farms. It is also obvious now that Qian, despite being occa-
+sionally pressed into catching flies and digging latrines, did not have
+access to a full picture of what was going on. In Beijing, Qian instead
+watched computers arriving from the Soviet Union and Chinese sci-
+entists taking their first steps toward reverse engineering these ma-
+chines.17 He even helped send mathematician Hua Luogeng to introduce
+critical path organizational techniques to factories and farms as part of
+a short-lived science of operations research and linear programming
+movement.18 The interest in and application of operations research,
+points to another technical characteristic of the Great Leap Forward
+period, which was seeking solutions to practical issues in agriculture,
+or other aspects of state planning, through the marshalling of statistics
+in new computer systems. While this fell by the wayside during the Cul-
+tural Revolution,19 the approach—seeking statistical rationality and ratio-
+nales—appeared again in later systems engineering experiments.
+It was the start of a pattern that would play out repeatedly
+throughout Qian’s career in China; from his place at the centre, the
+political structure appeared to have a level of organization and capac-
+ity that simply did not play out in the rest of the country. Moreover,
+the main force guiding how scientific proposals were interpreted and
+carried out was not the voice of Qian or his colleagues, nor sophis-
+ticated cybernetic feedback loops, but Maoist political discipline. To
+Qian, the centralization of agricultural production did not mean cadres
+demanding unfeasible quotas, but a rational system to facilitate early
+experiments in fertilizer distribution, and in the use of advanced weath-
+er forecasting to direct nationwide crop planting. Qian found himself
+dragged into the propaganda effort when major newspapers printed a
+misleading excerpt from an article he had written about ten-year pros-
+pects for agricultural reform. 20 They selectively clipped a line stating that
+17 Audette, ‘Computer Technology in Communist China, 1956–1965’, 657.
+18 Fu, ‘Yunchouxue zai Zhongguo de zaoqi chuanbo (1956–1965)’ (The early
+spread of operations research in China (1956–1965)), 1. For a less technical dis-
+cussion of operations research and linear programming during the Great Leap
+Forward, cf. Swetz, ‘The ‘Open-Door’ Policy and the Reform of Mathematics
+Education’, 463–65.
+19 Hudeček, ‘Hua Loo-Keng’s Popularization of Mathematics and the Cultural
+Revolution’, 88.
+20 Wang, ‘The Making of an Intellectual Hero’, 358. For Chinese-language dis-
+cussion of the controversy that still surrounds Qian and the Great Leap Forward
+see ‘Qian Xuesen lao xiansheng ji buxu wenguoshifei, ye buxu daoqian’ (Respected
+179
+teacher Qian Xuesen has no need to conceal his errors nor ask for forgiveness)
+and Li, ‘Shuohua shangren’ (Hurting people with his words by supporting the Great
+Leap Forward: another side of Qian Xuesen).
+21 Becker, Hungry Ghosts, 77.
+22 I. Chang, Thread of the Silkworm, 248.
+23 Hua, ‘Wenge zhong de Qian Xuesen’, 12.
+24 The first was the 1965 article ‘Dui suowei “renlei lvxing de jixian” de yijian’
+(Opinions on the so-called limits of human travel) in a popular scientific maga-
+zine; the second was ‘Zhongshen bu wang Mao zhuxi de qinqie jiaohui’ (Always
+remember Chairman Mao’s instructions), which appeared in Renmin ribao
+(People’s daily).
+DYLAN LEVI KING
+productivity had not yet reached its possible ‘ideal’ peak and spun it into
+the ongoing campaign for cadres to be more ruthless in their enforce-
+ment of The Leap policies. As a result, he came to be forever associated
+in the minds of some with the excesses of the period. 21
+Within a year, the policies of The Leap began to be ignored by
+commune cadres, and then officially reversed by the central author-
+ities. The operations research specialists went back to work in the
+defence industry. Officials abandoned schemes for the centralization
+of agricultural planning and cybernetic management. Control over ag-
+ricultural policy was ceded to the pragmatists led by Liu Shaoqi and
+Deng Xiaoping. Their agricultural policy was one of decentralization,
+with farmers allowed to do what they liked once state quotas were
+filled—a policy not suited to central planning, cybernetic or otherwise.
+But the pragmatist programme did not last much longer than The Leap.
+Within a year of Liu and Deng returning to prominence, the Socialist Ed -
+ucation Movement kicked into high gear. The pragmatists were tarred
+as ‘right-deviationists’. Experimentation was out of fashion.
+The importance of Qian to the defence programme and the sup-
+port of Zhou Enlai sheltered him from the worst of it. 22 He managed to
+dodge the fate of criticism, struggle sessions, and hard labour met by
+many of his colleagues during the Cultural Revolution. When an armed
+struggle broke out between technicians and scientists at the Seventh
+Ministry of Machine Building—which served as the headquarters of
+the ballistic missile programme—he had the luxury of staying home. 23
+Publicly, he went silent in these years. Qian’s name appeared only spo-
+radically in the newspapers, announcing political appointments or at-
+tached to advances in the space programme. In his collected writings
+there is a gap between a 1965 article on space exploration and a for-
+mulaic September 1976 memorial to Chairman Mao. 24
+180 A BRIEF HISTORY OF CHINESE CYBERNETICS
+Cybernetics and opening up
+By the time Qian Xuesen returned to the public eye in the late 1970s,
+he had turned again to the promise of cybernetics. State cybernetics
+projects had never been possible before. Political instability pre-empt-
+ed any attempts to overcome China’s limited computing power; an-
+tagonism toward any ideas associated with the Soviet Union, the
+standard-bearer for socialist cybernetics, made the idea politically
+dangerous. By 1978, though, Deng had tamed the chaos.
+Qian went to work spreading the gospel of systems engineering.
+He worked with his protegé, the Soviet-educated missile guidance ge-
+nius Song Jian, on a revised edition of Engineering Cybernetics. The
+new release took into account developments since 1954 in information
+theory, control theory, systems theory, operations research, and man-
+agement science. In a 1978 article for state media, Qian described sys-
+tems engineering as the ‘technology of organizational management’
+(zuzhi guanli de jishu). 25 In Qian’s conception, systems engineering was
+a system that sat above applied science (jishu kexue), encompassing
+cybernetic theory, information theory, systems theory, and operational
+research, and foundational science (jichu kexue), built from systemat-
+ics (xitongxue). 26 He touted it as a holistic and comprehensive method
+to chart and optimize the relationship of elements within a complex
+system. He advocated for systems engineering to regulate nationwide
+industrial and agricultural production.
+His timing was impeccable. Deng Xiaoping and his loyalists were
+already laying the groundwork for the theoretical modifications that
+would be the dawn of a new age of scientism. In March of 1978, Deng
+proclaimed in a speech for the National Conference on Science that
+science and technology were among the primary productive forces
+and that the goal of his socialism was to develop those forces. 27 This
+was a major repudiation of the Maoist line upheld by the Gang of Four,
+25 Qian, ‘Zuzhi guanli de jishu—xitong gongcheng’ (A technology for organiza-
+tional management—systems engineering).
+26 This was outlined in a 1986 speech for a seminar on systems engineering.
+See Qian, ‘Wo dui xitongxue de renshi licheng’ (My journey of understanding with
+systems theory).
+27 M. Chang, ‘The Thought of Deng Xiaoping’, 381.
+181
+28 The theoretical direction of these works o#en came from the Chinese
+Dialectics of Nature Research Association, proposed by Chinese Academy of
+Sciences members in 1977, then founded at the direction of Deng Xiaoping in 1978. A
+sini!ed dialectics of nature became the language with which to formulate a new phi-
+losophy of technology. The group relaunched Newsletter of Dialectics of Nature (Ziran
+bianzhengfa tongxun) as a forum for philosophical discussion of science and technol-
+ogy. The journal, which had not been published since 1966, did not abandon a Marxist
+materialist foundation but ventured a philosophy of technology that allowed, a#er
+Deng Xiaoping’s ruling of it as a primary productive force, independence from—or even
+supremacy over—politics. The Chinese Dialectics of Nature Research Association’s
+publication became a forum for thinkers like Yuan Deyu, who published his landmark
+‘Technology is an independent object of study’ (‘Jishu shi yige duli de yanjiu duixiang’)
+in the journal in 1982. Throughout the early 1980s, other journals, conferences, and
+research associations were launched to host discussions of the philosophy of technol-
+ogy. Cybernetic thought infected many of these discussions, as Academy of Sciences
+members absorbed ideas from lectures given by Qian at conferences and the Central
+Party School between 1979 and 1982. For an overview of these works on the philos-
+ophy of technology, see Gao and Zou, ‘Philosophy of Technology in China’. For Qian’s
+role in the immediate post-1978 writing on the philosophy of technology, see Wei, ‘Qian
+Xuesen goujian xitonglun de jiben shexiang’ (Qian Xuesen’s basic considerations in the
+construction of systems theory), and ‘Fenxiang yi Qianxuesen zhidao women jinxing
+xitonglun yanjiu de ruogan wangshi’ (Recalling some past events in Qian Xuesen’s
+leadership in conducting systems research).
+29 Deng, ‘Zai quanguo kexue dahui kaimushi shang de jianghua’ (Speech at the
+opening ceremony of the National Conference on Science).
+DYLAN LEVI KING
+which held that the development of productive forces—labour, the ma-
+chinery of production, and human expertise—was not desirable with-
+out changing the social structure created by production itself. If the
+economic relationships were undesirable, so was development itself,
+and any pragmatic argument in its favour made you a political enemy.
+The economic base of productive forces remained subordinate to the
+relations of production, which were themselves subordinate to the su-
+perstructure, made up of politics, law, culture, and scientific thought.
+Deng reversed this to say that the productive forces, including
+scientific inquiry and technological progress, were what drove society.
+The productive forces could be developed without concern about the
+relations of production, and scientific progress could be liberated from
+the constraints of ideology. A series of books and articles followed,
+with theorists advancing the idea that science and technology could be
+considered philosophical systems that did not need to be subordinated
+to political theory. 28 Deng called on ‘mental workers who serve social-
+ism’ to return to work and contribute to building the nation. 29
+182 A BRIEF HISTORY OF CHINESE CYBERNETICS
+Calculating the one-child policy
+The depoliticized mood was right and Qian Xuesen had the theoretical
+tools, but !nding the computers to run these projects on was still a prob-
+lem. In his 1978 article, Qian concluded with a note that any attempts
+to actually implement systems engineering would require ‘incredibly
+powerful computers’. Only a handful of computers in the country !t that
+description; several dated Soviet mainframe computers and indige-
+nous derivatives, 30 IBM supercomputers illegally acquired by the Peo-
+ple’s Bank of China, 31 Control Data Corporation (CDC) mainframes pur-
+chased in the late 1970s through European middle-men, and—a#er the
+Sino-American détente—supercomputers purchased directly from Uni-
+versal Automatic Computer (UNIVAC) and IBM. 32 The defence industry,
+and in particular the Seventh Ministry where ballistic missile guidance
+systems were designed, had both computers and cybernetics experts.
+The number of prominent Chinese cyberneticists had grown by
+this time; researchers like Song Jian, Chen Hanfu, Guan Zhaozhi, Yang
+Jiachi, Li Guangyuan, Han Jingqing, and Guo Lei had kept pace with
+their foreign peers. They had managed to come up with parallel ad-
+vances in ballistic missile guidance and fire-control systems. But their
+research was restricted to the military and the space programme, while
+Soviet, American, and British cyberneticists had been called on to ap-
+ply their ideas to economic planning and organizational management.
+1978 not only brought and end to Cultural Revolution strife and
+Maoist political discipline, and a rehabilitation of scientific expertise,
+but also sharp cuts to the defence budget. This meant that defence sci-
+entists suddenly had to justify their relevance. They found their cause
+in the prospect of cybernetics for planning social systems.
+In late May of 1978, a delegation of Chinese cyberneticists—this in-
+cluded Yang Jiachi, Chen Hanfu, and Song Jian—visited Helsinki for the
+Seventh Triennial World Congress of the International Federation of Au-
+tomatic Control. 33 It was the !rst time since 1964 that a Chinese delegation
+had attended, and they discovered what they had been missing out on.
+30 Audette, ‘Computer Technology in Communist China, 1956–1965’, 660.
+31 Wang Hongzhe, ‘Manchang de dianzi geming’ (The long electronic revolu-
+tion: the computer and red China’s technological governance, 1955–1984), 288.
+32 Maier, ‘Computer Science and Information Technology in the People’s
+Republic of China’, 374.
+33 Greenhalgh, ‘Missile Science, Population Science’, 258.
+183
+34 Kwakernaak, ‘Application of Control Theory to Population Policy’, 359, 377.
+35 For an account of Republican Era (1912–1949) family planning in theory
+and practice, see Mirela David, ‘Free Love, Marriage, and Eugenics’ and ‘Female
+Gynecologists and Their Birth Control Clinics’.
+36 White, China’s Longest Campaign, 23.
+37 Population control thinking among scientists and other members of the
+elite went into hibernation in Maoist China. Ma Yinchu, who attempted in 1957 to
+introduce what he called xin renkoulun (new population theory) was attacked as
+a Malthusian and supporter of eugenics. He was rehabilitated in 1979, just before
+family planning policies were introduced.
+DYLAN LEVI KING
+At the congress Song Jian made the acquaintance of Huibert
+Kwakernaak, a Dutch cyberneticist that had fallen under the influence
+of the Club of Rome, a trans-national anti-natalist alliance founded by
+Italian industrialist Aurelio Peccei and British former Organisation for
+Economic Cooperation and Development (OECD) science policy advi-
+sor Alexander King. Kwakernaak’s 1977 paper ‘Application of Control
+Theory to Population Policy’ makes reference to Edward Goldsmith’s
+population alarmist and anti-industrialization tract from 1972, A Blue-
+print for Survival, as well as to Mankind at the Turning Point: The Second
+Report to The Club of Rome by Eduard Pestel and Mihajlo D. Mesa-
+rovi%. 34 Song Jian took note of the idea of combining cybernetics and
+population control.
+Three decades of communism in China had not extinguished the
+anti-natalist tendency that had consumed the elite since the New Cul-
+ture Movement at the close of the Qing Dynasty (1644–1911). 35 Pro-natal-
+ist policies only held sway for a few years in the 1950s before the party
+answered the calls of the All-China Women’s Federation to provide con-
+traception. 36 After 1978, population panic came back in full force, with
+a number of journals and conferences launched. 37 It seems clear from
+the way that Song Jian writes about population growth that he was sci-
+entifically convinced, but also viscerally disgusted by surplus humanity:
+In 1957, Mao Zedong said ironically: ‘In terms of child
+births, human beings seem to be least capable of con-
+trolling themselves and there does exist a situation of
+anarchism…’ … In 1964, seven years after Mao’s remarks,
+the second census showed an increase of another 100
+million, making a total of 700 million. Soon the ‘Cultural
+Revolution’ came. By 1969, even before people could
+extricate themselves from chaos and agony, an increase
+184 A BRIEF HISTORY OF CHINESE CYBERNETICS
+of another 100 million people was recorded. By 1974, the
+total reached 900 million. During that time, people lived
+in confinement, yet they were completely free to indulge
+themselves in reproductive capability. 38
+He recalls from his 1978 visit that he was ‘extremely excited’ and ‘de-
+termined to try’ new cybernetic methods for population control. He
+did not have access to anything as sophisticated as the global simu-
+lations commissioned from MIT for The Limits to Growth, so he began
+by plotting population growth on Seventh Ministry computers using
+data pulled from state databases. He gathered cybernetics experts
+from within the Seventh Ministry and the larger military-industrial eco-
+system and began applying ideas from Qian’s systems engineering.
+Many of them came from the limited collection of cybernetic popula-
+tion scholarship he brought back from Helsinki, which included Kwak-
+ernaak’s paper, as well as J. H. Pollard's Mathematical Models for the
+Growth of Human Populations and A.J. Coale’s The Growth and Struc-
+ture of Human Populations: A Mathematical Investigation. 39
+His work involved finding ‘the feedback mechanism of [the] popu-
+lation system’, its parameters, and how to achieve optimal control. 40 His
+conclusion, based on a model that took into account ‘studies of natural
+resources, the level of socioeconomic development, living standards,
+and ecological equilibrium’ was that the target population for China
+should be seven hundred million. The only way to get there within a
+decade was by restricting all women to a single child. Once he had
+a sound mathematical model, Song Jian, the cyberneticists, and Qian
+went to state planners with a plan to apply systems engineering to the
+problem of population growth. It was easy to sell those planners on
+the conclusions arrived at by their model. 41 The alternative would be
+runaway population numbers, impeding modernization and economic
+growth. China began to implement the one-child policy in 1980.
+38 Song, ‘Systems Science and China’s Economic Reforms’, 2.
+39 These are among the works mentioned in Song Jian’s early work on cyber-
+netic population planning, including Song, ‘Cong xiandai kexue kan renkou wenti’,
+Song and Yu, ‘On stability theory of population systems and critical fertility rates’,
+and Song, Kong, and Yu, ‘Population System Control’.
+40 Song, Kong, and Yu, ‘Population System Control’, 12.
+41 Greenhalgh, ‘Missile Science, Population Science’, 243.
+185
+42 For two discussions of this problem, nearly three decades apart, see
+Jowett, ‘China: The One, Two, Three, Four and more Child Policy’, and Vortherms,
+‘China’s Missing Children’.
+43 Jiang and Liu, ‘Low Fertility and Concurrent Birth Control Policy in China’, 556.
+44 Whyte et. al, ‘Challenging Myths about China’s One-Child Policy’, 153. Given the
+lack of reliable demographic data for the 1960s and 1970s, a rough range is offered.
+DYLAN LEVI KING
+What happened next was a chaotic social experiment that ex-
+posed just how hard it was to build a cybernetic political apparatus,
+especially one functioning on the level of a great power numbering
+hundreds of millions. As with The Leap, there was an extreme dichot-
+omy between the level of institutional control that scientific planners
+assumed, as opposed to what the institutions were actually capable
+of. On the ground, enforcement varied widely between localities, with
+some jurisdictions following the rules to the letter and others compar-
+atively lax. In some areas, women were forced into having abortions
+or to use of contraceptives like IUDs. Some women opted to give birth
+to ‘black children’—unregistered, hidden, or adopted out—with many
+unable to gain the household registration (hukou) that would allow
+them access to schools, medical services, or good jobs. 42 They slipped
+through the cracks of a system that could not actually enforce its pre-
+rogatives, nor update effectively in response to feedback.
+The violence and coercion needed to carry out the one-child pol-
+icy might be enough to conclude that it was a failure, at least from a
+humanitarian point of view. But perhaps things look different from the
+perspective of the family planning officials in the landlocked central
+province of Shaanxi, or from that of a demographer, isolated in his of-
+fice in Beijing. Did they see the number of births go down? Yes. The
+total fertility rate declined. 43 However, despite the population panic
+that seized Song Jian and state planners, China’s total fertility rate had
+already peaked somewhere between ten and fifteen years prior. 44 It
+is hard to isolate how much of the decline was wrought by increasing
+urbanization, rising prosperity, and an enforced end to the communal
+lifestyles of the work unit and commune. The contributions of the one-
+child policy to keeping birth rates low were just one factor in a mess of
+statistical noise. Nevertheless, the party faithfully adhered to the one-
+child policy with only slight modifications for the next thirty-five years.
+They did so even as China’s fertility rate rapidly declined, dropping
+186 A BRIEF HISTORY OF CHINESE CYBERNETICS
+below replacement in 1990, 45 and continued to fall thereafter—on par
+with Asian neighbours with no equivalent policy.
+Despite a ban on sex-selective abortions, this rule was often skirt-
+ed. 46 Even with the addition to the census of the millions of children
+that went unregistered under the one-child policy, China was left with
+a massive gender disparity. 47 If this was systems engineering applied
+to governing a great power, it was a failure. Cybernetic regulation of a
+system requires accurate sensors. Regulating family planning required
+a large amount of accurate and comprehensive data, but, as the mil-
+lions of unregistered births showed, the sensors were broken.
+Likewise, effectors in the system were not reliable. In the case of
+the ‘black children’, mothers knew they could escape surveillance by
+simply giving birth in another jurisdiction, or perhaps paying a bribe.
+The existence of a child might be noted in the databases of some state
+organs but not others. Now that the population problem has changed
+to a lack of births, and the system’s goal was to boost them, the inef-
+fectiveness of the effectors is even more apparent. There are no known
+control signals to send into the system to coax fertility to increase. Lat-
+er relaxations to the one-child policy had nothing to do with the chang-
+es in fertility rate, but were the result of particular groups or regions
+demanding leniency. 48 All this only played out in the decades after the
+proposals of Song and his colleagues had been adopted; in the mean-
+time, the cyberneticists were expanding their reach ever further.
+Systems engineering and reform
+Soon after his political victory with the one-child policy, Song Jian was
+called on to apply his systems engineering expertise to the task of re-
+forming state price controls. Even as China’s economy opened up, the
+prices of over a hundred products and commodities were not allowed
+to float, but had their price set by the state. His team, made up of some
+of the same cyberneticists from the population scheme, established a
+45 Ibid, 146.
+46 Hesketh, Li, and Zhu, ‘The Consequences of Son Preference and Sex-
+Selective Abortion in China and Other Asian Countries’, 1374.
+47 Shi and Kennedy, ‘Delayed Registration and Identifying the ‘Missing Girls’ in
+China’, 3.
+48 Short and Zhai, ‘Looking Locally at China’s One-Child Policy’, 375; Liu, ‘The
+Quality–Quantity Trade-Off’, 568.
+187
+49 Song, ‘Systems Science and China’s Economic Reforms’, 1–7.
+50 Song, ‘Xitong gongcheng he xin jishu geming’ (Systems engineering and the
+new technology revolution), 5.
+51 Gu, ‘Cultural Intellectuals and the Politics of the Cultural Public Space in
+Communist China (1979–1989)’, 404.
+DYLAN LEVI KING
+model for the gradual relaxation of that control. Prices for more than
+two hundred items in forty-five categories were fed into a model:
+114 equations, among them 19 equations in time series
+of dynamics, 43 for state description, and 52 for equi-
+librium. There are defined 142 structural parameters,
+including 43 endogenous and 20 exogenous variables
+and three types of policy control variables: purchasing
+and retailing prices, rate of wage increases, and taxation.
+The interdependent relationships among different vari-
+ables constitute a large-scale dynamic system. Having
+reached stable operation, the system now is permanent-
+ly resident in a large computer database and ready for
+running at any time. 49
+Song Jian called for more. In a landmark 1984 article in People’s Dai-
+ly, ‘Systems engineering and the new technology revolution’ (Xitong
+gongcheng he xin jishu geming), he laid out a vision for systems en-
+gineering to take the place of all decision-making processes. 50 In the
+ideal scenario, the government would create a central authority to man-
+age the entire cybernetic apparatus and train specialized technicians to
+staff it. The leadership was open to these ideas. Song Jian was steadily
+promoted. In 1985, he was put in charge of the State Science and Tech-
+nology Commission and was appointed to the State Council a year later.
+Cybernetic ideas began to spread to an increasingly wide au-
+dience. The reformist think tanks developed by Politburo Standing
+Committee members Hu Yaobang and Zhao Ziyang promoted sys-
+tems engineering too. Even before Song Jian’s price control modelling,
+He Weiling, a member of the influential China Rural Development Is-
+sues Research Group, started publishing works calling for cybernet-
+ic thought as a way to revamp state planning and make it compatible
+with private markets. 51 He co-authored two books on the topic with
+Deng Yingtao, son of the reform skeptic Deng Liqun: Jingji kongzhilun
+188 A BRIEF HISTORY OF CHINESE CYBERNETICS
+(Economic cybernetics) and Dongtai jingji xitong de tiaojie yu bianhua
+(The adjustment and evolution of dynamic economic systems).
+Jin Guantao, affiliated with the Journal of Dialectics of Nature,
+had a surprise hit with Kongzhilun yu kexue fangfalun (Cybernetics and
+scientific methodology), co-authored with cyberneticist Hua Guofan
+in 1983, introducing cybernetics to a popular audience, and inviting
+contemplation of methodological implications that he would make use
+of in a work published a year later, with his wife, Liu Qingfeng: Xing-
+sheng yu weiji—lun Zhongguo fengjian shehui de chao wending jiegou
+(Prosperity and crisis: on the ultrastable structure of Chinese feudal
+society). This book applied systems engineering and computer model-
+ling to Chinese history and was widely read among intellectuals. 52 Jin’s
+methods and his conclusion—a conception of China as an ‘ultrastable
+system—spread to the popular press and helped spark a ‘three the-
+ories’—information theory, systems theory, control theory or cyber-
+netics—fever among the Chinese intellectual elite and consumers of
+middlebrow popular science magazines. 53
+Apart from population planning and price controls, the most con-
+sequential early adoption of systems engineering turned out to be
+within the Public Security Bureau (PSB). Through the late 1970s and
+early 1980s, there were widespread concerns that urban crime in the
+wake of Reform and Opening had made the cities less safe. 54 The PSB
+began to establish what they called ‘comprehensive management of
+public security’. 55 This was an idea fortified with ideas from Qian’s own
+conception of the more general social systems engineering (shehui
+xitong gongcheng) and the more specific legal systems engineering
+(fazhi xitong gongcheng), essentially applying his ideas on systems en-
+gineering to law enforcement. 56
+52 ‘He shang and the plateau of ultrastability’, 6.
+53 Wang and Jiang, ‘Seeking for a Cybernetic Socialism’, 150; Liu, ‘Ershi shiji
+Zhongguo kexuezhuyi de liang ci xingqi’ (The two rises of scientism in China), 44.
+54 According to a PSB study, panic about street crime was almost unanimous
+in urban centers. For reporting on PSB polls see Ge, Di-er deng gongmin: gong-
+heguo di-yi ci yanda (Second-class citizen: the Republic’s first strike hard cam-
+paign), 15, and Tanner, ‘State Coercion and the Balance of Awe’, 97.
+55 Hoffman, ‘Programming China’, 6.
+56 For an account of legal systems engineering in theory and practice, see
+Xiong, ‘Fazhi xitong gongcheng yu shehui xitong gongcheng’ (Legal systems engi-
+neering and social systems engineering).
+189
+57 The logic of various forms of ‘comprehensive management’ (zonghe zhili)
+is explained in Yan, ‘‘Yanda’ xingshi zhengce de lixing shendu’ (A rational review of
+‘strike hard’ on crime policy).
+58 Tanner, ‘State Coercion and the Balance of Awe’, 97; Wong, Police Reform in
+China, 98; Trevaskes, ‘Severe and Swift Justice in China’, 24.
+59 Zhong-gong zhongyang, 2011.
+60 Wong, Police Reform in China, 273; Tai, ‘Casting the Ubiquitous Net of Information
+Control’, 240.
+DYLAN LEVI KING
+The PSB began experimenting with systems engineering meth -
+odology in the 1983 Strike Hard (yanda) campaign, launched to counter
+a wave of street crime and gangsterism. 57 A beat cop in Beijing’s Ch-
+aoyang District could feed information about sources of social disor-
+der back to his station, where the chief could organize a pre-emptive
+strike or launch a deterrence campaign. 58 That information—names of
+offenders still at large, possible accomplices, intelligence on the meth-
+ods used by criminal elements—could be sent further up the PSB chain
+of command, then distributed back again. The mission statement of
+the Strike Hard campaign lays it out like this:
+The practical experience of recent years proves that only
+through organization on multiple fronts, a concerted pol-
+icy of executing legal measures in a manner that is ‘hard,
+fast, and sweeping’, and unforgivingly striking against
+criminal elements can we deter crime, educate and save
+young people that have lost their way, and better carry
+out comprehensive management of public security. … We
+must take a sweeping approach to rounding up criminal
+elements that have not yet made themselves known, as
+well as criminals that have already offended. 59
+The chaotic Tiananmen Square protests of 1989 helped to spur mas-
+sive investment and collaboration with multinational firms to equip the
+fragmented police system with computer network technology. By 1994,
+before widespread consumer access to the internet, the PSB started to
+be knit together through what would become known after 1998 as the
+Golden Shield project (jindun gongcheng), which had access to tele-
+communications data, customs records, and tax information through
+rudimentary networked government programmes. 60
+190 A BRIEF HISTORY OF CHINESE CYBERNETICS
+The present-day programme of advanced information technolo-
+gy, artificial intelligence, multiple surveillance networks, and big data
+integration has many sources, not all of them indigenous. But the debt
+owed to Qian's theories of legal systems engineering is acknowledged
+by thinkers in the field.
+A detour into the metaphysical
+As he entered his eighties, Qian Xuesen embarked on a period of
+theorization that created the foundation for the next generation—the
+present generation—of systems cybernetics in China. He proposed a
+complete reorganization of human thought that managed to integrate
+extrasensory perception, an alternative scientific method, and a cyber-
+netic theory of everything.
+In the late 1980s, Qian had already organized information theory,
+systems theory and control theory under systems engineering. He pro-
+posed a more general classification of science and technology into a
+dozen departments, including mathematics, systems science, the arts,
+and somatic science. Each department was linked to the foundation
+layer of Marxist philosophy through bridges; social science, systems
+science, and cognitive science, for example, were linked to Marxism
+through, respectively, historical materialism, systems research, and
+epistemology. Each department could also be classified by theoreti-
+cal foundation, technical basis, and applied technology. 61 This was an
+attempt to break out of scientific reductionism by bringing the social
+sciences and natural sciences together. Qian also included within his
+reorganization space for somatic science (renti kexue)—more directly
+translated as ‘human body’ science—which included paranormal phe-
+nomena like extrasensory perception and telekinesis. 62 Qian’s detour
+into metaphysical investigation is crucial to his thought in the 1980s
+and 1990s, but, like his contributions to the Great Leap Forward, were
+usually elided or misunderstood.
+The final years of the Cultural Revolution saw the official rehabili-
+tation of traditional Chinese medicine and the emergence of folk heal-
+ers promoting exceptional abilities in qigong, a method of cultivating,
+61 Qian, ‘Wo dui xitongxue de renshi licheng’ (My journey of understanding with
+systems theory).
+62 Qian, Yu, and Dai, ‘A New Discipline of Science’, 5.
+191
+63 Qian Xuesen’s inquiries into these ‘extraordinary functions’ was contro-
+versial at the time and has remained a curiosity to later commentators. For an
+account of Qian and his paranormal investigations, see Zhang, ‘Qian Xuesen ceng
+yi dangxing danbao, renti teyi gongneng shi zhende’.
+64 Ownby, Falun Gong and the Future of China, 63–64.
+65 Liu, Information Fantasies, 40.
+DYLAN LEVI KING
+managing, and projecting qi, or vital force. During Reform and Opening
+the tension between these pseudoscientific phenomena and the new
+scientism had to be resolved—and it was Qian and scientists at the
+Institute of Mechanics that led the way. As early as 1978, qigong mas-
+ters were invited to the institute to test what was going on physically
+when they cast their blasts of qi. In 1979, Qian took notice of a story
+circulating in the national media about a boy in Sichuan that could hold
+an envelope up to his ear and read letters written on a card inside, and
+began backing experiments with what was called ‘extraordinary func-
+tion’ (teyi gongneng). 63 From his position within the scientific estab-
+lishment, particularly his posts at the National Association for Science
+and Technology and Commission for Science, Technology and Industry
+for National Defence, Qian enthusiastically promoted research into so-
+matic science. 64
+Qian's interest in the extraordinary abilities of qigong became
+slightly suspect within China after the vicious reaction in the early
+1990s to the popular explosion of affiliated new religious movements,
+including Falun Gong, and their penetration into elite Party circles. A
+vigorous sceptic movement did not have much time for Qian’s attempts
+to prove telepathy was real (in addition to those experiments, he also
+wrote frequently about UFOs). But he was not alone; the 1980s saw
+many attempts to connect advances in quantum theory with the para-
+normal, as Qian and other somatic science researchers did, and his
+interest in telepathy and telekinesis was shared by the CIA and Sony's
+parapsychology-focused Extra Sensory Perception and Excitation Re-
+search (ESPER) Lab.
+For American intelligence and Japanese researchers, as well as
+Qian, research into parapsychology was conducted for potential appli-
+cation in control systems. Extrasensory perception held promise as a
+means of human interface with digital, wireless information systems. In
+her chapter on Qian in Information Fantasies, Xiao Liu writes, ‘The two
+strands [extrasensory perception and wireless technology] converged
+around the cybernetic logic of incorporating humans into the real-time
+information circuits’. 65
+192 A BRIEF HISTORY OF CHINESE CYBERNETICS
+The interest in somatic science and extraordinary functions is
+what pushed Qian to attempt to rewrite scientific thought in his model
+of qualitative-to-quantitative meta-synthesis. What he proposed was a
+method of synthesizing qualitative and quantitative observations. This
+was an attempt to unify the natural and social sciences, since his mod-
+el of analysis included social phenomena, qualitative experience, and
+scientific method. In the context of somatic science, an observation—a
+man can, by applying touch, soften the metal stem of a spoon to the
+point that it can easily bend—is made based on subjective experience,
+which is then integrated with quantitative data (the quantitative data
+will not necessarily support or prove the qualitative observation). This
+subverted the scientific method of hypothesis, experimentation, anal-
+ysis, and conclusion. Qian explained this idea in a 1993 paper co-au-
+thored with Yu Jingyuan of the Institute of Information and Control and
+Dai Ruwei of the Institute of Automation:
+Empirical hypotheses (judgment or conjecture) are put
+up which cannot be proved by rigorous scientific meth-
+ods. … Their accuracy can be checked on models built
+from empirical data and reference material, with hun-
+dreds and thousands of parameters. … Through quanti-
+tative calculation and repeated collation, a conclusion is
+finally reached. This conclusion is the best to be found
+at this stage of knowledge of reality. This is quantitative
+knowledge arising from qualitative understanding. 66
+Qian came up with a model to implement this new method, which he
+called, in his own English translation, the ‘Hall for Workshop on Me-
+ta-synthetic Engineering’. A proposition is fed into the model, then in-
+tegrated with quantitative data, interdisciplinary expert opinion, and in-
+formation analysis software or other artificial intelligence. 67 He termed
+the knowledge created through this qualitative-to-quantitative method
+66 Qian, Yu, and Dai, ‘A New Discipline of Science’, 5.
+67 Gu and Tang, ‘Some Developments in the Studies of Meta-Synthesis
+System Approach’, 173–74; Tang, Li, and Liu, ‘State-of-The-Art Development of
+Complex Systems and Their Simulation Methods’, 275–278; frequent Qian collab-
+orator Dai Ruwei explains the idea at length (and the uses it can make of artificial
+and human intelligence) in ‘‘Renji jiehe’ de dacheng zhihui’ (The great wisdom of
+‘human-machine’ hybrids).
+193DYLAN LEVI KING
+‘meta-synthetic wisdom’—sometimes described as ‘great wisdom’, or
+dacheng zhihui. 68 This was the only knowledge capable of grasping
+what Qian called ‘open, complex, giant systems’.
+To understand all of these ideas together, Qian suggested the hu-
+man body as an example. It is an ‘open’ system, since it exchanges en-
+ergy, information, and material with the outside world; it is a ‘complex’
+system because of the level of complexity found not only in its basic
+composition but also within its subsystems; and it is ‘giant’ because
+of the number of subsystems it contains. To return to the proposition
+of someone bending a spoon, meta-synthetic wisdom is produced
+through integrating quantitative physical data, contributions from
+experts in—taking Qian’s own list—‘physiology, psychology, Western
+medicine, traditional Chinese medicine, Qigong, psychokinesis, etc.’,
+and analysis with information and computing technology. 69 Since the
+human body is an open system, the analysis must also take into ac-
+count ideas from physics, political science, and ecology.
+The Hall for Workshop on Meta-synthetic Engineering, meta-syn-
+thetic wisdom, and open, complex, giant systems are concepts invisi-
+ble in English, except in the occasional machine-translated academic
+paper, but they have become as influential in Chinese high-tech social
+governance discourse as Qian’s work from the 1970s and early 1980s.70
+The idea of synthesizing human and artificial intelligence lends itself
+particularly well to and informs thinking on smart cities, the ‘urban
+brain’, and AI- and surveillance-enabled urban management.71
+What Qian’s theories provide, beyond another take on systems
+cybernetics, is a way to integrate the immaterial within hard systems.
+Just as telekinesis can be integrated into a study of the human body,
+concepts like spiritual civilization can be reconciled with analysis of
+68 For one of the few descriptions in English of this idea, see Liu, Information
+Fantasies, 83.
+69 Qian, Yu, and Dai, ‘A New Discipline of Science’, 5.
+70 For examples of these ideas in modern management science, see Guo, Liu,
+and Guo Qin, ‘Research on the Hall for Workshop of Meta-Synthetic Engineering
+for Solution to Complicated Problem of Strategy Decision’, and Tang, Li, and
+Liu, ‘State-of-The-Art Development of Complex Systems and Their Simulation
+Methods’.
+71 For an example of Qian’s idea of dacheng zhihui applied to urban planning
+and smart cities, see Song, Zhu, and Tong, ‘Qian Xuesen dacheng zhihui lilun shi-
+jiao xia de chuangxin 2.0 he zhihui chengshi’ (Looking at Innovation 2.0 and smart
+cities from the perspective of Qian Xuesen’s great wisdom).
+194
+social systems. Qian’s theories reinforced the party’s guiding ideolog-
+ical principles of the Three Represents, elevated to official ideology in
+2002, the Scientific Outlook on Development, made official in 2007.
+The balance of science and power
+When the Chinese state made its turn to systems cybernetics a lit-
+tle more than four decades ago, they started from zero. Theoretical
+guidance for engineers plotting population trajectories on defence
+industry computers was minimal. The technological tools for the pub-
+lic security system’s comprehensive management lagged behind the
+theory by ten or fifteen years. When Qian died in 2009, his theoret-
+ical future of virtual reality information interfaces and guidance by
+artificial intelligence-augmented meta-synthetic knowledge, was still
+mostly speculative.
+Theory and technology have advanced. Investment in so-called
+fourth industrial revolution technologies for governance has increased.
+The re-centralization of state power since 2011 is made possible by,
+and is in service of, advances in big data, surveillance, and artificial
+intelligence. Unlike in Qian’s time, research and development is not re-
+stricted to state institutions but can be devolved to tech giants. Firms
+like Alibaba are building the cybernetic future; Hikvision develops the
+technologies required for the social credit city. Advances in Tel Aviv,
+Toronto, or Tsukuba can be purchased or pirated, and marketing cyber-
+netic governance tools tested in China is a profitable side-line.
+Looking back across the last half century, though, the success of
+China’s cyberneticists is unclear; at worst, the programmes were total
+failures with a massive human cost. The whole logic of cybernetics
+had been that the system would be able to update in response to the
+local information that policies and officials encountered. This simply
+did not happen.
+Political attempts at cybernetic planning, both in China and else-
+where, have rarely overcome the problem of limited sensors and weak
+effectors. This was the case with the one-child policy. Obtaining granu-
+lar nationwide fertility information is theoretically possible, but to pull it
+off would require mass mobilization and unanimous participation, or a
+technological solution so invasive and coercive that it would be easier
+to grow people in pods. Building in tolerance for unregistered births will
+A BRIEF HISTORY OF CHINESE CYBERNETICS
+195
+necessarily be speculative. Once the numbers are out by millions, mon-
+itoring is no longer effective, and if the numbers start coming down
+rapidly—as the nationwide fertility rate did around 1997—only accurate
+sensing would allow for adjustment. The system suffered, too, from
+weak effectors. Distributed enforcement of the one-child policy across
+local governments and agencies led to uneven enforcement. The ef-
+fect of the one-child policy on the birth rate was likely negligible, com-
+pared to other factors, like urbanization.
+Now, as state planners see plummeting birth rates and hope to
+induce families to welcome up to three children, the same issues re -
+main: it is possible to obtain information, although confirming its accu-
+racy is difficult; and sending information back into the system to affect
+change is unreliable. The obsession with statistics and models looks
+similar to the Great Leap Forward and Song Jian’s cybernetic family
+planning solutions. But unlike those periods, we are in a state where
+mobile internet technology and surveillance are ubiquitous, artificial
+intelligence has entered the scene, bureaucratic information sharing
+has improved, and there are mechanisms to integrate private with gov-
+ernment data. This has not sharpened sensors so much as inundated
+them. Even with high-quality data and enormous computing power to
+sort through it all, there remains the problem of figuring out how to find
+the key signals, and what to do with them.
+The summertime lockdown in Shanghai is the most obvious re-
+cent example of these failures. An investigation by city health officials
+concluded that the Omicron variant of the Coronavirus had been al-
+lowed to spread from a quarantine hotel in the Xujiahui Residential Dis-
+trict because of negligence by health officials. By that point in the pan-
+demic, a later investigation concluded, many staff members were only
+going through the motions. The virus was spread from asymptomatic
+travellers through the hotel’s ventilation system, then made the jump to
+sanitation workers. It was not noticed until the standard testing regime
+in neighbouring districts identified a spike in cases. When the health
+system began picking up positives during their routine tests, phone
+screens across the city turned yellow and red, confining people to their
+residential compounds or homes. By the 5 th of April, twenty-five million
+people in the city were under some form of lockdown.
+Surveillance had been compromised by human negligence. Health
+code applications developed by Tencent, Alibaba Group, and a handful
+of other firms gave the government powerful tools to watch over the
+DYLAN LEVI KING
+196
+state of affairs, but they differ from contact tracing in most countries,
+in that they do not rely on a Bluetooth ping but pull data from a central
+server running algorithms to determine the likelihood of exposure to
+confirmed or suspected cases. When it was reliable, it only prompted
+the algorithm to respond according to its zero-Covid programming—
+people exposed to the virus, whatever their symptoms, social obliga-
+tions, mental state, or access to the necessities of life, must be com-
+pletely isolated. The sensors trained on a narrow slice of public health
+seemed to have given local authorities tunnel vision.
+As food shortages and mass disapproval mounted, and the ef-
+fects of paralyzing the third largest city in the world worked through
+into the national and global economy, the problem for authorities be-
+came how they might extricate themselves from the situation. In the
+end, they did not. As with the one-child policy, irrational and ineffective
+policies were left to drag on.
+While every effort has been made since the beginning of Reform
+and Opening to isolate and elevate science and technology, and bend it
+to fit the political model, criticism of systems cybernetics has become
+nearly impossible. Science and technology provide legitimacy, and it
+has accrued not to the pilots at the controls of the vast machine, but to
+the engineers and navigators, and to the algorithms themselves.
+A BRIEF HISTORY OF CHINESE CYBERNETICS
+197
+Reference
+Audette, Donald G. ‘Computer Technology in Communist China, 1956-
+1965’. Communications of the ACM 9, no. 9 (September 1, 1966):
+655–61. https://doi.org/10.1145/365813.365816.
+Becker, Jasper. Hungry Ghosts : Mao’s Secret Famine. New York: Henry
+Holt, 1998.
+Chang, Iris. Thread of the Silkworm. New York: Basic Books, 1999.
+Chang, Maria Hsia. ‘The Thought of Deng Xiaoping’. Communist and
+Post-Communist Studies 29, no. 4 (1996): 377–94. https://doi.
+org/10.1016/s0967-067x(96)80022-5.
+Coale, Ansley Johnson. Growth and Structure of Human Populations:
+A Mathematical Investigation. Princeton: Princeton University
+Press,1972.
+Dai Ruwei. ‘“Renji jiehe” de dacheng zhihui’ (The great wisdom of ‘hu-
+man-machine’ hybrids). Moshishibie yu rengongzhineng (Pattern
+recognition and artificial intelligence) 7, no. 3 (1994): 181–90.
+David, Mirela. ‘Free Love, Marriage, and Eugenics: Global and Local
+Debates on Sex, Birth Control, Venereal Disease and Population in
+1920s-1930s China’. Doctoral dissertation, New York University, 2014.
+https://www.proquest.com/openview/63919370a5ed17e85e841c-
+6b76eff8fa/1.
+———. ‘Female Gynecologists and Their Birth Control Clinics: Eugenics in
+Practice in 1920s–1930s China’. Canadian Bulletin of Medical History
+35, no. 1 (2018): 32–62. https://doi.org/10.3138/cbmh.200-022017.
+Deng Xiaoping. ‘Zai quanguo kexue dahui kaimushi shang de jianghua’
+(Speech at the opening ceremony of the National Conference on
+Science). Zhongguo gaige xinxiku (Chinese reform database). 12
+December 2003. http://www.reformdata.org/1978/0318/5158.shtml.
+The original speech was delivered on 18 March 1978.
+Ding Liting. ‘Qian Xuesen lao xiansheng ji buxu wenguoshifei, ye buxu
+daoqian’ (Respected teacher Qian Xuesen has no need to conceal
+his errors or ask for forgiveness). Aisixiang, 3 March 2011. http://
+www.aisixiang.com/data/39328.html.
+Federal Bureau of Investigation. ‘Tsien Hsue-Shen’. FOIPA No. 1126972-
+000. https://archive.org/details/fbi-file-tsien-hsue-shen/FBIFile_
+Tsien_Part1/. Released under FOIPA on 15 November 2009.
+Field, Stephen. ‘He shang and the plateau of ultrastability’. Bulletin of
+Concerned Asian Scholars 23, no. 3 (1991): 4–13. https://doi.org/10.10
+80/14672715.1991.10409710.
+Fu Ge. ‘Yunchouxue zai Zhongguo de zaoqi chuanbo (1956–1965)’ (The
+early spread of operations research in China (1956–1965)). Xibei
+daxue xuebao (ziran kexue ban) (Journal of Xibei University (natural
+sciences edition)) 37 no. 5 (2007): 857–60.
+Gao Dasheng and Zou Tsing. ‘Philosophy of Technology in China’.
+In Philosophy of Technology: Practical, Historical and Other
+Dimensions, edited by Paul T. Durbin, 133–51. Dordrecht: Springer
+Dordrecht, 1989.
+Ge Fei. Di-er deng gongmin: gongheguo di-yi ci yanda (Second-class cit-
+izen: the Republic's first strike hard campaign). Chengdu: Chengdu
+press, 1992.
+DYLAN LEVI KING
+198
+Goldsmith, Edward and Robert Allen. A Blueprint for Survival. Bari:
+Laterza, 1972.
+Greenhalgh, Susan. ‘Missile Science, Population Science: The Origins
+of China’s One-Child Policy’. The China Quarterly 182 (June 2005):
+253–76. https://doi.org/10.1017/s0305741005000184.
+———. Just One Child: Science and Policy in Deng’s China. Berkeley:
+University Of California Press, 2008.
+Gu, Edward X. ‘Cultural Intellectuals and the Politics of the Cultural Public
+Space in Communist China (1979–1989): A Case Study of Three
+Intellectual Groups’. The Journal of Asian Studies 58, no. 2 (1999):
+389–431. https://doi.org/10.2307/2659402.
+Gu Jifa and Tang Xijin. ‘Some Developments in the Studies of Meta-
+Synthesis System Approach’. Journal of Systems Science and
+Systems Engineering 12, no. 2 (2003): 171–89. https://doi.org/10.1007/
+s11518-006-0128-4.
+Guo Jing, Liu Desheng and Guo Qin. ‘Research on the Hall for Workshop
+of Meta-Synthetic Engineering for Solution to Complicated Problem
+of Strategy Decision’. Applied Mechanics and Materials 198–199
+(2012): 586–90.
+He Weiling and Ding Yingtao. Jingji kongzhilun (Economic cybernetics).
+Chengdu: Sichuan renmin chubanshe (Sichuan people’s press), 1984.
+———. Dongtai jingji xitong de tiaojie yu bianhua (The adjustment and
+evolution of dynamic economic systems). Chengdu: Sichuan peo-
+ple’s press, 1985.
+He Zuoxiu. 2011. ‘Qian Xuesen yu shi'er nian kexue guihua’ (‘Qian Xuesen
+and the twelve-year programme for scientific development’). Kexue
+shibao (Science times). 19 September 2011. https://news.sciencenet.
+cn/htmlnews/2011/9/252518.shtm.
+Hesketh, Therese, Li Lu and Zhu Wei Xing. ‘The Consequences of Son
+Preference and Sex-Selective Abortion in China and Other Asian
+Countries’. Canadian Medical Association Journal 183, no. 12 (2011):
+1374–77. https://doi.org/10.1503/cmaj.101368.
+Hoffman, Samantha. ‘Programming China: The Communist Party’s
+autonomic approach to managing state security’. Merics website.
+12 December 2017. https://merics.org/en/report/programming-china.
+Hua Xinmin. ‘Wenge zhong de Qian Xuesen’. Ji yi 3 (2008): 1-19.
+Hudeček, Ji&í. ‘Hua Loo-Keng’s Popularization of Mathematics and the
+Cultural Revolution’. Endeavour 41, no. 3 (2017): 85–93.
+Huibert Kwakernaak. ‘Application of Control Theory to Population
+Policy’. In New Trends in System Analysis: International Symposium,
+Versailles, December 13–17, 1976, edited by Alain Bensoussan,
+357–78. Heidelberg: Springer Heidelberg, 1977.
+Jowett, John A. ‘China: The One, Two, Three, Four and more Child Policy’.
+Focus 41, no. 2 (1991): 32.
+Jiang Quanbao and Liu Yixiao. ‘Low Fertility and Concurrent Birth Control
+Policy in China’. The History of the Family 21, no. 4 (2016): 551–77.
+https://doi.org/10.1080/1081602x.2016.1213179.
+Jin Guantao and Hua Guofan. Kongzhilun yu kexue fangfalun (Cybernetics
+A BRIEF HISTORY OF CHINESE CYBERNETICS
+199
+and scientific methodology). Shanghai: Kexue puji chubanshe
+(Popular science press), 1983.
+Jin Guantao and Liu Qingfeng. Xingsheng yu weiji—lun Zhongguo fengjian
+shehui de chao wending jiegou (Prosperity and crisis: on the ultrast-
+able structure of Chinese feudal society). Changsha: Hunan renmin
+chubanshe (Hunan people’s press), 1986.
+Kline, Ronald R. The Cybernetics Moment, or Why We Call Our Age the
+Information Age. Baltimore: Johns Hopkins University Press, 2017.
+Li Lu. ‘Shuohua shangren, chuipeng Dayuejin, bu yiyang de Qian Xuesen’
+(Hurting people with his words by supporting the Great Leap
+Forward: Another side of Qian Xuesen). Aisixiang, 12 December, 2011.
+https://www.aisixiang.com/data/47506.html.
+Liu Haoming. ‘The Quality–Quantity Trade-Off: Evidence from the
+Relaxation of China’s One-Child Policy’. Journal of Population
+Economics 27, no. 2 (2013): 565–602. https://doi.org/10.1007/s00148-
+013-0478-4.
+Liu Qingfeng. ‘Ershi shiji Zhongguo kexuezhuyi de liang ci xingqi’ (The
+two rises of scientism in China). Ershiyi shiji (Twenty-first century) 4
+(1991): 32–47.
+Liu Xiao. Information Fantasies: Precarious Mediation in Postsocialist
+China. Minneapolis, MN: University of Minnesota Press, 2019.
+Maier, John H. ‘Computer Science and Information Technology in the
+People’s Republic of China: The Emergence of Connectivity’. In
+Advances in Computers, edited by Marshall C. Yovits, 363–442. New
+York: Academic Press, 1988.
+Mesarovi%, Mihajlo D. and Eduard Pestel. Mankind at the Turning Point:
+The Second Report to the Club of Rome. New York: Dutton, 1974.
+Minor, Michael S. ‘China’s Nuclear Development Program’. Asian Survey
+16, no. 6 (1976): 571–79. https://doi.org/10.2307/2643520.
+Ownby, David. Falun Gong and the Future of China. Oxford: Oxford
+University Press, 2010.
+Pollard, John Hurlstone. Mathematical Models for the Growth of Human
+Populations. Cambridge: Cambridge University Press, 1973.
+Pondrom, Lee G. The Soviet Atomic Project. Singapore: World Scientific,
+2012.
+Qian Xuesen. ‘Dui suowei “renlei lvxing de jixian” de yijian’ (Opinions on
+the so-called limits of human travel). Ziran bianzheng fa yanjiu tongx-
+un (Newsletter of dialectics of nature) 3, 1965.
+———. ‘Zhanwang shi nian—nongye fazhan gangyao shixian yihou’
+(Looking ten years into the future—after the outline for development
+of agriculture is realized). Kexue dazhong (Science for the masses),
+1958.
+———. ‘Zhongshen bu wang Mao zhuxi de qinqie jiaohui’ (Always remem-
+ber Chairman Mao’s instructions). Renmin ribao (People’s Daily), 16
+September 1976.
+———. ‘Wo dui xitongxue renshi de licheng’ (My journey of understand-
+ing with systems theory). In Xitong kexue jinzhan (The progress of
+systems science), edited by Guo Lei, 2–17. Beijing: Kexue chubanshe
+DYLAN LEVI KING
+200
+(Science publishing), 2017. This was a speech delivered on 7 January
+1986 for a seminar on systems engineering.
+———. ‘Zuzhi guanli de jishu—xitong gongcheng’ (‘A technology for orga-
+nizational management—systems engineering’). Wenhuibao (Wenhui
+daily), 27 September 1978.
+Qian Xuesen, Yu Jingyuan and Dai Ru-wei. ‘A New Discipline of Science:
+The Study of Open Complex Giant System and Its Methodology’.
+Chinese Journal of Systems Engineering and Electronics 4, no. 2
+(1993): 2–12.
+Rav, Yehuda. ‘Perspectives on the History of the Cybernetics Movement:
+The Path to Current Research Through the Contributions of
+Norbert Wiener, Warren McCulloch, and John von Neumann’.
+Cybernetics and Systems 33, no. 8 (2002): 779–804. https://doi.
+org/10.1080/01969720290040830.
+Rid, Thomas. Rise of the Machines: A Cybernetic History. New York: W.W.
+Norton & Company, 2017.
+Shang Zhicong, Tian Xiteng and Yan Wenyu. ‘The new civic epistemology
+of data proof: A case study of knowledge disputes in the formulation
+of China’s fertility policy’. Cultures of Science 6, no. 1 (2023): 98–112.
+https://doi.org/10.1177/20966083231164845.
+Shen Zhihua and Xia Yafeng. ‘Between Aid and Restriction: The Soviet
+Union’s Changing Policies on China’s Nuclear Weapons Program,
+1954–1960’. Asian Perspective 36, no. 1 (2012): 95–122. https://doi.
+org/10.1353/apr.2012.0003.
+Shi Yaojiang and John James Kennedy. ‘Delayed Registration and
+Identifying the “Missing Girls” in China’. The China Quarterly 228
+(November 2016): 1–21. https://doi.org/10.1017/s0305741016001132.
+Short, Susan E. and Zhai Fengying. ‘Looking Locally at China’s One-Child
+Policy’. Studies in Family Planning 29, no. 4 (1998): 373. https://doi.
+org/10.2307/172250.
+Song Gang, Zhu Hui and Tong Yunhai. ‘Qian Xuesen dacheng zhihui
+lilun shijiao xia de chuangxin 2.0 he zhihui chengshi’ (Looking
+at Innovation 2.0 and smart cities from the perspective of Qian
+Xuesen’s great wisdom). Bangong zidonghua (Office automation) 17
+(2014): 7–13.
+Song Jian. ‘Cong xiandai kexue kan renkou wenti’ (‘Examining the pop-
+ulation problem from the perspective of contemporary science’).
+Guangming ribao (Guangming daily), 3 October 1980.
+———. ‘Systems Science and China's Economic Reforms’. IFAC
+Proceedings Volumes 18, no. 9 (1985): 1–7.
+———. ‘Xitong gongcheng he xin jishu geming’ (Systems engineering
+and the new technology revolution). Renmin ribao (People’s Daily), 5
+September 1984.
+Song Jian and Yu Ching-Yuan. ‘On stability theory of population systems
+and critical fertility rates’. Mathematical Modelling 2, no. 2 (1981):
+109–121.
+Song Jian, Kong Deyong and Yu Jingyuan. ‘Population System Control’.
+Mathematical and Computer Modelling 11 (January 1988): 11–16.
+https://doi.org/10.1016/0895-7177(88)90443-8.
+A BRIEF HISTORY OF CHINESE CYBERNETICS
+201
+Swetz, Frank. ‘The “Open-Door” Policy and the Reform of Mathematics
+Education in the People’s Republic of China’. Educational Studies in
+Mathematics 8, no. 4 (1977): 461–78.
+Tai, Zixu. ‘Casting the Ubiquitous Net of Information Control: Internet
+Surveillance in China from Golden Shield to Green Dam’. In ICTs for
+Mobile and Ubiquitous Urban Infrastructures: Surveillance, Locative
+Media and Global Network, edited by Rodrigo Jose Firmino, Fabio
+Duarte, and Clovis Ultramari, 237–55. Hershey: Information Science
+Reference, 2011.
+Tang Yiming, Li Lin and Liu Xiaoping. ‘State-of-The-Art Development
+of Complex Systems and Their Simulation Methods’. Complex
+System Modeling and Simulation 1, no. 4 (2021): 271–90. https://doi.
+org/10.23919/csms.2021.0025.
+Tanner, Murray Scot. ‘State Coercion and the Balance of Awe: The
+1983–1986 “Stern Blows” Anti-Crime Campaign’. The China Journal
+44 (July 2000): 93–125. https://doi.org/10.2307/2667478.
+Trevaskes, Susan. ‘Severe and Swift Justice in China’. The British Journal
+of Criminology 47, no. 1 (2006): 23–41. https://doi.org/10.1093/bjc/
+azl032.
+Vortherms, Samantha A. ‘China’s Missing Children: Political Barriers
+to Citizenship through the Household Registration System’.
+The China Quarterly, January 2019, 1–22. https://doi.org/10.1017/
+s0305741018001716.
+Wang Hongzhe. ‘Manchang de dianzi geming: jisuanji yu hongse
+Zhongguo de jishu zhengzhi, 1955–1984’ (The long electronic rev-
+olution: the computer and red China’s technological governance,
+1955–1984). Doctoral dissertation, The Chinese University of Hong
+Kong, 2014.
+Wang Hongzhe and Jiang Yuan. ‘Seeking for a Cybernetic Socialism: Qian
+Xuesen and the Transformation of Information Politics in Socialist
+China’. CAC Editorial 1 (2019): 127–53.
+White, Tyrene. China’s Longest Campaign: Birth Planning in the People’s
+Republic, 1949–2005. Ithaca, NY: Cornell University Press, 2019.
+Whyte, Martin King, Wang Feng and Cai Yong. ‘Challenging Myths about
+China’s One-Child Policy’. The China Journal 74 (2015): 144–59.
+https://doi.org/10.1086/681664.
+Wang Ning. ‘The Making of an Intellectual Hero: Chinese Narratives of
+Qian Xuesen’. The China Quarterly 206 (June 2011): 352–71. https://
+doi.org/10.1017/s0305741011000300.
+Wei Hongsen. ‘Fenxiang yi Qian Xuesen zhidao women jinxing xitonglun
+yanjiu de ruogan wangshi—chentong daonian jing'ai de Qian lao’
+(Recalling some past events in Qian Xuesen's leadership in conduct-
+ing systems research). Qinghua xiaoyou wang (Qinghua University
+alumni online), 9 November 2009. https://www.tsinghua.edu.cn/
+info/1856/74106.html.
+———. ‘Norbert Wiener at Qinghua University’. In Chinese Studies in the
+History and Philosophy of Science and Technology, edited by Dainian
+Fan and Robert S. Cohen, 447–51. Dordrecht: Springer Dordrecht,
+2013.
+DYLAN LEVI KING
+202
+———. ‘Qian Xuesen goujian xitonglun de jiben shexiang’ (Qian Xuesen’s
+basic considerations in the construction of systems theory). Xitong
+kexue xuebao (Systems science journal) 21, no. 1 (2013): 1–8.
+Wong, Kam C. Police Reform in China. Boca Raton: CRC Press, 2011.
+Wu, Angela Xiao. ‘Journalism via Systems Cybernetics: The Birth of the
+Chinese Communication Discipline and Post-Mao Press Reforms’.
+History of Media Studies 2 (2022). https://doi.org/10.32376/
+d895a0ea.182c7595.
+Wu, Serena Weiying. ‘Information Anxieties: Popular Imaginations of
+Information in Post-Mao China’. Intercollegiate U.S.-China Journal 2
+(2022).
+Xiong Jining. ‘Fazhi xitong gongcheng yu shehui xitong gongcheng’
+(Legal systems engineering and social systems engineering). Xitong
+gongcheng lilun yu shijian (Systems engineering in theory and prac-
+tice) 31, no. 1 (2011): 187–94.
+Yan Li. ‘'Yanda' xingshi zhengce de lixing shendu’ (A rational review of
+‘strike hard’ on crime policy). Aisixiang, 21 June 21 2012. https://www.
+aisixiang.com/data/54597.html.
+Zhang Jian. ‘Qian Xuesen ceng yi dangxing danbao, renti teyi gongneng
+shi zhende’ (Qian Xuesen used the party spirit to affirm that para-
+normal abilities were real). Pengpai xinwen (The paper), 25 July 2015.
+https://www.thepaper.cn/newsDetail_forward_1356238.
+Zhang Jiuchun and Zhang Baichun. ‘Guihua kexue jishu: 1956–1957 nian
+kexue jishu fazhan yuanjing guihua de zhiding yu shishi’ (Planning
+science and technology: the formulation and implementation of the
+1956–1957 long-range plan for scientific and technological devel-
+opment). Zhongguo kexueyuan yuankan (Journal of the Chinese
+Academy of Science) 34, no. 9 (2019): 982–91.
+Zhu Xianling, Ding Zhaojun and Hu Huakai. ‘The Deep Plowing Movement
+of the “Great Leap Forward”’. In Agricultural Reform and Rural
+Transformation in China since 1949, edited by Thomas DuBois and
+Huaiyin Li, 74–100. Leiden: Brill Academic, 2016.
+A BRIEF HISTORY OF CHINESE CYBERNETICS

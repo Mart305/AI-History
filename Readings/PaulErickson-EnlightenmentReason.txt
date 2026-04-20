@@ -1,0 +1,817 @@
+Enlightenment Reason, Cold War
+Rationality, and the Rule of Rules
+Sometime in 1952, RAND Corporation mathematician Merrill Flood de-
+cided to bring work home from the office. He asked his three teenage chil-
+dren to bid by a reverse auction1 for an attractive babysitting opportunity
+on the condition that “they would tell me how they reached their agree-
+ment.” After a week of deliberation, the teenagers, who had been given per-
+mission to better their collective lot by forming coalitions, were still unable
+to reach an agreement. Worse, the winning individual bid of ninety cents
+was grossly irrational according to the game-theoretic pay-off matrix, which
+Flood proceeded to calculate. Flood drew sweeping conclusions from this
+domestic experiment: “This is probably an extreme example, although not
+really so extreme when you compare the magnitude of the children’s error
+with that made by mature nations at war because of inability to split-the-
+difference. I have noticed very similar ‘irrational’ behavior in many other
+real life situations since August 1949 [when the Soviet Union exploded its
+first atomic bomb] and find it to be commonplace rather than rare.”2 Ra-
+tionality began at home, but its ambitions embraced the wide world.
+From teenager befuddlement to wartime stalemate: Flood and his col-
+leagues at the Santa Monica think tank RAND3 were after an articulation
+of rationality so powerful and so general that it would apply to situations
+as prosaic as haggling over the price of a used Buick with nuclear strategist
+Herman Kahn (another of Flood’s homespun experiments) and as apoca-
+lyptic as nuclear warfare. Flood, who had made a name in World War II
+operations research (described in chapter 2) and later (as we will see in
+chapter 5) contributed to the formulation of the prisoner’s dilemma, had
+by the early 1950s grown skeptical about the applicability of game theory
+to anything but the most trivial parlor games.4 But neither he nor his fellow
+analysts at RAND and other bastions of Cold War research ever doubted
+28 / Chapter One
+that whatever rationality was, it would be a matter of rules, the more me-
+chanical the better. Perhaps the axioms of John von Neumann’s and Oskar
+Morgenstern’s game theory would have to be modifi ed in light of experi-
+ments like the one performed on Flood’s children or the SWAP war game
+played by his fellow RAND researchers (figure 1.1);5 perhaps a superego or
+even a neurosis would have to be programmed into the “rational mind”
+Figure 1.1. RAND analysts play in earnest at war games.
+(Life, November 5, 1959, 156.)
+Enlightenment Reason, Cold War Rationality, and the Rule of Rules / 29
+of a mechanical deliberator;6 perhaps actors would have to be taught to
+behave “in a spirit of calmly aggressive selfishness.”7 No matter how het-
+erodox, however, attempts to model rationality almost never questioned
+one precept: rationality consisted of rules.
+In the two decades following World War II, human reason was recon-
+ceptualized as rationality. Philosophers, mathematicians, economists, po-
+litical scientists, military strategists, computer scientists, and psychologists
+sought, defined, and debated new kinds of norms for “rational actors,” a
+deliberately capacious category that included business firms, chess play-
+ers, the mafia, computers, parents and children, and nuclear superpowers.
+Older concepts of reason had sometimes been disembodied, the property
+of an ethereal Christian soul or a Cartesian res cogitans, but new-fangled
+views of rationality often departed from materiality (and humanity) alto-
+gether: “The rule that such a device is to follow,” explained MIT computer
+scientist Joseph Weizenbaum, “the law of which it is to be an embodi-
+ment, is an abstract idea. It is independent of matter, of material embodi-
+ment, in short, of everything except thought and reason.”8 As Weizenbaum
+himself went on to argue, the reason in question was restricted to “for-
+mal thinking, calculation, and systematic rationality.”9 What made both
+the generality and the immateriality of rational actors conceivable was the
+implicit assumption that whatever rationality was, it could be captured by
+a finite, well-defined set of rules to be applied unambiguously in specified
+settings—without recourse to the faculty of judgment so fundamental to
+traditional ideals of reason and reasonableness. Von Neumann and Mor-
+genstern articulated their definition of rationality in the context of game
+theory thus: “We described in [section] 4.1.2 what we expect a solution—
+i.e., a characterization of ‘rational behavior’—to consist of. This amounted
+to a complete set of rules of behavior in all conceivable situations. This
+holds equivalently for a social economy and for games.”10 The solution to
+the failure of extant rules in logic and arithmetic to cover the full range of
+decision making under uncertainty was, according to University of Chicago
+economist and Cowles Commission member Jacob Marschak, more such
+rules: “We need additional definitions and postulated rules to ‘prolong’
+logic and arithmetic into the realm of decision. We shall define rational
+behavior as that which follows those rules, in addition to the rules of logic
+and arithmetic.”11
+And not just any kind of rules: it was above all algorithms—for centuries
+the exclusive province of arithmetic but extended to logic in the late nine-
+teenth century and from logic to all of mathematics in the early twentieth
+century—which characterized these attempts to defi ne rational behavior.
+30 / Chapter One
+Algorithms did not even merit an entry in one of the most comprehensive
+mathematical dictionaries of the mid-nineteenth century,12 but by the turn
+of the twentieth century, a flourishing research program in mathematical
+logic had elevated the humble algorithms of elementary calculation to the
+status of a model for the foundations of all mathematical demonstration.13
+In a seminal treatise, Russian mathematician A. A. Markov described the
+three desiderata of an algorithm: “(a) the precision of the prescription,
+leaving no place to arbitrariness, and its universal comprehensibility—the
+definiteness of the algorithm; (b) the possibility of starting out with initial
+data, which may vary within given limits—the generality of the algorithm;
+and (c) the orientation of the algorithm toward obtaining some desired
+result, which is indeed obtained in the end with proper initial data—the
+conclusiveness of the algorithm.”14 Although they often described their ep-
+och in terms of complexity, uncertainty, and risk and conjured the specter
+of a nuclear war triggered by accident, misunderstanding, or lunacy, the
+participants in the debate over Cold War rationality believed that the crys-
+talline definiteness, generality, and conclusiveness of the algorithm could
+cope with a world on the brink.
+Theorists of games, strategic conflict, artificial intelligence, and cogni-
+tive science diverged frequently and substantively on major issues: for ex-
+ample, cognitive scientist Herbert Simon’s program to model “bounded
+rationality” with heuristics clashed with economists’ imperative to
+optimize;15 economist Thomas Schelling was skeptical about the usefulness
+of zero-sum games for modeling strategic decisions;16 even Morgenstern
+wondered whether, pace the adversarial assumptions of game theory, co-
+operation might not be “more natural” than conflict in many situations.17
+The Cold War rationalists, ever critical of themselves and each other, by no
+means constituted anything like a unified program, much less a school.
+What nonetheless justifies the label is the shared assumption, rarely ex-
+amined but always fundamental, that whatever rationality was, it could be
+stated in algorithmic rules—whether these were strategies in game theory,
+the consistency specifications of personal utilities, linear programming
+code, actuarial formulas for clinical decisions, or cognitive representations.
+What was novel about this view of rationality? After all, algorithms are
+as old as addition, subtraction, multiplication, and division. Visions, the-
+ories, and devices that seem to foreshadow this or that element of Cold
+War rationality can be found in other times and places: Gottfried Wilhelm
+Leibniz’s seventeenth-century dream of reducing reason to a calculus; Dan-
+iel Bernoulli’s eighteenth-century explorations of how mathematical ex-
+Enlightenment Reason, Cold War Rationality, and the Rule of Rules / 31
+pectation in probability theory could be redefi ned to express what econo-
+mists later called utility; Charles Babbage’s nineteenth-century project for
+an analytical engine that would perform the operations of mathematical
+analysis as well as those of arithmetic; William Stanley Jevons’s slightly
+later logic piano that mechanically derived conclusions from premises.18
+In retrospect, any and all of these may look like anticipations of the rule-
+bound rationality pursued so energetically in the mid-twentieth century,
+and, as we’ll see, they were sometimes enlisted in attempts to provide game
+theory or utility theory or artifi cial intelligence with eminent ancestors. But
+only in retrospect do these dispersed ideas and inventions hang together:
+for Bernoulli and other early probabilists, for example, utility theory,
+grounded in subjective preferences, had little to do with mechanical cal-
+culation; the moral that Babbage drew from his difference engine was not
+that it was artificially intelligent but rather that computation, even complex
+computation, required little or no intelligence. Human reason was often
+defined in opposition to mechanical rule following (or the rote behavior
+of animals). As an 1842 account of Babbage’s plans for an analytical en-
+gine put it, the “mechanical branch” of mathematics must be distinguished
+from “the domain of understanding . . . reserving for the pure intellect that
+which depends on the reasoning faculties.”19 Until the middle decades of
+the twentieth century, algorithmic rules, most especially those executed by
+machines, seemed the least, not the most promising materials for a norma-
+tive account of rationality.
+In order to take the measure of just what was new about various versions
+of Cold War rationality, we must therefore step back and survey its emer-
+gence against the background of a longer history of reason and rules. Only
+then does the historicity of Cold War rationality snap into focus: under
+what circumstances could mechanical rule following, previously excluded
+from the “domain of understanding,” become the core of rationality? This
+chapter traces how the elements of Cold War rationality were available
+(and, at least in one notable case, united) at latest by the mid-nineteenth
+century. But far from solidifying into a new ideal of rationality, they under-
+went radical intellectual (and economic) devaluation, as working to rigid
+rules was first handed over to badly paid laborers and eventually to ma-
+chines. It was in the context of the Cold War that those same elements—
+algorithmic rules impervious to context and immune to discretion, rules
+that could be executed by any computer, human or otherwise, with “no
+authority to deviate from them in any detail”20—came together as a new
+form of rationality with glittering cachet in the human sciences and be-
+32 / Chapter One
+yond. To tell this story in its entirety would require volumes, encompassing
+everything from the history of philosophy since the Enlightenment to the
+rise of the modern bureaucracy to the development of the computer (and
+perhaps also the cookbook). Here, however, we will concentrate on those
+features of earlier accounts of reason that seem to most resemble aspects of
+Cold War rationality: Enlightenment applications of arithmetic algorithms
+and probability; nineteenth-century attempts to mechanize calculation;
+and the shift in the meaning of rule from model to algorithm.
+We begin with a comparison of Cold War rationality to older alterna-
+tives, especially those Enlightenment versions that seem to resemble it
+most closely (and which were sometimes cited by the Cold War rational-
+ists as forerunners). Key to the contrast between Enlightenment and Cold
+War versions of rationality is the rise of the modern, automated algorithm
+in connection with the economic rationalization of calculation. Rules too
+have their history, and the allure of rules as the backbone of rationality
+demands explanation. Against this background, algorithm-driven rational-
+ity emerged as a powerful tool and seductive fantasy. Or, as some critics
+maintained, as a powerful fantasy and a seductive tool, for its ambitions
+and applications were from the outset and remain controversial. Neither
+the rise of mathematical logic in the first half of the twentieth century nor
+the spread of computers in the second suffices to explain why algorithm-
+centered rationality became compelling in the American human sciences
+during the Cold War. Even within their own ranks, the Cold War rational-
+ists struggled to maintain the consistency and clarity of their rules in the
+face of phenomena such as emotional outbursts, neuroses, indecision, dis-
+sent, caprices, and other manifestations of what they came to call problems
+of “integration,” whether on the part of world leaders or their own chil-
+dren. On the mock gothic campuses of leading universities, in the studied
+informality of think tank offices, in front of room-sized computers named
+ENIAC and MANIAC and in the none-too-tranquil bosom of their families,
+the Cold War rationalists pondered the coherence of both society and the
+self (fi gure 1.2).
+1.1. “Let Us Calculate”
+In December 1971 Princeton professor of political economy Oskar Mor-
+genstern wrote to his colleague Margaret Wilson in the Philosophy Depart-
+ment to ask for the source of a visionary quotation from the seventeenth-
+century philosopher and mathematician Gottfried Wilhelm Leibniz:21
+Enlightenment Reason, Cold War Rationality, and the Rule of Rules / 33
+For all inquiries which depend on reasoning would be performed by the trans-
+position of characters and by a kind of calculus, which would immediately
+facilitate the discovery of beautiful results . . . it would be easy to verify the
+calculation either by doing it over or by trying tests similar to that of casting
+out nines in arithmetic. And if someone would doubt my results, I should
+Figure 1.2. The studied informality of a RAND Corporation office, meant to
+promote intense, open-ended discussions. (Life, November 5, 1959.)
+34 / Chapter One
+say to him: “Let us calculate, Sir,” and thus by taking to pen and ink, we
+should soon settle the question.22
+Morgenstern, German-born, Austrian-educated, and a certified Bildungs-
+bürger who strewed maxims from La Rochefoucauld and historical analo-
+gies to the military campaigns of Charles V and Napoleon in his lectures
+on arms control to the Council of Foreign Relations,23 had collected mate-
+rials for a history of game theory (never completed). In addition to giving
+his shared brainchild an intellectual pedigree, Morgenstern seems to have
+been wrestling with, on the one hand, the tensions between his earlier edu-
+cation, heavily inflected with philosophy and history as well as his own
+earlier reservations about the unreality of hyperrational theories used to
+make economic forecasts, and, on the other, the formality and simplifying
+assumptions of game theory.24 He, however, was not alone among the Cold
+War rationalists in seeking forerunners among the Enlightenment proba-
+bilists, especially in the work of Marie Jean Antoine Nicolas de Caritat, the
+Marquis de Condorcet.25 Were they right to see themselves as reviving a
+very distinctive form of Enlightenment reasonableness?
+Certainly, Enlightenment luminaries were well acquainted with the
+mathematics of games and the refinements of machinery; some were more-
+over fascinated by the possibility of turning probability theory into a rea-
+sonable calculus and by automata that mimicked the behavior of humans
+and animals. For example, Condorcet once computed the minimum prob-
+ability of not being falsely convicted of a crime that a citizen in a just soci-
+ety must be guaranteed on the analogy of a risk small enough that anyone
+would take it without a second thought—such as taking the packet boat
+from Dover to Calais in calm weather on a seaworthy boat manned by a
+competent crew.26 Immanuel Kant suggested that the intensity of belief be
+gauged by how much the believer was willing to wager in a bet as to the
+conviction’s truth or falsehood: “Sometimes he reveals that he is persuaded
+enough for one ducat but not for ten.”27 (In the same passage, Kant avowed
+that he himself would be willing to risk “many advantages of life” in a bet
+on the existence of inhabitants on at least one other planet besides Earth.)
+The mathematics of games seemed to these Enlightenment thinkers fertile
+in lessons about how to reason with exactitude and consistency.
+Machines in the form of automata similarly stimulated speculation
+about how far the analogy between human beings and machines could
+be stretched, whether in the form of beguilingly realistic automata that
+played the flute or wrote “cogito ergo sum” with a quill pen,28 or in that
+of materialist treatises like Julien Offray de la Mettrie’s L’Homme machine
+Enlightenment Reason, Cold War Rationality, and the Rule of Rules / 35
+(1748), which described the human body as “a machine that winds its
+own strings” and asserted the soul to be “but an empty word.”29 One cele-
+brated eighteenth-century automaton, the Turkish chess player first shown
+in Leipzig in 1784, dramatized the possibilities of the “mechanized higher
+faculties” (although it was ultimately exposed as a fraud).30 There would
+have been nothing to shock a well-read Enlightenment philosophe in mus-
+ings about intelligent machines—a category that perhaps included human
+beings (fi gure 1.3).
+What would have flummoxed even the most enlightened of Enlighten-
+ment readers was the central role of algorithmic rules in defining rationality,
+more precisely the understanding of both decision making and machines
+as sets of such rules, at once purely conventional and rigidly determined.
+British mathematician Alan Turing captured the difference in a seminal
+1950 article on computing and the possibility of mechanical minds:
+The book of rules which we have described our human computer as using
+is of course a convenient fiction. Actual human computers really remem-
+Figure 1.3. A musician automaton, ca. 1770, which pressed the
+keys of the miniature organ and also appeared to breathe, fabricated
+by the Swiss watchmaker Pierre Jaquet-Droz (1721-1790).
+(Musee de l’art et d’histoire, Neuchâtel, Switzerland.)
+36 / Chapter One
+ber what they have got to do. If one wants to make a machine mimic the
+behaviour of the human computer in some complex operation one has to
+ask him how it is done, and then translate the answer into the form of an
+instruction table. Constructing instruction tables is usually described as
+“programming.”31
+Enlightenment probabilists like Condorcet conceived their mathemat-
+ics of games as a reasonable calculus but not as one that could have been
+mechanically implemented by following rules without judgment or inter-
+pretation. Materialists like La Mettrie, inspired by automata, understood
+machinery in terms of clockwork gears, not as symbolic programs of in-
+structions. The possibility of rigid rule following, obedient and undeviat-
+ing, would have struck the Enlightenment probabilists as deeply unrea-
+sonable. Like Turing’s human computer, the reasonable calculator must
+remember and affirm the rules, not just follow them blindly. To put the
+point paradoxically, within the framework of Enlightenment reason, cal-
+culation was reasonable but not rational: even for elementary arithmetical
+reckoning, rote rule following would not suffice. To put it less paradoxi-
+cally but still (for today’s readers) perplexingly, rules in general were not
+yet conceived as being first and foremost algorithms—a point that will be
+taken up in the next section.
+Reasoning itself was imagined as a kind of combinatorial calculus, in
+turn understood as a form of deliberative intelligence, rather than as a
+substitute for it. For Leibniz, to calculate with the characteristica universalis
+would be willy-nilly to “reveal the reason in all things which was hitherto
+possible only in arithmetic.”32 In contrast to natural languages that permit
+ambiguity and false inferences, the artificial language of the characteristica
+universalis would enforce right reasoning on its users. “For people will be
+unable to speak or write about anything except what they understand, or if
+they try to do so, one of two things will happen: either the vanity of what
+they advance will be apparent to everybody, or they will learn by writing or
+speaking.”33 Calculation promoted rather than replaced understanding.
+Even for (indeed, especially for) those Enlightenment thinkers most
+drawn to the possibilities of a mathematics of rational decision mak-
+ing modeled on probability theory applied to games, calculation by al-
+gorithms could serve as a model of intellectual clarity and even political
+autonomy—as in the case of Condorcet, whose probabilistic projects bear
+the closest resemblance to the ambitions of late-twentieth-century attempts
+to create a mathematics of rationality.34 Condorcet’s manuscripts contain
+many fragmentary plans for universal languages,35 universal classification
+Enlightenment Reason, Cold War Rationality, and the Rule of Rules / 37
+systems,36 and even universal systems of legal contracts37—all based on the
+calculation of combinations and permutations. But Condorcet was quite
+capable of rejecting the results of calculation when they conflicted with
+“common reason” or seemed insuffi ciently grounded in observation.38
+Clarity must not be sacrificed to rigor, as he reprimanded an Italian politi-
+cal economist who had tried to quantify the desire to buy and sell.39 More
+generally, Condorcet drew a distinction between mathematical calculation
+as a problem-solving tool and as a study “suitable for forming reason, for
+strengthening it.”40 Calculation was much more than a tool, much more
+even than a philosophical method for Condorcet. What calculation taught
+its practitioners was the “exactitude of the mind [justesse d’esprit].”
+For Condorcet, exactitude of mind was an attainment that combined
+intellectual, moral, and political dimensions. In a textbook on arithmetic
+and geometry written for the public elementary schools he hoped that the
+revolutionary National Assembly would institute throughout the French
+republic, Condorcet used the simplest arithmetic identities—“three plus
+four equals seven”—to teach children the meaning of self-evidence and
+justified belief and thereby to liberate them from demagoguery and priest-
+craft: “From this, they will learn that the distinct memory of having had
+the perception of the identity of the two ideas that form a proposition,
+that is to say the self-evidence of this proposition, is the only motive they
+have to believe it . . . and that the memory of merely having always re-
+peated or written this proposition, without having felt its self-evidence, is
+not a motive to believe.”41 In this fashion, simply by practicing the simplest
+arithmetic operations over and over again, children would learn about “the
+three intellectual operations of which our mind is capable: the formation of
+ideas, judgment, reasoning.” Reasonableness and autonomy went in hand-
+in-hand; rote learning was their common enemy. The numbers from one
+to ten must never be memorized, but instead taught “by intelligence and
+by reason; nothing is abandoned to routine.”42 Whenever these elements
+are manipulated in calculation, the mind must form anew a clear idea of
+their meaning as collections of units. In this way, Condorcet hoped, habit
+would not lead to mindless automatism.
+Condorcet envisioned calculations applied to a vast range of prob-
+lems, from contracts to tribunals to scientific hypothesis-testing. Like late-
+twentieth-century proponents of rational calculi, he believed that the math-
+ematics of games might serve as the foundation for a quantitative science
+of the human realm. He was intoxicated by the possibilities of Leibniz’s ex-
+hortation: “Let us calculate!” He is, in short, the most likely suspect for an
+advocate of reason as rationality avant la lettre, as Morgenstern, social choice
+38 / Chapter One
+theorist Duncan Black, economist Kenneth Arrow, and others recognized in
+their search for honorable intellectual ancestors. But even Condorcet did
+not understand reason as a set of formal rules—or rather, he did not un-
+derstand the most formal of all formal rules, the algorithms of arithmetic,
+to be so formal as to be mindless. Nor did he conceive of the results of his
+reasonable calculus to be equivalent to reason itself, much less to trump
+reason: in cases of conflict, Condorcet (and other Enlightenment probabi-
+lists) preferred to modify the rules of their calculus rather than to challenge
+the verdict of conventional reason.43 On this view, reason must consciously
+review, endorse, and criticize the rules that it obeyed—in contrast to mate-
+rial objects that conformed to natural laws without understanding them.
+Even for those Enlightenment thinkers who aspired to a calculus of reason,
+reason was distinct from automated, rule-bound rationality.
+1.2. From Rationalization to Rationality
+For Condorcet, even the algorithms of arithmetic were anything but mind-
+less. As late as the 1890s, some authors on logic and mathematics still ex-
+horted their readers to remember what the rules were about: “The algo-
+rithm knows only tokens [Merkmale]. . . . Therefore one must take care,
+especially these days, that one does not forget the essence of things in all
+that mathematics.”44 But the reminder to probe beneath the surface of the
+algorithm to its essence already rang hollow at the time these words were
+printed: by circa 1900, algorithms were understood as mechanical—in
+large part because machines could by then actually execute them. This
+came as a shock to those who still equated calculation with the exercise of
+the higher intellectual faculties. British mathematician Charles Babbage’s
+contemporaries marveled over the implications of his difference engine,
+the most ambitious calculating machine heretofore contemplated:
+In other cases, mechanical devices have substituted machines for simpler
+tools or for bodily labour. . . . But the invention, to which I am adverting,
+comes in place of the mental exertion: it substitutes mechanical performance
+for an intellectual process: and that performance is effected with celerity and
+exactness unattainable in ordinary methods, even by incessant practice and
+undiverted attention.45
+By the 1930s, however, Turing could propose a mechanical solution to Ger-
+man mathematician David Hilbert’s Entscheidungsproblem46 in which the
+calculator’s state of mind was replaced by an instruction booklet:
+Enlightenment Reason, Cold War Rationality, and the Rule of Rules / 39
+We suppose, as in [argument] I, that the computation is carried out on a
+tape; but we avoid introducing the “state of mind” by considering a more
+physical and definite counterpart of it. It is always possible for a computer
+to break off his work, to go away and forget all about it. If he does this, he
+must leave a note of instructions (written in some standard form) explaining
+how the work is to be continued. This note is the counterpart of the “state
+of mind.”47
+But the history of ever more sophisticated mechanical computers (and the
+ambitious programs in artificial intelligence that they inspired48) is only
+half the story of how rationality became rule-bound. The other half con-
+cerns how rules themselves became increasingly identified with algorithms,
+and algorithms with mindlessness.
+This development is surprising in light of the earlier history of rules.
+In both Romance and Germanic languages, the word for “rule” (French
+règle; German Regel; Italian regola; Dutch regel) stems from the Latin regula
+(from regere, to reign), which originally meant a rigid rod used to measure,
+compare, and correct lengths (compare with “ruler”). In each language, the
+literal and figurative meanings of the word ramified and blossomed from
+this root in diverse ways over centuries, but some generalizations hold
+across the board.49 Under the influence of the monastic rule of Saint Bene-
+dict, laid down in the sixth century CE, the primary meaning of “rule” and
+its cognates throughout the Middle Ages and indeed well into the eigh-
+teenth century was a moral precept, a model or code of conduct for a way
+of life. The word regula (in the singular) of the Regula Sancti Benedicti ap-
+plies to the order of monastic life as a whole, not to specific prescriptions
+contained in the individual chapters, which in any case are always subject
+to modification at the abbot’s discretion.50 A cluster of extended mean-
+ings relating to control, dominion, and government (all aiming at orderly
+conduct) accreted around this primary sense. By the fourteenth century, a
+strong secondary sense employed the word in the plural, as “rules” (regu-
+lae), to refer to a practical or procedural principle in an art or science: for
+example, canon law rules or grammatical rules or glaziers’ rules or, espe-
+cially interesting in light of subsequent developments, mathematical rules
+(e.g., the rule of three to find the fourth term of a proportion when three
+terms are given). The capacious category of rule could (and still can) em-
+brace models, principles, laws, maxims, precepts, and guidelines, as well as
+algorithms. Its force was and is simultaneously descriptive (of an observed
+regularity) and prescriptive (of conduct to be regularly observed).
+The “rule” (in the singular) was thus a model or pattern of conduct,
+40 / Chapter One
+instantiated but by no means exhausted by detailed instructions on how to
+eat, dress, sleep, work, and pray. This general sense of rule as model (often
+embodied by an exemplary person) persisted into the Enlightenment. As
+the article “Règle, Modèle” in the great Encyclopédie of Denis Diderot and
+Jean d’Alembert explained, “the life of Our Savior is the rule or the model
+for Christians: but . . . the counsels of the sages serve as a rule of our con-
+duct: one would not say that they serve us as model, because it is properly
+speaking only a person, not actions, that serve as a model.”51
+The most controversial Enlightenment discussion about rules concerned
+the question of whether there existed rules for making and judging works
+of art and literature, analogous to logical or moral rules.52 And perhaps the
+most influential of all contributions to this debate was Kant’s discussion
+in his 1790 Kritik der Urteilskraft (Critique of Judgment), in which the dis-
+tinction between “the rule” and “rules” served to demarcate the boundary
+between artistic genius on the one side and both scientific insight and arti-
+sanal skill on the other.53 Genius in the fine arts is unrestricted by the rules
+that apply to mere talent or skill; on the contrary, it is genius “that gives the
+rule to art.” The products of genius are “models [Muster], i.e., they must be
+exemplary; hence, though they do not themselves arise through imitation,
+still they must serve others for this, i.e., as a standard or rule [Richtmaße
+oder Regel] by which to judge.” Since genius cannot explain its own work-
+ings, “it is rather as nature that it gives the rule.” However admirable the
+works of the greatest scientific minds may be, they are not products of ge-
+nius, according to Kant, because they can be learned by rules:
+For all of this could in fact have been done through learning as well, and
+hence lies in the natural path of an investigation and meditation by rules and
+does not differ in kind from what a diligent person can acquire by means of
+imitation. Thus one can indeed learn everything that Newton has set forth
+in his immortal work on the principles of natural philosophy, however great
+a mind was needed to make such discoveries; but one cannot learn to write
+inspired poetry, however elaborate all the precepts [Vorschriften] of this art
+may be, and however superb its models [Muster].
+In this sense, science, even of the most exalted variety, is like mechanical
+skill: both can be mastered by diligence and “determinate rules”—whereas
+these are the necessary but not suffi cient conditions for genius in the
+fi ne arts.54
+However striking (and in the case of his judgment about Newton, strik-
+ingly odd) Kant’s views about genius were, his nimble shifts between the
+Enlightenment Reason, Cold War Rationality, and the Rule of Rules / 41
+singular sense of “the rule” as model, the inexplicable product of genius,
+and the plural sense of “rules,” as explicit precepts to guide science and
+skill, parallels standard eighteenth-century usage. The singular sense of rule
+as model, an example to be imitated but not aped, still echoed the spirit of
+the monastic Rule of Saint Benedict. In contrast, the plural sense of “rules”
+pertained to detailed instructions—analogous to the procedures of carpen-
+ters or the regulations governing church benefi ces or the solving of an alge-
+braic equation. Although Kant occasionally demeaned “technical rules” as
+“mechanical,” he did not mean thereby that machines could execute them:
+“mechanical” did not yet mean “automatic.”55 In the seventeenth and
+eighteenth centuries, the word “mechanical” in English, French, and Ger-
+man still retained its associations with manual labor (as in Shakespeare’s
+“rude mechanicals” in Midsummer Night’s Dream).56 In order to appreciate
+the force of the distinction between mechanical and automatic, it will be
+helpful to turn to the variety of Enlightenment rules that most closely ap-
+proximates the definition that undergirds modern notions of rationality:
+the algorithm.
+Until the mid-nineteenth century, the medieval Latin (originally derived
+from the Arabic) word algorithmos57 and its cognates in other European lan-
+guages referred exclusively to a special set of rules: the operations of arith-
+metic, addition, subtraction, multiplication, and division. From the mid-
+seventeenth century onward, there were notable, if not entirely successful,
+attempts to invent calculating machines to perform these operations.58 But
+neither visions nor actual manufactured models of machines that in fact
+did calculate mindlessly led willy-nilly to widespread enthusiasm for re-
+ducing human reason or intelligence to algorithms in the first half of the
+nineteenth century. On the contrary, the immediate rationale for develop-
+ing such machines was that if uneducated human laborers could be or-
+ganized to do lengthy calculations, then calculation, pace Condorcet, was
+not an intelligent activity. This is how Babbage interpreted French engineer
+Gaspard de Prony’s atelier for calculating logarithms according to the met-
+ric system instituted under the French Revolution.59 The same manufactur-
+ing methods that Adam Smith had described for the pin factory (Prony’s
+own inspiration) could be applied to calculation:
+We have seen, then, that the effect of the division of labour, both in mechan-
+ical and in mental operations, is, that it enables us to purchase and apply to
+each process precisely that quantity of skill and knowledge which is required
+for it: we avoid employing any part of the time of a man who can get eight
+or ten shillings a day by his skill in tempering needles, in turning a wheel,
+42 / Chapter One
+which can be done for sixpence a day; and we equally avoid the loss arising
+from the employment of an accomplished mathematician in performing the
+lowest processes of arithmetic. 60
+The argument here is from economic rationalization: decompose the
+task into the simplest steps, divide the labor, hire the least skilled and cheap-
+Figure 1.4. Les Dames de la Carte du Ciel (Women computers of the Paris Observatory),
+late nineteenth century. (Courtesy of Bibliothèque de l’Observatoire de Paris.)
+Enlightenment Reason, Cold War Rationality, and the Rule of Rules / 43
+est labor possible—and thereby increase efficiency while cutting costs. Far
+from there being a necessary connection between the actual mechanization
+of calculation and the conceptualization of reason as rule-governed ratio-
+nality, the immediate impact of rationalization was to demote what had
+once been a scientific activity and even a definition of intelligence to the
+status of ill-paid, allegedly unskilled labor (which is why computational
+bureaus were so often staffed by women, from nineteenth-century observa-
+tories to World War II military projects [figure 1.4]).61
+There were certainly protests against the devaluation of calculation from
+mindful to mindless exercise: makers of mathematical tables, actuaries, and
+other professional calculators invoked the “conscientiousness with which
+the work is performed” and the sage judgment required to make sense
+of the results.62 But the long-term effect of deskilling calculation was to
+link economic rationalization with algorithmic rationality. Over and over
+again, in operations research and in linear programming (as we will see
+in chapter 2), in rational choice theory and in the observation of psycho-
+logical experiments (as discussed in chapter 4), the pattern was repeated:
+first a complex task originally assigned to persons of seasoned experience
+and proven judgment was analyzed into its smallest component parts and
+sequenced into consecutive steps, then translated into simple instructions
+that could be executed by minimally trained workers whose discretion was
+tightly restricted, and finally taken over by a machine.63 This was the his-
+torical arc that connected Babbage to Turing, allowing both to imagine an
+easy transition from a lowly worker who follows the rules to an exalted
+machine that could mimic “states of mind.”
+With the benefit of twenty-twenty hindsight, one can find in Babbage’s
+works almost all the elements that over a century later were soldered to-
+gether into Cold War rationality. He was an ardent promoter of the eco-
+nomic rationalization of both bodily and mental labor; he saw the far-
+reaching implications of algorithms for the execution of complex tasks; he
+even drew up the plans for machines, the difference and analytical engines,
+which could be programmed to perform astounding feats by means of al-
+gorithms. In his Ninth Bridgewater Treatise (1837), Babbage went so far as
+to draw an analogy between the functioning of his “calculating engine”
+and divine miracles: just as such an engine can be “ordered” by its maker
+to generate an unbroken series of square numbers over eons and at one
+crucial moment produce a cube without violating the “full expression of
+the law by which the machine acts,” so the deity could have foreseen and
+ordained all apparent exceptions to natural laws from the moment of cre-
+ation.64 Even miracles did not violate natural laws. Yet it was neither the
+44 / Chapter One
+marvelous calculating engine nor the rules that governed it but rather the
+engine’s maker that was the repository of rationality. For Babbage, the very
+fact that a machine could execute the algorithms disqualified them as ex-
+pressions of higher intelligence or rationality.
+1.3. Rules Rule
+Babbage’s example shows that it is a far cry from the economic rationaliza-
+tion of calculation to the creation of an ideal of rationality modeled on the
+rules of calculation. Why would a task assigned to poorly paid workers and
+ultimately to machines become the prototype for the loftiest flights of in-
+tellect? What changed, when, and why to make a rationality of algorithmic
+rules not just conceivable but irresistible? Depending on the variant of Cold
+War rationality that is taken as the terminus ad quem, different genealogies
+can be traced. One, stretching from George Boole to Alan Turing via Gott-
+lob Frege, David Hilbert, Bertrand Russell, Alfred North Whitehead, and
+Kurt Gödel, connects efforts to secure logical foundations for mathematics
+and eventually to mechanize highly complex calculations and even proofs
+by means of computers;65 another follows the proof of minimax theorems
+by Émile Borel and John von Neumann, culminating in Von Neumann and
+Morgenstern’s Theory of Games and Economic Behavior (1944);66 and still an-
+other emphasizes the stimulus given by military applications during World
+War II and the Cold War to applied mathematics and the formalization of
+strategy.67 But there is the further question of how applications that had
+once struck even the mathematicians as far-fetched captured the imagina-
+tions of social scientists and military strategists. Game theory was slow to
+catch on among social scientists,68 and many seasoned military men were
+downright hostile to formalist approaches to strategy.69 How did the anal-
+ogy between algorithmic rules and rationality become compelling?
+Mathematical results alone did not suffice. Although Borel’s work in
+probability theory in the 1920s and ‘30s anticipated important results for
+minimax solutions to two-person zero-sum games, Borel himself was no-
+tably skeptical about whether actual games—much less more complex so-
+cial and economic situations analogized to games—would yield to such
+mathematical treatments.70 Compare these reservations with the opening
+assertions of mathematical psychologist R. Duncan Luce and economist
+Howard Raiffa in their influential (probably more influential among social
+scientists than Von Neumann and Morgenstern’s treatise71) Games and De-
+cisions: Introduction and Critical Survey (1957):
+Enlightenment Reason, Cold War Rationality, and the Rule of Rules / 45
+We find today that confl ict of interest, both among individuals and institu-
+tions, is one of the more dominant concerns of at least several of our aca-
+demic departments: economics, sociology, political science, and other areas
+to a lesser degree. It is not difficult to characterize imprecisely the major as-
+pects of the problem of interest conflict: An individual is in a situation from
+which one of several possible outcomes will result and with respect to which
+he has certain personal preferences. 72
+Luce and Raiffa acknowledged that such radical abstraction concerning the
+nature of rational behavior might take more empirically minded social sci-
+entists aback, but stood their ground:
+One may object to treating this [economic situation] as a game on the
+grounds that the game model supposes that each producer makes one choice
+from a domain of possible choices, and that from these single choices the
+profits are determined. . . . However, in principle, it is possible to imagine that
+an executive foresees all possible contingencies and that he describes in de-
+tail the action to be taken in each case instead of meeting each problem as it
+arises. By “describe in detail” we mean that the further operation of the plant
+can be left in the hands of a clerk or a machine and that no further interfer-
+ence or clarifi cation will be needed from the executive.73
+“A clerk or a machine”: what gave Luce and Raiffa the courage of their
+breathtaking convictions?
+A rational reconstruction of the preconditions that might have made
+plausible the scenario Luce and Raiffa imagined would include the follow-
+ing: contingencies are exhaustively predictable; the course of action to be
+followed in case of each contingency can be optimized and reduced to a
+sequenced protocol of rules; the rules in question are algorithmic, in the
+sense that they can be executed without discretion or judgment, by “a clerk
+or a machine.” For some of these preconditions, the history that made them
+possible (if not plausible) can be readily traced: for example, the rise of the
+algorithmic rule in logical and mathematical proofs;74 or the application of
+the formalized subjective interpretation of probability theory to economic
+definitions of utility.75 The salience of conflict situations in the wake of the
+most devastating war ever fought need not be belabored.76
+More difficult to bridge is the gap between the complexity and contin-
+gency of not only social, political, and economic but also military situa-
+tions and the calm assumption that these interactions could be adequately
+46 / Chapter One
+modeled, for example, by an n-person game in which all players are fully
+and equally informed about the game (what game theorists called “intel-
+ligence”) and that optimal strategies for a given utility distribution can be
+achieved by strictly adhering to algorithmic rules (“rationality”). Game
+theorists acknowledged that their models were simplifications and might
+even lead to paradox, as in the case of the prisoner’s dilemma (as we will
+see in chapter 5), but did not abandon ship: “Of course, it is slightly un-
+comfortable that two so-called irrational players will both fare much better
+than two so-called rational ones [in the prisoner’s dilemma]. . . . No, there
+appears to be no way around this dilemma. We do not believe that there
+is anything irrational or perverse about the choice of α2 and β2 [i.e., both
+prisoners decide to defect] and we must admit that if we were actually in
+this position we would make these choices.”77 Rationality as rule following
+had become plausible both as prescription and description.
+Were there developments internal to the mid-twentieth-century so-
+cial sciences that would have fortified the analogy between the rational-
+ity of rule following and human conduct in circumstances of uncertainty?
+More precisely, what was the status of rules as objects of social scientific
+inquiry prior to the advent of game theory and rational choice theory in
+the mid-1950s? It may not be coincidental to the prominence of rules in
+postwar American sociology that New Deal legislation had triggered the
+greatest expansion of government rulemaking in American history, a trend
+that continued unabated into the 1970s.78 But the private sector was also
+increasingly regarded as a congeries of rules. Amongst American sociolo-
+gists and political theorists, the analysis of rules flourished in the study
+of bureaucracy, perhaps most influentially in Alvin Gouldner’s Patterns of
+Industrial Bureaucracy (1954), which described bureaucracies in terms of
+the kinds and functions of rules, based on a case study of a gypsum mine
+and factory.79 As one of the book’s reviewers observed, the book centered
+around the theme of how community customs in the mine hardened into
+bureaucratic rules in the factory: “His study is highly illuminating in show-
+ing the bases upon which human behavior become regularized and routin-
+ized in the factory.”80 Directly following Gouldner’s essay in a 1952 Reader
+on Bureaucracy came Herbert Simon’s call for a complete overhaul of the
+principles of administration in order to turn it into a genuine science. Em-
+pirical studies modeled on F. W. Taylor’s experiments in increasing indus-
+trial productivity and theoretical specifications on the limits to rationality,
+defined as the maximization of efficiency, were urgently required. For every
+administrative situation, Simon asserted that there was a unique rational
+decision under the given constraints: “Two persons, given the same skills,
+Enlightenment Reason, Cold War Rationality, and the Rule of Rules / 47
+the same objectives and values, the same knowledge and information, can
+rationally decide only on the same course of action.”81
+Gouldner’s and Simon’s brief responses drew the axis around which
+subsequent studies of bureaucracy in postwar American sociology would
+revolve. The transition from informal customs to formal rules on the one
+hand, and the tension between rigid rules and discretion on the other be-
+came dominant themes in a vast literature on modern bureaucracies.82
+(The same tension, framed as clinical judgment versus actuarial formulas,
+greatly exercised psychologists and psychiatrists, starting in 1954 with Paul
+Meehl’s Clinical versus Statistical Prediction.83) Rules remained central to
+the analysis of bureaucracies, but their primary characteristic shifted from
+impersonality in the name of impartiality (as in the Weberian theory of
+bureaucracy) to formality in the name of rationality—even in those social
+sciences that did not quickly succumb to the charms of more mathematical
+models of rational interaction.
+In the 1950s and ‘60s, the most unlikely objects—common sense,
+culture, even irrationality—were redescribed as ensembles of rules by so-
+cial scientists, including critics who doubted that game theory or rational
+choice theory or other formal models of rationality could be applied to
+real world situations (figure 1.5). Sociologist Harold Garfinkel, although
+skeptical about the possibility of reconciling what he called “scientific”
+and “common sense” rationalities, affirmed that “the definition of credible
+knowledge, scientific or otherwise, consists of rules that govern the use of
+propositions as further grounds of inference or action”;84 psychologist Rob-
+ert Bales (whom we will encounter again in chapter 4) described “common
+Figure 1.5. Flow diagram of a two-person decision-making process independent of its content.
+(Robert F. Bales, Merrill M. Flood, and Alston S. Householder, “Some Group Interaction
+Models,” RAND RM-953 (1952], 15. (Reproduced with permission of RAND Corporation.)
+48 / Chapter One
+culture” as “the set of rules, or programs, or norms, more or less common
+to all [group] members.”85 Political scientist Sidney Verba, albeit insistent
+on the limitations of models of rationality to describe the international
+political situation, was pessimistic about the utility of clinical studies of
+nonrationality to help correct these deficiencies. Such studies were unlikely
+to “supply us with rules . . . to enable us to predict what particular non-
+logical force is likely to be more widespread among what groups.”86 Rules
+ruled everywhere.
+1.4. The Splintered Self
+The debate over Cold War rationality careened between meticulous calcula-
+tion and wild guesswork. It was precisely within this roller-coaster world
+of axioms and approximations that the rationality of rules cast its soothing
+spell. Although figures like Kahn (see chapter 3) could trumpet a terrifying
+self-confidence in their speculations about nuclear war,87 most of the Cold
+War rationalists were acutely aware of the limitations of their models. In a
+1971 memorandum to the United States Arms Control and Disarmament
+Agency, Morgenstern for example pointed out that errors in the ABM (an-
+tiballistic missile) system were inevitable, no matter how sophisticated the
+models of command and control: “It is time for the government to wake
+up to the fact that we live in a stochastic universe, that error is a perma-
+nent and inherent feature of the world.”88 Several close calls had set off
+NORAD (North American Aerospace Defense Command) alarms that the
+United States was under attack, so Morgenstern’s warning was more than
+just a theoretical possibility: “On October 5, 1960, the warning system at
+NORAD was under massive attack by Soviet missiles with a certainty of
+99.9 percent. It turned out that the BMEWS [ballistic missile early warning
+system] radar in Thule, Greenland, had spotted the rising moon. Nobody
+had thought about the moon when specifying how the system should
+act.”89 An official RAND brochure commemorating the corporation’s first
+fifteen years of operation struck a note of “modesty and realism” with re-
+spect to what its analyses could accomplish, given that “objective elements”
+quickly became “too complex to handle” and many “subjective elements”
+escaped formal models altogether. Yet “to abandon our efforts at rational
+analysis, unsatisfactory as these are, would merely uncover the uncomfort-
+able truth that the alternatives also entail analysis—and analysis which
+may be far more difficult.” The alternatives, which included “reliance on
+authority” and “intuitive judgments based on experience,” would simply
+trade explicit, rational analysis for the implicit, irrational sort, with no gain
+Enlightenment Reason, Cold War Rationality, and the Rule of Rules / 49
+in accuracy.90 The Cold War rationalists rarely forgot the limitations of their
+rules and tools, however Panglossian their optimism about future improve-
+ments and applications waxed. But they also insisted that their methods,
+however abstract and approximate and oversimplified, were better than the
+alternatives.
+Some, like Flood, hoped that experimental game situations would both
+test and improve the skeletal and (for anything more complicated than a
+two-person zero-sum game) inconclusive machinery of game theory.91 The
+RAND Corporation pioneered a minor industry of simulations, ranging
+from war games played on boards to group interactions observed through
+one-way mirrors.92 Economist Thomas Schelling, who had served as a for-
+eign policy advisor to the White House and negotiator with European na-
+tions over NATO provisions in the early 1950s before taking a faculty posi-
+tion at Yale in 1953, was particularly alert to the importance of enriching
+formal rationality with considerations derived from hands-on experience
+of negotiation, bargaining, and strategy. He underscored the inevitability
+of social effects. Postulating the coolest rationality on all sides of a conflict
+would not eliminate the effects of what he called “social perception,” even
+under conditions of isolation, anonymity, and “absolute silence,” whenever
+more than one mind was involved: “An analyst can deduce the decisions of
+a single rational mind if he knows the criteria that govern decisions; but
+he cannot infer by purely formal analysis what can pass between two cen-
+ters of consciousness.”93 Schelling nonetheless held fast to the hope that
+such experiments would salvage rather than sink formal approaches to
+rationality.
+There was no end of critics who disagreed, on technical, philosophi-
+cal, or moral grounds.94 But as we will see in the following chapters, the
+Cold War rationalists were in some ways their own severest critics, uneasily
+aware of the vast reality that their rule-governed rationality could not cover
+or even contradicted. They did not fear individual subjectivity, so long as
+it took the form of paired preferences that obeyed conditions of consis-
+tency. Individual tastes, no matter how eccentric, and individual values,
+no matter how extravagant, were granted free rein—if they preserved tran-
+sitivity and preferences dictated choices.95 Their greatest challenge was to
+bridge individual and collective rationality. To their disappointment, col-
+lective preferences proved almost impossible to integrate, breeding para-
+doxes, dilemmas, and impossibility theorems. Individually rational voters
+could, for example, become flagrantly irrational as a group—not because
+they succumbed to mob psychology but because their preferences violated
+transitivity. Economist Kenneth Arrow stated the problem with lapidary
+50 / Chapter One
+concision: “If consumers’ values can be represented by a wide range of in-
+dividual orderings, the doctrine of voters’ sovereignty is incompatible with
+that of collective rationality.” Only an individual with dictatorial powers
+could preserve what Arrow called “collective rationality.”96
+But even a dictator might splinter into multiple selves: neurotic, capri-
+cious, or just weak-willed. Schelling recognized the catastrophic implica-
+tions of a nonintegrated self for situations of conflict, bargaining, and de-
+terrence. “If we confine our study to the theory of strategy, we seriously
+restrict ourselves by the assumption of rational behavior—not just of in-
+telligent behavior, but behavior motivated by a conscious calculation of
+advantages, a calculation that in turn is based on an explicit and internally
+consistent value system.”97 The irrationality most damaging to Cold War
+rationality was not the passions or malevolence or caprice; it was incon-
+sistency, two (or more) souls within a single breast competing for mastery
+to choose and decide. Schelling hoped that it would turn out that not only
+criminals, neurotics, and Communists, but even his own fractious children
+would be revealed to be rational in their irrationality, and analogously so:
+“It may be easier to articulate the peculiar difficulty of constraining a Mos-
+sadeq by the use of threats when one is fresh from a vain attempt at using
+threats to keep a small child from hurting a dog or a small dog from hurt-
+ing a child.”98
+Cold War rationality breathed new life into the ancient moral conun-
+drum of akrasia, already articulated by Plato in the Protagoras, of a will
+too weak to act for its own good.99 The new examples bore the stamp of
+their times: no longer Odysseus binding himself to the mast to fortify his
+will against the temptations of the sirens but a gambler trying to stay out
+of casinos—or the United States government deciding to get out of Viet-
+nam.100 Whether played out in microcosm or macrocosm, the problem was
+perceived as the same: how to forge the internal consistency of society and
+self that would make the world safe for the rationality of rules.
+Rationality and rationalization had chimed with one another since the
+industrialization and later mechanization of calculation in the nineteenth
+and twentieth centuries. The next chapter examines how the “rules of ac-
+tion” developed to streamline and economize military operations during
+World War II became the backbone of a new applied science, operations re-
+search, and the inspiration for the symbolic processing rules of linear pro-
+gramming. As in the case of the human computers described by Babbage
+and Turing, standardized routines performed by low-level laborers became
+the template for high-level rationality.

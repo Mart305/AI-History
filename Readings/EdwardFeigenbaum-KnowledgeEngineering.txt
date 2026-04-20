@@ -1,0 +1,609 @@
+Stanford Heuristics Programming Project
+Report No. HPP-80-21
+September 1980
+Department of Computer Science
+Report No. STAN-CS-80-812
+KNOWLEDGE ENGINEERING
+The Applied Side of Artificial Intelligence
+by
+Edward A. Feigenbaum
+Research sponsored by
+Office of Naval Research
+DEPARTMENT OF COMPUTER SCIENCE
+Stanford University
+Knowledge Engineering: The Applied Side of Artificial Intelligence
+Edward A. Feigenbaum
+Computer Science Department
+Stanford University
+Stanford, California 94305*
+Copyright (c) l9Bo Edward A. Feigenbaum ALL RIGHTS RESERVED
+■:
+«.
+*
+Knowledge Engineering: The Applied Side of Artificial Intelligence
+Edward A. Feigenbaum
+Computer Science Department
+Stanford University
+Stanford, CA USA 94305
+1.0 Introduction: Symbolic Computation and Inference
+This paper will discuss the applied artificial intelligence work that issometimes called "knowledge engineering". The work is based on computer programs
+that do symbolic manipulations and symbolic inference, not calculation. The
+programs I will discuss do essentially no numerical calculation. They discoverqualitative lines-of-reasoning leading to solutions to problems stated symbolically.
+1.1 Knowledge
+Since in this paper I often use the term "knowledge", let me say what I mean by
+it. The knowledge of an area of expertise— of a field of practice— is generally oftwo types: a) Facts of the domain—the widely shared knowledge that is written intextbooks, and in journals of a field; that constitutes the kind of material that aprofessor would lecture about in a class, b) Equally as important to the practice
+of a field is the heuristic knowledge—knowledge which constitutes the rules of
+expertise, the rules of good practice, the judgmental rules of the field, the rules
+of plausible reasoning. These rules collectively constitute what the mathematician,
+George Polya, has called the "art of good guessing". In contrast to the facts of
+the field, its rules of expertise, its rules of good guessing, are rarely writtendown. This knowledge is transmitted in internships, Ph.D. programs,
+apprenticeships. The programs I will describe require, for expert performance on
+problems, heuristic knowledge to be combined with the facts of the discipline.
+1.2 Expert Systems
+The act of obtaining, formalizing and putting to work these kinds of rules iswhat we call "expertise modeling". In the modeling of expertise, we constructprograms called "expert systems". The goal of an "expert system" project is to
+write a program that achieves a high level of performance on problems that are
+difficult enough to require significant human expertise for their solution. The
+more common strategy of AI research is to choose a highly simplified problem—
+sometimes called, a "toy problem"— and exploit the toy problem in depth. In
+contrast, the problems we choose require the expertise of an M.D., or a Ph.D., or atleast a very highly trained, specialist in a field, to solve.
+An expert system of this type consists of only two things: a knowledge base, andan inference procedure. The knowledge base contains the facts and heuristics; the
+inference procedure consists of the processes that work over the knowledge base toinfer solutions to problems, to do analyses, to form hypotheses, etc. In principle,
+the knowledge base is separable from the inference procedure.
+1.3 The Scientific Issues Underlying Knowledge Engineering
+What are the central scientific issues of the Artificial Intelligence field from
+which this more applied research draws its inspiration? I'd like to categorize
+these under three headings.
+«■
+field* repreL^S *?. «** the **»*«*>« of the
+can be-conveniently acces^ for probl^sol^ngT^ C<>m^tet
+' S
+° they
+inference engine. L ei^TS ULSJ** ° f
+poss^e't^lc^e^^iege L^rtant foVf^sW 5^ *?" IS
+of^fS^^^
+-Mr-a^sra^intelligence. For a long^ ° was cloaked uX^^rd^Sf, ?f £rtificial
+able to be more precise ahnnh ?h» ZtltS , the word "learning". Now we are
+increased P-isionKme^w^ -* this
+research" £ SSJW^J* . *£ X diligence
+knowledge is powerf The «S5 does^not^f^ 06 of «'= Programs,
+power resides in the specifl^Se of Sf orohl "V" f
+" renC l Procedure - »"systems we will ta building will I^%A^^^J?ZSSS?
+of
+means for replacing what^s currenUv o^'^ mUSt haVe more al *omatic
+procedure. The preblm of knowledge acoulsitiof time-consuming araJ expensive
+in Artificial Intelligence "°Wled9e ««*»»tion is the critical bottleneck problem
+2.0 A Brief Tutorial Using the MVCIN Program
+As the basis of the exposition of underlvina ideas T win , .  ,
+possibly infer). *.«»uj.l* \ exogenous data the computer couldn't
+reaL^aS tfa^resul t"S tSKET dSSff \ ' "^should be able to exolain hhati^!! - dla9 nosis ) " We can expect that itWIB uo explain tnat lme-of-reasomna to thp near t« p^~+. % v t "
+2.1 Knowledge in MYCIN
+TV ! UC^ .Prod V ctlon rule " consists of an "if" part and a "then" part (sometimes
+called situation part" and "action part"). The "if part" defines a set of
+r
+4
+conditions of relevancy such that if each of these clauses is true, then the
+conclusion follows. (2) The rule is shown in approximately the way the expert would
+enter it; and exactly the way the doctor would see the rule if it were displayed
+This piece of knowledge will be evoked from the knowledge base if the conditions are
+true, and will be built into the line-of-reasoning.
+If: 1) The infection which requires therapy is meningitis, and
+2) The type of the infection is fungal, and
+3) Organisms were not seen on the stain of the culture, and
+4) The patient is not a compromised host, and
+5) The patient has been to an area that is endemic for
+coccidiomycoses, and
+6) The race of the patient is one of: black asian indian, and
+7) The cryptococcal antigen in the csf was not positive
+Then: there is suggestive evidence that cryptococcus is not
+one of the organisms which might be causing the infection.
+Figure 1: A piece of knowledge in MYCIN
+2.2 Inexact Inference
+In MYCIN, there is a way for the expert to state to what extent, on a scale from
+0.1 to 1.0, he believes that the preconditions imply the conclusion. 1.0 is
+definitional certainty; 0.9 is "very strong evidence"; 0.6 is "suggestive evidence";
+and so on. These indices are combined in MYCIN with a very- simple and easily
+explained function, yielding an index called a "cumulative certainty factor", an
+index of "strength of belief" in the line-of-reasoning.
+2.3 MYCIN Diagnosis and Therapy
+Figure 2 shows a typical MYCIN diagnosis. Then MYCIN proceeds to conduct a
+shorter consultation with the physician about such things as the patient's known
+sensitivities to various types of antibiotics and the resistance shown by certain
+organisms to various kinds of antibiotics. MYCIN then produces a therapy
+recommendation such as shown in Figure 3.
+INFECTION-1 is MENINGITIS
++ <ITEM-1> E.COLI [from clinical evidence only]
++ <ITEM-2> PSEUDCMCNAS-AERLCINOSA [from clinical evidence only]
++ <ITEM^-3> KLEBSIELLA-PNEUMONIAE [from clinical evidence only]
++ <ITEM-4> DIPLCCOCCUS-PNEUMCNIAE [from clinical evidence only]
+Figure 2: An example of a MYCIN diagnosis
+My preferred therapy recommendation is as follows:
+In order to cover for Items <1 2 3 4>:
+Give the following in combination:
+1) AMPICILLIN
+Dose: 3.5g (28.0 ml) q4h IV [calculated on basis of 50 mg/kg]
+2) GENTAMICIN
+Dose: 11 ing (3.0 ml, 80mg/2ml ampule) qSh IV [calculated on
+basis of 1.7 mg/kg] plus consider giving 5 mq q24h
+Intrathecal
+Comments: Monitor serum concentrations
+Since high concentrations of penicillins can inactivateaminoglycosides, do not mix these two antibiotics in the sameXV Dottle.
+Figure 3: An example of a MYCIN antibiotic therapy recommendation
+2.4 MYCIN'S Line-of-Reasoning
+MYCIN'S line-of-reasoning is a chain of rules that concludes the (oerhans
+uncertain) presence of an infecting organism from laboratory test data and StWhistory. The line-of-reasoning is discovered by backward cZUT. tt search^ tarts
+5?data
+Vari
+° US P °SSible ° rganianS aS " g
+° aIS t0 be «*i^i uSSbTSS
+The explanation facility can exhibit selected portions of the chain as requested
+by the user. It can answer a variety of queries during or after the consultationdialogue, such as: "Why (are you asking me for this information)?" or "How someparticular conclusion reached) ?" Che interesting form of query is shown in FwfTTo answerit MYCIN must keep track of not only acxre^^ll^Sr^S"^also the invalid lines explored, along with reasons for unacceptability 9 '
+USER: WHY DIDN'T YOU GIVE TETRACYCLINE FOR E.COLI IN REC-1
+MYCIN: TETRACYCLINE was discounted for ITEM-1 (RECQvIMENDATION-1 )
+because there is evidence that this e.coli is not sensitive to it.
+Figure 4: An example of MYCIN'S explanation facility
+2.5 MYCIN'S Inference Procedure
+We can remove the knowledge base of MYCIN and substitute a set of rules from
+ITfTrtl.T^ ise^ uivalent *> saying that the knowledge base and the
+ts infLtioSslisLse' diSSE 'VS rt SyStem ' R^^ «*£
+Yr
+" ,r^°r?c
+dl f? a
+f cMIe
+MI
+d * a<3nosls rules yields an inference "engine" which we callEMYCIN (for Essential Mycin or Empty Mycin or Engine Mycin).
+3.0 Building a New System with the EMYCIN Tool: PUFF
+Combining with EMYCIN a set of rules for pulmonary function diagnosis (diagnosis
+?M^?, dlSe^eS) -Frod
+"Ced a di^ostic program called PUFF (Osborn et al. 1979?? Inthis diagnostic situation, a patient is breathing in and out of an instrument cailS
+a
+a spirometer, producing measurements of flow of air in expiration and inhalationversus lung volume. Data reduction is done by a PDP-11, and data interpretation isdone by PUFF. (3) The PUFF report is reviewed by an expert physician, is signed ifaccurate, put into the patient record and sent to the referring physician
+Currently, about 85 per cent of the PUFF outputs are signed without modification.
+PUFF consists of about 100 production rules of the MYCIN-like type. It produces
+reports like that shown in Figure 5.
+INTERPRETATION: Elevated lung volumes indicate overinflation. In
+addition, the rv/tlc ratio is increased, suggesting a mild degree of
+air trapping. Forced vital capacity is normal but the fevl/fvc ratiois reduced, suggesting airway obstruction of a mild degree. Reduced
+mid-expiratory flow indicates mild airway obstruction. Obstructionis indicated by curvature in the flow-volume loop of a small degree.
+Following bronchodilation, the expired flow shows slight improvement.
+This is confirmed by the lack of change in airway resistance. The
+low diffusing capacity indicates a loss of alveolar capillary
+surface, which is moderate.
+" CONCLUSIONS: The low diffusing capacity, in combination with
+obstruction and a high total lung capacity would be consistent with a
+diagnosis of emphysema. The patient's airway obstruction may be
+caused by smoking. Discontinuation of smoking should help relievethe symptoms.
+PULMCNARY FUNCTION DIAGNOSIS:
+1. MILD OBSTRUCTIVE AIRWAYS DISEASE.
+EMPHYSEMATOUS TYPE.
+Figure 5: An example of the output of PUFF
+4.0 Another Application of the EMYCIN Tool
+A group designing airplane wings for the U.S. Air Force uses a software package,
+called the MARC package (4) for finite element analysis. The package is excellent0??,16
+** Its use re< 3u ires considerable expertise. The design group wanted a
+MYCIN-like expert system to consult with designers on the use of the MARC package.
+MTCIN was used to create the expert system SACCN (for Structural Analysis
+Consultant) (Bennett and Engelmore 1979) . An engineer brings to SACON his design
+specifications for the structure. SACON produces for him an analysis plan, which he
+can then translate into subroutine calls for the MARC software.
+Figure 6 shows a MYCIN-like production rule for SACCN. Figure 7 exhibits a SACON
+output-analysis plan.
+If: 1) The material composing the substructure is one of metal,
+2) The analysis error (in percent) that is tolerable is
+between 5 and 30,
+3) The nondimensional stress of the substructure is
+greater than .9, and
+4) The number of cycles the loading is to be applied is
+between 1000 and 10000,
+Then: It is definite that fatigue is one of the stress behavior
+phenomena in the substructure.
+Figure 6: A piece of knowledge (production rule) in the SACON system
+<
+w
+The following analysis classes are relevant to the analysis of your
+structure: General-inelastic
+The following are specific analysis recommendations you should
+follow when performing the structure analysis:
+Activate incremental stress - incremental strain analysis.
+Model nonlinear stress-strain relation of the material.
+Solution will be based on a mix of gradient and Newton methods.
+User programs to scan peak stress at each step and evaluate fatigue
+integrity should be used.
+User programs to scan stresses, smooth, and compare with allowable
+stresses (with appropriate safety factors) should be used.
+User programs to scan deflections, calculate relative values, and
+compare with code limits, should be called upon.
+Cumulative strain damage should be calculated.
+Figure 7: A SACON output (analysis plan)
+5.0 Concluding Remarks on MYCIN-like Systems
+Before leaving the topic of MYCIN-like systems, let me just remark on two
+trends. The first is a trend in knowledge engineering to put in software packages
+what we know about building expert systems. EMYCIN represents one of the first of
+these packages. There are other packages, built for different types of inference
+procedures. The AGE system assists in the building of inference procedures of a
+type called "blackboard models", first developed at Carnegie-Mellon University inthe HEARSAY-2 speech understanding project. Another package assists with knowledoerepresentation. Called the UNIT package, it is similar to the packages KRL and KL-
+CNE.
+Second, let me mention a unique package that facilitates teaching of knowledge in
+knowledge bases built for expert systems. This package, called GUIDON (5) , is
+capable of teaching whatever EMYCIN can reason about. Thus, GUIDON can presently
+teach infectious disease diagnosis and therapy; pulmonary function disease
+diagnosis; and the use of the MARC structural analysis package. GUIDON consists of
+a set of rules for another kind of expertise, the expertise of good teachers. If
+you blend the rules of good teaching with the rules of good practice in a field,
+then you can teach well the rules of good practice in the field. This is important
+because the rules of good practice are almost never taught explicitly! They are
+usually taught informally, by apprenticeship, as I have mentioned earlier.
+6.0 Hypothesis Formation and Theory Formation: DENDRAL and META-DENDRAL
+The most widely used of the expert systems of knowledge engineering is the
+DENDRAL system (Buchanan and Feigenbaum 1978) . Initially, DENDRAL analyzed mass
+spectral data, and inferred a complete structural hypothesis (topology only) for the
+molecule. DENDRAL was subsequently generalized to produce a set of structural
+candidates from whatever constraints happened to be available in the problem—not
+only the mass spectral constraints, but constraints from nuclear magnetic resonance,from other spectral data like IR or UV, or any other information that the chemist
+happens to know about the problem. Given a set of constraints from various kinds of
+available data DENDRAL will produce a set of candidate structures that are the best
+explanations of the data.
+6.1 DENDRAL 'S Knowledge and Method
+DENDRAL 1 s knowledge sources are shown in Figure 8.
+Graph Theoretic
+Chemical
+Connectivity, Symmetry
+Atoms, Valences, Stability
+Spectroscopic Mass Spectrometric Fragmentation
+Rules; Nuclear Magnetic Resonance Rules
+Origin of Sample, Chemical Properties,
+Method of Isolation
+Goodness-of-Fit Between Predicted and
+Observed Data
+Contextual
+Judgmental
+Figure 8: DENDRAL 1 s Sources of Knowledge
+DENDRAL uses a three-stage problem-solving process. The first stage is one in
+which constraints on solution are inferred from spectral data. Given those
+constraints, plus all other constraints the chemist has noted, the program generates
+all structures satisfying the problem-specific and the general chemical constraints.
+Finally it tests the candidates to choose and rank the best. This method is called
+a plan-generate-and-test strategy.
+6.2 DENDRAL 'S Applications
+DENDRAL has been used in thousands of chemical structure analyses. It has users
+in universities and industries throughout the U.S., Europe and Australia. Some
+operate over the international TYMNET to Stanford; others use DENDRAL on their own
+machines. DENDRAL has been "exported" to the U.S.A. National Institutes of Health.
+The Eritish recoded it for a PDP-10 in Edinburgh, Scotland. It is running at
+Lederle Laboratories in Pearl River, New York; and at other chemical and drug
+companies. Developed in LISP, it was rewritten in BCPL for efficiency. It has also
+been used to teach structure elucidation in the lst-year graduate course in organic
+chemistry at Stanford, and also to check the correctness of published structures.
+6.3 Knowledge Acquisition
+The knowledge acquisition bottleneck is a critical problem. How is it that
+chemists arrive at their rules of mass spectrometry? They derive these rules or
+theories by induction from laboratory experience. The META-DENDRAL program was an
+attempt to model the processes of theory formation.
+The "meta" level, or knowledge acquisition level, of DENDRAL, accepts as input a
+set of known structure-spectrum pairs. We have stored thousands of these in our
+computer. The output of META-DENDRAL is a set of general fragmentation rules of the
+form used by DENDRAL, viz. some particular subgraph of a chemical molecule gives
+rise to some particular fragmentation. (IF this subgraph occurs, THEN this
+fragmentation process will occur) .
+META-DENDRAL ' s method is also a plan-generate-and-test method. The planning
+process is called interpretation and summarization, interpreting each spectral data
+point as a fragmentation, collecting evidence for similar processes and bond
+environments. The generation process generates a space of plausible rules (not
+plausible structures ala DENDRAL, but plausible rules of mass spectrometry)
+constrained by the evidence and by some user-supplied context. The test phase tests
+the plausible rules, using all the evidence—positive and negative evidence— and
+generalizes or specializes the rules to improve support from the evidence, seeking a
+better fit between rules and evidence.
+In a major knowledge acquisition experiment, META-DENDRAL inferred the rules of
+fragmentation for a family of complex steroidal molecules whose mass spectral theory
+was of interest to our chemist collaborators. A total of 33 rules (covering 3
+subfamilies) were formed, all chemically plausible and of high quality (measured in
+terms of the amount of input data accounted for by each) .
+How good is META-DENDRAL? To what extent have we succeeded in forming by machine
+a piece of reasonable scientific theory, i.e. a set of fragmentation rules for in
+mass spectrometry? We chose the classical scientific route for answering that
+question. We wrote out the results of the experiment described above and sent the
+paper to a respected scientific journal, as a scientific contribution. The
+contribution was refereed and published in the Journal, the standard qualification
+for a piece of new knowledge entering the science.
+7.0 Knowledge Acquisition, Discovery, Conjecturing: AM
+Another attempt at modeling knowledge acquisition and discovery was the
+development of the AM Program. (6) AM's task is the discovery of mathematical
+concepts (not necessarily new to mankind, but interestingly complex for a program to
+have discovered) .
+AM begins with a set of elementary ideas in finite set theory: the idea of a set,
+a multi-set, set equality, etc. The program contains heuristic knowledge relevant
+to generating new mathematical concepts, the kinds of heuristics that an expert
+mathematician would have. It also has heuristics for discarding the bad ideas
+generated to pick out the interesting new mathematical conjectures. These are the
+so-called heuristics of interestingness. Thus the knowledge base contains
+heuristics of combination ("generate"), and heuristics of interestingness ("test").
+The program searches a space of possible conjectures that can be generated from
+the elementary ideas, chooses the most interesting, and pursues that line-of-
+reasoning. As usual, the program is capable of explaining its line-of-reasoning.
+The user can interact with the program to give familiar labels to newly-generated
+concepts, such as: "call that concept 'add'"; "call that 'prime'". The program uses
+the label subsequently, so that the explanation trace is understandable to the
+human.
+With its heuristics, the program searched the space discovering concepts like:
+list equality (a specialization of general set equality); cardinality, therefore
+number; add, subtract, multiply, divide; factoring and the concept of a prime; and
+the fundamental theorem of arithmetic (the unique factorization of numbers into
+primes). AM made some conjectures in number theory that were almost really new
+(discovered many years ago but basically unexplored).
+The program eventually began exploring a bigger space than it could cope with,
+for reasons that are related to my earlier discussion of power and knowledge. As AM
+plunged deeper into number theory, its general mathematical heuristics became less
+powerful at controlling search. It needed more specific heuristics about number
+theory. But these were not given initially because of the possible claim that could
+be made that the program was initially biased toward discovering number theory. The
+program lost power as it needed the specialized knowledge that it did not have. A
+new project, called EURISKO, is exploring how a program can discover new heuristics,
+as it invents new kinds of things (e.g. as it discovers ideas in number theory, how
+can it invent heuristics about number theory?)
+"
+*
+8.0 Two Major Principles of Knowledge Engineering
+These have already been mentioned earlier and will be summarized here.
+The first is that the problem-solving power exhibited by an intelligent agent's
+performance is primarily the consequence of its knowledge base, and only secondarily
+a consequence of the inference method employed. Expert systems must be knowledge-
+rich even if they are methods-poor. This is an important result and one that has
+only recently become well-understood in AI. For a long time AI focused its
+attention almost exclusively on the development of clever inference methods. But
+the power of its systems does not reside in the inference method; almost any
+inference method will do. The power resides in the knowledge.
+Second, experience has shown that this knowledge is largely heuristic knowledge:
+judgmental, experiential, uncertain. This knowledge is generally "private" to an
+expert, not because the expert is unwilling to share publicly what he knows, but
+because he is often unable to. ("What the masters really know is not written in the
+textbooks of the masters".) This knowledge can be extracted by a careful,
+painstaking analysis by a second party (a knowledge engineer), operating in the
+context of a large number of highly specific performance problems. The expertise
+being modeled is multi-faceted; an expert brings to bear many and varied sources of
+knov/ledge in performance.
+9.0 The Promise of Knowledge Engineering
+There is presently considerable interest in the scientific, engineering, and
+industrial use of knowledge engineering techniques. The promise, recognized but
+barely realized to date, is threefold.
+9.1 Cost Reductions
+There is a possible enormous cost savings in computation and instrumentation by
+using these methods. Here I would like to make the case concretely not abstractly.
+In signal processing applications, involving large amounts of data with poor
+signal/noise ratios, it is possible to reduce computation costs by several orders-
+of-magnitude by the use of knowledge-based reasoning rather than brute- force
+statistical methods.
+J3ne of the expert systems whose construction I supervised (Nii and Feigenbaum
+1977) involved the interpretation of massive amounts of signal data with very poor
+signal/noise ratios. The object of the program was to produce a continuously updated
+"situation understanding" of the objects producing the signals, their positions in
+space, and their velocities. Using standard signal-processing techniques of cross-
+correlation and auto-correlation, the computational requirements far exceeded the
+bounds of all computation available for the problem. In the statistical technique,
+no use was made of a wealth of knowledge available to interpret the signal data, for
+example: "textbook" information of the objects as signal-generat ing sources; "good
+guesses" available to the human controllers about the "most likely" moves of the
+objects over considerable periods of time; previously discerned patterns of
+movement; the laws of physics dictating what the objects could possibly do; what
+neighboring observing sites had observed; and so on. This was the true symbolic
+"semantics" and context of the problem. The ongoing model of the situation could be
+inferred almost completely from this symbolic knowledge, with only occasional
+reference to the massive amount of signal data for hypothesis verification and for
+noticing changes. The expert system we built using Al's methods of symbolic
+inference was able to accomplish the task using (an estimated) two orders of
+magnitude less computation than the statistical methods required. There is an
+important lesson here. It makes little sense to use enormous amounts of expensive
+computation to tease a little signal out of much noise, when most of the
+understanding can be readily inferred from the symbolic knowledge surrounding the
+situation.
+«
+*
+There is an additional cost saving possible. Sensor bandwidth and sensitivity isexpensive. From a symbolic model it is possible, with precision, to generate a set
+of signal expectations whose emergence in the data would make a difference to the
+verification of the ongoing model. Sensor parameters can then be "tuned" to the
+expected signals and signal directions; not every signal in every direction needs tobe searched for.
+Consider the DENDRAL program described earlier. Because the DENDRAL program knew
+so much about chemistry in general and mass spectrometry in particular, it could
+solve structure problems using low-resolution data that chemists could solve at that
+time only by using high-resolution instruments. Low-re solution instrumentation plus
+knowledge-based reasoning equalled the performance of high-resolution instruments.A low-resolution instrument costs only about $5,000 while a high-resolution
+instrument costs about $100,000. Therefore, $5,000 plus "smarts" equals a $100,000
+instrument.
+9.2 The Inevitability Argument
+There is a certain inevitability to knowledge engineering and its applications.
+The cost of the computers will fall drastically during the coming two decades. As
+it does, many more of the practitioners of the world's professions will be persuaded
+to turn to economical automatic information processing for assistance in managing
+the increasing complexity of their daily tasks. They will find, in most of computer
+science, help only for those of their problems that have a mathematical or
+statistical core, or are of a routine data-processing nature. But such problems
+will be rare, except in engineering and physical science. In medicine, biology,
+management— indeed in most of the world's work— the daily tasks are those requiring
+symbolic reasoning with detailed professional knowledge. The computers that willact as "intelligent assistants" for these professionals must be endowed with such
+reasoning capabilities and knowledge.
+9.3 The Most Important Gain: New Knowledge
+The methodology that I have been describing allows a field to "get its hands on"
+the real knowledge of the field. The real knowledge of the field is not in the
+textbooks of the field. The textbooks lack the experiential, judgmental, heuristicknowledge known to the excellent practitioners of the field. When experts argue,
+the bases on which they argue are largely unspoken. The methodology we use gives a
+way of bringing heuristic knowledge to the surface and making it concrete— so that
+it can be discussed, so that consensus can be achieved. If consensus is notachieved, at least the alternatives to the consensus are available for examination.In the end it may be irrelevant that a computer program is available to be an
+intelligent assistant". The gain to human knowledge by making explicit theheuristic rules of a discipline will perhaps be the most important contribution of
+the knowl edge-based systems approach.
+10.0 Problems of Knowledge Engineering
+Though knowledge engineering has made great advances in the last ten years, and
+is witnessing the pressure toward industrial application, it faces persistent
+problems.
+10.1 The Lack of Adequate and Appropriate Hardware
+Artificial Intelligence is largely experimental, not theoretical, computer
+science. It builds and tests systems. Its laboratory is the computer, and it is
+suffering from lack of adequate laboratory facilities.
+Currently applied AI is machine-limited. That was not the case for the first 15
+years of AI. The capabilities of computers to process symbols exceeded our ability
+to conceive interesting ways to process them. In the last few years the field
+*
+■+
+*
+\
+definitely has been limited by the size and power of its computers. For example,
+the DENDRAL program is now solving much larger and more difficult problems than we
+ever conceived that it would solve. System designers are always gentle to theirsystems: they know the computational boundaries of what is feasible; but users do
+not. The users have real problems that can easily exceed the computational
+capabilities of the systems that we provide them. Problems in the physical sciencescan command any number of large computers, while an AI project is worth only a small
+fraction of a DEC PDP-10. The scale must be changed.
+AI researchers are now discovering how to construct specialized symbol
+manipulation machines. These computers have not yet been built by industry becausethe industry does not yet perceive a wide-spread market. In the past we haveadapted the classical computing machines for the symbol manipulation activities that
+are indeed more general activities of computing. The list processing systems,
+particularly LISP, in which most AI work has been done, have been pasted on top of
+the instruction code of conventional computers. That is a mistake. We need
+specialized symbol processing devices.
+The silver lining on the cloud is the emergence of two kinds of facilities,
+neither of which is yet wide-spread, but both of which are coming. The first is the
+large memory machine. The era of the 18 bit address of the PDP-10 is ending. We
+are still using PDP-10 's, but we envision machines with address spaces up to 32
+bits. Of course the cost of memory is dropping dramatically. It is now possible to
+buy 2 million words of 36 bit memory for less than 200,000 dollars. Secondly, we
+see developments like the one at MIT, of a LISP machine (MIT 1979), a piece of
+hardware and micro-code that runs a version of the LISP language. This provides
+highly efficient list processing in a personal computer environment. At the moment
+it is still too expensive to afford as a "personal" machine, but the cost should
+drop by about a factor of two every few years for the next decade.
+10.2 Lack of Cumulation of AI Methods and Techniques
+The second problem is the lack of cumulation of AI methods and techniques. The AI
+field tends to reward scientifically irresponsible pseudo-innovation. That is, ittends to reward individuals for reinventing and renaming concepts and methods that
+are well-explored.
+How does one cumulate knowledge in a science? One way is to publish papers and
+hope that other people read them and use the ideas. A more traditional way in
+computer science is to cumulate ideas in software packages, e.g. the cumulation of
+computational methods of statistics in the large statistical packages. The creationof software packages such as EMYCIN, AGE(Nii and Aiello 1979), ROSIE (at the Rand
+Corporation), and the various knowledge representation systems, is a hopeful sign
+that we will solve the problem of cumulation.
+10.3 Shortage of Trained Knowledge Engineers
+One of the problems of knowledge engineering is the shortage of trained knowledge
+engineers. There is a strong and growing demand for such specialists. The
+universities are producing very few of them, but are themselves consuming almost the
+entire product.
+There is significant industrial demand. The Xerox Palo Alto Research Center has
+hired a number of artificial intelligence researchers to investigate the office
+automation systems of the future— electronic offices. It is envisioned that
+programs will help process the "paper" that will flow electronically through the
+system, as well as perform other office functions such as calendar management,
+intelligent sorting of electronic mail, and intelligent access to files.
+One company servicing the oil industry, Schlumberger, is beginning work on
+applying knowledge engineering methods to handle the following problem: the numberof interpretations that have to be done for signals (coming from physical
+*
+*
+tr\
+k
+*
+instrumentation of oil wells) is growing much larger, and it is expensive anddifficult to tram new interpretation specialists. Schlumberger is interested inreplication of expertise. They want to discover what the expertise consists of andthen copy it for use at their outlying sites.
+Texas Instruments has established an AI group to explore educational uses of AI,
+and also some aspects of computer-aided design. IBM has a group in Palo Alto CA
+studying the use of AI in system design, and in diagnosis of computer system
+There are a number of military applications of AI that are being done now. Hencethe defense contract firms are also in the market for knowledge engineers.
+Are there any silver linings to this cloud of shortage of people? I think thereare. One is the recognition that the AI community must create for itself the
+equivalent of the aerospace industry to apply its skills and methods to real-worldproblems. Each new application cannot be done, in the future, by the few skilledtechnologists at the university laboratories. AI must have an industry that is
+capable of performing the process and producing useable devices.
+10.4 The Problem of Knowledge Acquisition
+Another problem of applied AI is a critical scientific problem—the problem of
+knowledge acquisition. Since the power of expert systems is in their knowledge
+bases, successful applied AI requires that knowledge move from the heads of experts
+into programs. This is now a largely manual process of working together withexperts. If we continue in this way we could be well into the 21st century beforewe get generally powerful intelligent agents. The process is too slow. Thereforewe seek more automatic methods for transferring and transforming knowledge into itscomputer representation. - *
+We now have knowledge-acquisition systems that are interactive, involving semi-
+automatic ways of steering the expert to the right piece of knowledge to introduceinto the system. We have also done experiments in automatic knowledge acquisition,
+"f a
+"T ? r
+knowled9 e directly from "nature", i.e. from data, from evidence (e.g. the
+META-DENDRAL program described earlier) .
+Thus, there are silver linings with regard to knowledge acquisition, but the
+problem is an extremely difficult and important bottleneck problem in this field.
+10.5 The Problem of Obtaining and Sustaining Funding
+There is great difficulty in obtaining and sustaining sufficient funding for thiskind of research. Why? y
+Like other empirical sciences, AI is much more expensive than its theoreticcounterparts. AI projects do not fit the traditional academic model of professors
+and students. AI projects generally require full-time, post-doctoral professionals
+and programmers. Computer scientists and experts in the discipline are needed.
+Knowledge engineering projects tend to be viewed as high-risk projects and off
+the mainstream" of the target discipline. Hence, when these projects are reviewed,peer review is hard to obtain at all. In an era of budget stringency, these peer
+reviews do not provide the necessary judgments of high priority to fund such
+projects. When a project is given a peer review by a group consisting of some
+computer scientists and some specialists in the domain of expertise, the specialists
+in the domain will assign high priority to the laboratory work of their own
+discipline and not to some off-mainstream, high-risk adventure. The same is true of
+the administrative judgments made by funding agencies concerning program relevance
+and priority. Tb put it another way, the knowledge engineering community is not yet
+a well-established clientele.
+*
+i
+."
+w
+*
+Historically the average knowledge engineering project has taken a long time toreach fruition. PUFF and SACON are exceptions, but generally, quick results arerare. Therefore the hit-and-run approach for funding is inappropriate at this stage
+of the developnent of knowledge engineering. But there are silver linings TheU.S. National Library of Medicine is funding five-year research programs on
+knowledge representation. The U.S. Dsfense Department support is solidifying AndJapan's Ministry of International Trade and Industry is considering large lorg-term
+Adequate, long-term funding is important from the point of view of capturing theinterest of experts in a domain. Intensive collaboration of experts is a key
+problem. These relationships between computer scientists and collaborators are very
+fragile. If the longevity of the grants is not sufficient, then the collaborationswill evaporate, as has happened many times to applied AI projects.
+10.6 The Development Gap
+Finally, there is the so-called "development gap". There is a lack of an orderly
+bureaucratic process in the research funding agencies for handling programs afer
+they have achieved their first success as a research project.
+Promising knowledge engineering projects, on whose success in application thefuture credibility of the field depends, have fallen, or will certainly fall, intothe so-called "development gap". Industries, also, should be educated so that they
+perceive a commercial self-interest in filling the gap.
+11.0 Acknowledgments
+It is fitting, in conclusion, and perhaps instructive to the reader, to
+acknowledge the major sources of research funds for the work of my groups, theHeuristic Programming Project and SUMEX Project at Stanford University. The primary
+research funding has come from two agencies over the years: The Defense AdvancedResearch Projects Agency (ARPA) ; and the Biotechnology Resources Program of the US
+National Institutes of Health (NIH) . Project support for particular programs has
+been granted by the US National Science Foundation. Relatively recently we have
+received support from the US National Library of Medicine; from the Office of Naval
+Research; from Schlumberger-Doll Research; and from the IBM Corporation.
+The work described in this article has been programmed on the facilities of the
+SUMEX-ALM Computer Resource at Stanford. SIWEX-AIM is a national computer resource
+for research on the application of artificial intelligence to biology and medicine.The national users (the AIM community) access the computer over the nationalcomputer networks TYMNET and ARPANET. The facility consists of Digital Equipment
+Corporation computers, a dual PDP-10 (XI) with 0.5 megawords, and a 2060 with 0.5
+megawords. The research language used is INTERLISP. We are now expanding to
+significant use of a DEC 2060 with 1.0 megawords and a DEC VAX 11/780 with very
+large main memory.
+*
+j
+m
+*
+1. Developed originally as the Ph.D. thesis of E.H. Shortiiffe, Computer
+Science Department, Stanford University. Further developed by the
+Heuristic Programming Project at Stanford. (Shortiiffe, 1976)
+The EMYCIN system, described later, was developed by William VanMelle
+as his Ph.D. thesis (VanMelle, 1980)
+2. Any logical combination of the "if side" clauses can be used
+3. PUFF was developed on a PDP-10 computer at Stanford in collaboration
+with doctors at Pacific Medical Center in San Francisco, and now runs
+at the hospital on a PDP-11. (Osborn, et al. 1979)
+4. For MARC Analysis Research Corporation.
+5. Developed as the Ph.D. thesis of William J. Clancey at Stanford University.
+(Clancey, 1979)
+6. Developed by Douglas B. Lenat as his Ph.D. thesis at Stanford University.
+(Lenat, 1976)
+References:
+Bennett, J. S. and. Engelmore, R. S. , "SACCN: A Knowledge-based Consultant for
+Structural Analysis," Proceedings of the Sixth International Joint Conference on
+Artificial Intelligence, pp. 47-49, 1979.
+Buchanan, B. G. and Feigenbaum, E. A., "DENDRAL and META-DENDRAL: Their Applications
+Dimensions," Artificial Intelligence 11, 1978.
+Clancey, W. J., "Transfer of Rule-Based Expertise Through a Tutorial Dialogue",
+doctoral dissertation, Computer Science Department, Stanford University,
+September 1979. (Also Stanford University Computer Science Report 79-769)
+Lenat, D. , "AM: An Artificial Intelligence Approach to Discovery in Mathematics as
+Heuristics Search," doctoral dissertation, Computer Science Department, Stanford
+University, July 1976.
+LISP Machine Manual, Artificial Intelligence Laboratory, M.1.T. , 1979.
+Nii, H. P. and Aiello, N., "AGE: A Knowledge-based Program for Building Knowledge-
+based Programs," Proceedings of the Sixth International Joint Conference on
+Artificial Intelligence, pp. 645-655, 1979.
+Nii, H. P., and Feigenbaum, E. A., "Rule Based Understanding of Signals," in
+Waterman and Hayes-Roth (eds.), Pattern-Directed Inference Systems, Academic
+Press, 1978.
+Osborn, J., Fagan, L. , Fallat, R. , McClung, D. Mitchell, R. , "Managing the Data from
+Respiratory Measurements," Medical Instrumentation, 13:6, November, l979.
+Shortiiffe, E., "Computer-based Medical Consultations: MYCIN", New York, American
+Elsevier, 1976.
+VanMelle, K. "A Domain-Independent Production Rule System for Consultation
+Programs", Proceedings of the Sixth International Joint Conference on Artificial
+Intelligence, pp. 923-925, 1979.

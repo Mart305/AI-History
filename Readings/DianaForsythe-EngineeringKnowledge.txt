@@ -1,0 +1,1485 @@
+Engineering Knowledge: The Construction of Knowledge in Artificial Intelligence
+Author(s): Diana E. Forsythe
+Source:
+Social Studies of Science , Aug., 1993, Vol. 23, No. 3 (Aug., 1993), pp. 445-477
+Published by: Sage Publications, Ltd.
+Stable URL: https://www.jstor.org/stable/370256
+REFERENCES
+Linked references are available on JSTOR for this article:
+https://www.jstor.org/stable/370256?seq=1&cid=pdf-
+reference#references_tab_contents
+You may need to log in to JSTOR to access the linked references.
+JSTOR is a not-for-profit service that helps scholars, researchers, and students discover, use, and build upon a wide
+range of content in a trusted digital archive. We use information technology and tools to increase productivity and
+facilitate new forms of scholarship. For more information about JSTOR, please contact support@jstor.org.
+Your use of the JSTOR archive indicates your acceptance of the Terms & Conditions of Use, available at
+https://about.jstor.org/terms
+Sage Publications, Ltd. is collaborating with JSTOR to digitize, preserve and extend access to
+Social Studies of Science
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+* ABSTRACT
+This paper presents an anthropological study of knowledge production in
+expert systems community within Al. Expert systems are built by knowled
+engineers, specialists in the task known as 'knowledge acquisition' This
+complex process of interpretation and translation; not surprisingly (to a
+anthropologist, at least), it presents a troublesome 'bottleneck' Howeve
+knowledge engineers have a different perspective on why this is so. Typicall
+positivist in approach, they see knowledge acquisition as conceptual
+straightforward. In their view, it is difficult, not because of the nature
+knowledge or the complexity of the process, but rather because it require
+extended face-to-face interaction between knowledge engineer and exper
+Believing that automation will 'get around' the inexact and uncontrollable nat
+of this interaction, they seek to automate it. Drawing on ethnographic mater
+the paper explores the knowledge engineers' epistemological stance, noting
+characteristic deletions, and suggesting that they are reflected in the resulta
+technology.
+Engineering Knowledge:
+The Construction of Knowledge in
+Artificial Intelligence
+Diana E. Forsythe
+For social scientists interested in the nature of knowledge, the idea of
+artificial intelligence (AI) is fascinating and provocative. AI research
+raises fundamental questions concerning culture, cognition, know-
+ledge and power, as well as central philosophical and methodological
+problems. Visionaries in the AI community believe that computers
+will increasingly be able to duplicate human expertise.' Sceptics reply
+that because of the nature of knowledge, machines can support
+human expertise but not completely replace it.2 This debate reflects
+very different assumptions about what knowledge is, how it is pro-
+duced, and what would be required to automate the manipulation of
+knowledge in a meaningful way.
+Social Studies of Science (SAGE, London, Newbury Park and New Delhi), Vol. 23
+(1993), 445-77
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Social Studies of Science
+This paper explores the construction of knowledge in artificial
+intelligence. By this I mean first, the way in which the concept of
+knowledge is understood by a particular group of scientists; and
+second, the way in which they go about producing knowledge as they
+understand the concept. I will argue that the scientists to be described
+share a distinctly restricted notion of what 'knowledge' means, and
+that this notion has important implications for their understanding of
+what their work entails, for the way in which they do that work, and
+for the products of that work. Often known as 'knowledge engineers',
+my informants are members of the expert systems community within
+AI. The tools they design and construct are the complex computer
+programs known as knowledge-based or expert systems.3
+The approach I will take is that of interpretive cultural anthro-
+pology, grounding the analysis in the attempt to understand what
+events mean to the people involved.4 Anthropologists typically pur-
+sue such understanding by undertaking long-term field research using
+the ethnographic method of participant observation.5 The anthro-
+pological tradition of extended field research stems in part from the
+recognition that in human affairs, the relation between beliefs and
+practice is invariably complex. In any given situation, what people
+believe that they should do, what they report that they do, and what
+they can be seen to do by an outside observer may all differ some-
+what.6 However, in the absence of systematic participant observation,
+such disparities are difficult to detect. If we base our study of science
+solely on scientists' self-reports, we may fail to realize what the
+reported actions or tools actually consist of; if we look only at
+observed practice, we may miss what particular objects or actions
+mean to the scientists involved; and if we limit ourselves to intro-
+spection about a particular problem addressed by scientists, we may
+learn little or nothing about how the scientists themselves approach
+the problem.
+In order to understand how the 'engineering' of knowledge is
+understood within the field of artificial intelligence, therefore, I em-
+barked upon an extended field study. Since 1986, I have been a full-
+time participant-observer in five different expert systems laboratories
+in the United States, four in academia and one in industry. Most of
+my time has been divided between two of these labs, the second of
+which was created when a senior member of the first left to start a new
+laboratory. Since there is a good deal in common between these two
+labs, and in order to help protect the identity of my informants, I
+present data from both under the collective label 'the Lab'.
+446
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Forsythe: Engineering Knowledge
+In addition to laboratory-based participant-observation, I have
+taken part in numerous meetings with representatives of funding
+agencies, in national conferences, and in research and writing teams
+that have produced proposals and publications in AI and related
+fields. By moving in and out of a range of laboratory and other
+professional settings, I have attempted to study a scientific com-
+munity rather than to focus exclusively upon the laboratories as
+bounded social entities. This community-centred approach to the
+study of science and technology follows that developed by Traweek,
+extending the laboratory-centred approach pioneered by such re-
+searchers as Latour and Woolgar, Knorr-Cetina and Lynch.7
+Initially, my research focused on the methods by which expert
+systems are constructed. Talking with AI professionals, I had been
+struck by the apparent parallels between the process that they call
+'knowledge acquisition' (see below) and what anthropologists do in
+the course of field research.8 However, these seemingly parallel en-
+deavours were clearly thought of quite differently in the two
+disciplines. Whereas anthropologists devote considerable energy to
+pondering methodological, ethical and philosophical aspects of field
+research,9 knowledge acquisition seemed to be undertaken in a rather
+unexamined way. Asked how they went about the task of gathering
+knowledge for their expert systems, the knowledge engineers I met
+tended to look surprised and say, 'We just do it'. Piqued by this
+straightforward approach to a task that anthropologists view as
+complex, I decided to investigate the ways in which knowledge
+engineers conceptualize and carry out the process of knowledge
+acquisition. As the fieldwork progressed, consideration of the values
+and assumptions that lead knowledge engineers to approach know-
+ledge acquisition as they do raised my interest in broader questions.
+The research became an ongoing investigation of the relationship
+between the beliefs that a community of scientists bring to their work,
+the practice that constitutes that work, and the characteristics of the
+tools they construct in the course of that work.'l
+Such an investigation is a highly reflexive enterprise. As an
+anthropologist studying a scientific community engaged in
+formulating knowledge descriptions, I found myself faced with the
+necessity of formulating a knowledge description. Describing the
+epistemological stance of my informants inevitably reveals my own as
+well. Implicit in the ethnographic description below, the contrast in
+our perspectives is made explicit in the discussion that follows. This
+paper thus constitutes a kind of dialogue between contrasting voices -
+447
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Social Studies of Science
+theirs and mine, observed and observer - about the nature of know-
+ledge.
+Finally, the paper is a critique of some aspects of artificial intel-
+ligence. Drawing upon my ethnographic material, I raise questions
+about the conception of knowledge taken for granted by my in-
+formants, as well as the procedures they use to 'acquire' knowledge
+for the purpose of building expert systems. I suggest that the know-
+ledge engineers' assumptions have some unintended negative
+consequences for their own practice, for the systems they build, and
+thus (potentially at least) for the broader society. By drawing atten-
+tion to the impact of scientists' values upon scientific practice and its
+outcomes, I hope to encourage careful reflection on the part of
+practitioners of AI as well as a degree of caution among members of
+the public and scholars of other disciplines who may look to AI for
+guidance.
+Background
+The Cultural Nature of Scientific Practice"
+The values and assumptions shared within a group constitute part of
+what anthropologists call 'culture'. Culture defines what we take for
+granted, including explicit, formal truths of the sort embodied in
+scientific paradigms; the tacit values and assumptions that underlie
+formal theory; and the common-sense truths that 'everybody knows'
+within a given setting (or type of setting). Our cultural background
+thus influences the way in which we make sense of particular situa-
+tions, as well as the actions perceived as possible and meaningful in
+any given situation.12
+Elsewhere I have discussed the central concepts of 'work' and
+'information' in AI, examining the relation between my informants'
+understanding of these notions and the way they go about their
+work.'3 In so doing, I have explicitly argued that their scientific
+practice is cultural. This is not meant to imply that my informants'
+way of construing the world is totally different from that of their
+colleagues in other countries, people in other academic disciplines or
+Americans in general. On the contrary, in all three cases one would
+expect to find a good deal in common; thus, it would be inaccurate to
+speak of a discrete 'culture of artificial intelligence'. Instead, what
+I assert is that people who are accepted as belonging to the AI
+448
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Forsythe: Engineering Knowledge
+community share some meanings and practices with each other that
+they do not necessarily share with other people. Being seen to share
+these is an important criterion of membership in this community. In
+order to understand what these individuals are doing when they 'do
+science' as they define it, we need to understand what these shared
+meanings and practices are.
+The anthropologist's assertion that science is cultural is not in-
+tuitively obvious to the scientists with whom we work. For example,
+my informants' understanding of their own work as 'hard science'
+means to them that they are part of a universal truth-seeking enter-
+prise that is above or outside of culture. Nor is this cultural
+perspective necessarily shared by other outside observers who ques-
+tion this positivist view of science. In examining decisions about what
+is taken to be true in science, social scientists often focus upon the
+social construction of scientific truth while largely avoiding the issue
+of the cultural contexts within which such construction takes place.
+Thus, for example, a growing body of research analyzes the social and
+rhetorical devices that scientists use to construct problems as
+doable,'4 findings as visible,'5 and particular technologies as 'the right
+tool(s) for the job'.16 Detailed studies, at both local and broader
+levels,'7 have illuminated the negotiations and power struggles that
+underlie scientific outcomes. Over the past decade or so, these and
+many other studies have documented the socially contingent nature
+of science. Such studies contribute a great deal to our understanding
+of science and technology. However, within this growing literature,
+relatively little attention has been devoted to examining the fact that
+scientific processes are also culturally contingent. This imbalance is
+likely to be redressed by the emerging anthropology of science and
+technology."8
+Perhaps because the scientists we study often come from cultural
+backgrounds related to our own, observers of science sometimes
+appear to take cultural knowledge for granted. Yet such knowledge is
+an important source of the concepts and interpretations used to
+construct scientific truths. While the beliefs held by actors within a
+given scientific setting or community are neither identical nor al-
+together stable over time, neither are they completely re-invented
+from one event to the next. Scientists construct local meanings and
+struggle to position themselves within a cultural context, against a
+backdrop of more enduring beliefs, at least some of which the com-
+peting actors hold in common. After all, in order to negotiate at all, or
+successfully to frame actions or objects in a given light, there must be
+449
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Social Studies of Science
+overlap in the interpretive possibilities available to the parties
+concerned. As scientists construct artefacts and meanings, they
+draw upon a repertoire of familiar beliefs about the way the world
+is ordered, some of which are explicit and some of which remain
+tacit. Among other things, such meanings embody understand-
+ings about what can be a problem and what can be a solution.
+An important concern of the anthropologist of science is to illum-
+inate these beliefs, and to investigate their relationship to scientific
+practice..
+AI and the Social Study of Science
+Artificial intelligence has been the topic of a good deal of debate
+recently in thisjournal.19 Much of the discussion has focused upon the
+attempt to 'prove' or 'refute' the strong programme by establishing
+whether or not machine discovery is possible and - more broadly -
+upon the question of whether or not AI has achieved or can ever
+achieve its 'goals' or its 'promise'. Two aspects of this debate stand
+out from an anthropological viewpoint. First, the analysis to date has
+been largely acultural - that is, it addresses questions of (purported)
+truth or falsity, rather than questions of meaning.20 Second, claims
+and counter-claims in this debate have been put forward with little
+reference to data either on what AI practitioners actually do (as
+opposed to what they hope or claim to do), or on what they mean by
+the words they use to describe their goals and accomplishments.21 The
+resultant exchanges reveal much about the divergent perspectives of
+the parties involved, but less about the practice of artificial intel-
+ligence.
+This paper differs both in taking a cultural approach, and in
+focusing upon what AI specialists actually do in the laboratory.
+Information of this sort is necessary to understand both what these
+scientists are attempting to achieve, and the attitudes and assump-
+tions that inform their work. After all, what AI practitioners mean by
+the words they use is not always what commentators from other
+disciplines take them to mean. Much of the debate about whether
+intelligence has been or ever could be automated turns upon the
+different world views that various parties bring to the argument.
+Largely tacit, such differences affect individual perspectives in a way
+that anthropologists understand as cultural.
+450
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Forsythe: Engineering Knowledge
+Expert Systems and Knowledge Acquisition
+Expert systems are designed to emulate human expertise; they are
+constructed using computer languages that can represent and
+manipulate symbolic information. Each system is intended to
+automate decision-making processes normally undertaken by a given
+human 'expert' by capturing and coding in machine-readable form
+the background knowledge and rules of thumb ('heuristics') used by
+the expert to make decisions in a particular subject area (or 'domain').
+This information is encoded in the system's 'knowledge base', which
+is then manipulated by the system's 'inference engine' in order to
+reach conclusions relating to the tasks at hand. To date, expert
+systems have been developed that perform such tasks as making
+medical diagnoses (MYCIN, developed at Stanford; QMR, developed at
+the University of Pittsburgh), predicting the location of mineral
+deposits (Prospector, developed at SRI), and aiding the process of
+drilling for oil (Dipmeter Advisor, developed at Schlumberger).22
+Building an expert system typically involves the following steps:
+1. collecting information from one or more human informants
+and/or from documentary sources;
+2. ordering that information into procedures (such as rules and
+constraints) relevant to the operations that the prospective system is
+intended to perform; and
+3. designing or adapting a computer program to apply these rules
+and constraints in performing the designated operations.
+The first two steps in this series - that is, the gathering of information
+and its translation into machine-readable form - comprise the pro-
+cess known as 'knowledge acquisition'. Knowledge engineers are
+regarded as specialists in this task. The early stages of knowledge
+acquisition often include extended face-to-face interviewing of one or
+more experts by the knowledge engineer(s). This interview process
+will be referred to as 'knowledge elicitation'.
+Knowledge Elicitation
+Knowledge engineers distinguish between 'expertise' and 'common
+sense'. Expertise is seen as a particular way of thinking which is
+possessed by a certain category of human beings labelled 'experts'.
+451
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Social Studies of Science
+Experts have rich structures and reasoning abilities.... Experts have stored rich
+representations of facts, objects and their attributes, as well as a set of inference
+rules that connect constellations of facts for use in problem-solving situations.23
+People perceived as experts tend to be highly paid and very senior in
+their particular occupational hierarchy. The purpose of knowledge
+elicitation is to collect such an individual's expertise in order (as one
+informant said) to 'clone him'.
+Knowledge elicitation at the Lab involves face-to-face interviews
+which last about one to two hours, occur roughly once or twice a
+fortnight, and extend over a period of months or years. These inter-
+views most often involve one knowledge engineer and one expert.
+However, some projects use teams of knowledge engineers, of
+experts, or of both.
+Before meeting with their expert, knowledge engineers attempt to
+learn something about the problem domain by reading textbooks and
+other literature. Knowledge elicitation is seen as a means of filling in
+gaps in this written material. Since 'expertise' to them means mainly
+textbook knowledge (as opposed to 'common sense'), the Lab's
+knowledge engineers prefer domains for which written material
+exists. In practice, this means that most of the expert systems they
+produce pertain to academic and scientific fields such as medicine,
+chemistry, physics and engineering. The advantage of such domains
+from the knowledge engineers' standpoint is that they are highly
+codified, which reduces the amount of knowledge elicitation seen as
+necessary. This is particularly true of medical diagnosis, probably the
+Lab's most favoured domain. Although I have never heard the
+knowledge engineers themselves articulate this, another consequence
+of working in scientific domains is that it ensures that they work with
+experts who are very like themselves.
+The Knowledge Acquisition Problem
+From an anthropological standpoint, knowledge acquisition involves
+a complex sequence of tasks. Not only must the knowledge engineer
+understand the expert's decision-making process, itself no trivial
+task, but that information must then be put into machine-usable
+form. The sequence requires knowledge engineers to undertake two
+distinct translations. First, they must construct a model of what the
+expert does, combining understanding of the expert's explicit model
+with tacit knowledge and contextual information that the expert may
+452
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Forsythe: Engineering Knowledge
+not have articulated. Second, the model constructed by the know-
+ledge engineer must then be translated into the language and
+categories of a particular computer environment in such a way that
+the information can be used to generate useful statements about the
+external world.
+Not surprisingly (from the standpoint of a social scientist), know-
+ledge acquisition is often problematic. Scientists at the Lab complain
+that this task is time-consuming, inefficient and frustrating for expert
+and knowledge engineer alike. It has become conventional in the field
+to refer to it as a 'bottleneck' in the process of building expert
+systems,24 and a substantial literature has arisen about the so-called
+'knowledge acquisition problem'. The following quotations from
+that literature illustrate the knowledge engineers' sense of frustration:
+... knowledge acquisition is sometimes considered a necessary burden, carried out
+under protest so that one can get on with the study of cognitive processes in
+problem solving.25
+Collecting and encoding the knowledge needed to build an ITS [intelligent tutoring
+system] is still a long and difficult task and substantial project resources must still be
+allocated to this stage. Of course, the lack of good high-level tools for knowledge
+acquisition is a serious problem.. 26
+Most social scientists would probably expect knowledge acqui-
+sition to pose a problem. From our perspective, it is a formidable task
+to gather and order human expertise so completely and so explicitly
+as to enable a computer to apply it. Those who have written about
+expert systems have generally been distinctly sceptical about the
+entire project of automating human intelligence.27 In one sense, then,
+social scientists and knowledge engineers can be said to be in agree-
+ment that there is a knowledge acquisition problem. However, they
+often have very different ideas about just what that problem is.28
+When confronting the idea of expert systems, social scientists tend
+to focus on the nature of knowledge. Those who have written about
+such systems would probably agree on the following points. First,
+knowledge is socially and culturally constituted.2 Second, knowledge
+is not self-evident: it must be interpreted. Messages are seen as having
+meaning because the interlocutors share knowledge about the
+world.30 Third, people are not completely aware of everything they
+know: a good deal of knowledge is tacit.31 Fourth, much knowledge is
+not in people's heads at all, but is rather 'distributed through the
+division of labor, the procedures for getting things done, etc.'.32 Fifth,
+the relation between what people think they do, what they say they
+453
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Social Studies of Science
+do, and what they can be observed to do is highly complex.33 And
+sixth, because of all these points, complete and unambiguous know-
+ledge about expert procedures is unlikely to be transmitted through
+experts' verbal or written self-reports.34
+Knowledge engineers see the knowledge acquisition problem quite
+differently. From their standpoint, the difficulty is not in the nature of
+knowledge, or in the limitations of knowledge elicitation procedures
+based exclusively on experts' verbal reports.35 Rather, as one Lab
+member explained, the difficulty is that 'human beings are involved in
+the loop', and humans are inefficient. The solution, according to the
+knowledge engineers, will be to automate knowledge acquisition.
+The bottleneck concerns getting the known volume of information into a computer
+representation, not in getting yet more information out of experts. For example, if
+we could have textbooks automatically translated into computer representations
+maybe 80% of the perceived bottleneck would be resolved.36
+This perspective seems to be widely shared at the Lab, and is wide-
+spread in the AI literature as well.
+This knowledge is currently acquired in a very painstaking way; individual
+computer scientists work with individual experts to explicate the experts' heuristics
+- to mine those jewels of knowledge out of their heads one by one. If applied AI is to
+be important in the decades to come - and we believe it is - we must develop more
+automatic means for what is currently a very tedious, time-consuming, and
+expensive procedure.37
+Automating the knowledge acquisition process can avoid the 'Feigenbaum
+bottleneck' of information between the knowledge engineer and domain expert.38
+Social scientists tend to see the process of knowledge acquisition as
+inherently difficult. In contrast, AI people clearly believe that it can be
+done much more efficiently, and look forward to the day when
+automation will accomplish this goal. This difference in perspective
+reflects a divergence in what one might call 'disciplinary world view':
+knowledge engineers operate on the basis of some values and
+assumptions that are quite different from those of social scientists.
+Values and Assumptions of Knowledge Engineers
+In this section I explore some of the values and assumptions that are
+shared by knowledge engineers at the Lab, and that seem to have a
+bearing on their approach to knowledge acquisition. This material
+relates to two levels: first, the knowledge engineers' personal and
+454
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Forsythe: Engineering Knowledge
+interactional style; and second, their style of thought as scientists.
+Although for organizational reasons I attempt to separate these
+categories, in reality they are closely interwoven.
+The knowledge engineers at the Lab are not homogeneous. On the
+contrary, there are some noticeable philosophical and behavioural
+differences among them. For example, one division in the Lab is that
+between the so-called 'neats' and 'scruffies', terms used by my in-
+formants to characterize people who engage in different styles of AI
+research. 'Neats' prefer an approach characterized by formal logic,
+quantitative methods and the assumption of perfect certainty,
+whereas 'scruffies' prefer to rely on heuristics, qualitative methods and
+reasoning with uncertainty. (These categories actually break down
+further: for example, there are 'certain' and 'uncertain' neats.) Al-
+though Lab members vary in the position they take on the neat/
+scruffy question, the Lab is generally associated with the scruffy
+position. Some scruffies express rivalry or antagonism toward neats,
+criticizing the latter as 'not doing AI'; neats, in turn, criticize scruffies
+as 'inexact' and 'unscientific'.
+Despite such internal diversity, the Lab unquestionably 'feels'
+different from, say, an anthropology department. One reason is that
+Lab members share some distinctive assumptions and practices.
+Compared with anthropologists, they have different notions about
+what a problem is, and of what can be a problem; given a problem,
+they tend to approach it differently, and have different ideas about
+what counts as evidence. Although neither anthropology nor know-
+ledge engineering constitutes an entire culture, such differences in
+approach between them can validly be called cultural.
+The 'Culture' of Knowledge Engineering: Personal Style
+There is an ongoing debate in the field about whether AI is 'really'
+science or engineering.39 Observation suggests that in a sense it is
+both: my informants tend to define themselves as scientists but often
+seem to approach things in ways that suggest popular stereotypes of
+engineers (see below).
+1. Self-definition as scientists
+The Lab's researchers are positivists who describe themselves as
+scientists. They have backgrounds in such fields as engineering,
+455
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Social Studies of Science
+computer science, chemistry, medicine and cognitive science. One or
+two are also trained in mathematics, physics and/or philosophy; none
+has a background in sociology or cultural anthropology.
+Both neats and scruffies at the Lab seem concerned to establish
+artificial intelligence as a science, although they have rather different
+agendas for the development of the discipline. Perhaps because they
+see themselves as inventing a new field whose identity they feel a need
+to protect, the Lab's knowledge engineers (especially scruffies) seem
+reluctant to borrow from other disciplines. Those who do so are liable
+to criticism for 'not doing Al'. While this attitude may help to
+establish the disciplinary boundaries of their new science, it also leads
+knowledge engineers, in some cases, to reinvent the wheel.4 As we
+shall see, one example of this is knowledge elicitation methodology.
+2. Engineering ethos
+In apparent contrast with their self-identification with science, people
+at the Lab share a style expressive of what I call an 'engineering
+ethos'. This has a number of aspects, but perhaps the most salient is
+the technical orientation of the Lab members. There are two sides to
+this. On the one hand, they are inclined to think of technical matters
+as posing interesting problems. In contrast, social matters are not
+conceived of, in any important way, as problematic. This is not to
+suggest that social phenomena may not be troublesome - indeed, they
+often are, as in the case of knowledge elicitation - but they are not
+thought of as interesting. Categorized as 'a matter of common sense',
+social phenomena fall outside the category of unsolved problems that
+knowledge engineers like to think about. This view was illustrated by
+a Lab member who compared detailed discussion of interview
+methodology with 'telling adults how to tie their shoes'. The other
+side of this is that when problems are recognized to occur, they are
+likely to be assumed to be technical in nature, and to require a
+technical solution.
+A second aspect of this 'engineering ethos' is a tendency to ap-
+proach things practically rather than theoretically. Faced with a
+problem, the Lab's knowledge engineers prefer to try to solve it in a
+rough and ready way, refining the solution by trial and error. When
+building an expert system, they say, it is better to build a rapid
+prototype and see how it turns out than to map it out exhaustively
+beforehand. As one Lab member explained in jest, 'If you waited to
+figure out what you were doing, you'd never get anything done. There
+456
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Forsythe: Engineering Knowledge
+just isn't time to do that'. He characterized the general approach
+(ironically) as 'Let's not stop to think, let's just do it and we'll find
+out'. Performance is the criterion here. Lab people assume that the
+first version of a system will have to be thrown away, and that the
+inadequacies of the prototype will be obvious. I have never heard
+anyone at the Lab address in detail the question of how to evaluate a
+system built in this way, or how to ensure that the second version will
+be better than the first.
+This action-oriented style applies on other levels as well. For
+example, asked to define 'artificial intelligence', some knowledge
+engineers respond that they don't know what AI is. Rather than
+debate about the definition of 'intelligence', or discuss whether AI is
+or is not part of computer science, they prefer to get on with their
+systems.
+And finally, some of the knowledge engineers have a rather shy or
+introverted style of social interaction. While they may be friendly,
+they do not always seem to find it easy to communicate in a face-to-
+face setting, especially one that is unfamiliar. They give the impres-
+sion of preferring computers to people, perhaps because computers
+are less demanding and more predictable than humans.41 Speaking of
+the knowledge engineer on a joint project, one expert commented:
+'Engineers by and large have dreadful communication skills. One can
+succeed in technical fields without these skills'.
+The 'Culture' of Knowledge Engineering: Intellectual Style
+Having attempted to characterize something of the Lab members'
+personal style, I turn now to the question of their intellectual style.
+Below I consider two themes, which both relate to the material above
+and shape my informants' approach to the knowledge acquisition
+problem. These are the Lab members' tendency to reify knowledge,
+and their view of face-to-face data-collection as a common-sense
+procedure.
+1. Reification of knowledge
+One of the researchers at the Lab is fond of repeating Feigenbaum's
+'knowledge principle', which asserts that 'In the knowledge is the
+power'.42 This expresses the heuristic that the size and quality of an
+expert system's knowledge base are the most important factors in
+457
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Social Studies of Science
+determining the level of its performance.43 What do the knowledge
+engineers mean by 'knowledge'?
+As we have seen, they divide knowledge into 'expertise' and
+'common sense'; conventionally they have assumed that an expert
+system should encode the former. Occasional pieces of 'common-
+sense' knowledge have had to be added to knowledge bases, as in the
+medical diagnosis system that had to be told that men don't get
+pregnant (see below). However, knowledge engineers do not norm-
+ally set out to collect common-sense knowledge during knowledge
+elicitation sessions.
+In the past decade, however, some AI researchers have come to the
+conclusion that common-sense knowledge would enable expert sys-
+tems to deal with much broader domains.4 A research group led by
+Douglas Lenat is now engaged in a major project designed to collect
+such knowledge. Rather than investigating what constitutes common
+sense in particular cases or contexts, however, their approach is to try
+to produce a generalized common-sense data base by essentially
+automating an encyclopedia. (Hence the project name: 'Cyc'). In
+addition to entering in that knowledge base the facts cited in the
+encyclopedia, knowledge engineers on the project are asked to intro-
+spect about, and to enter in the system, all the information they
+believe is needed to understand each encyclopedia entry.45
+This project illustrates two aspects of the way in which AI re-
+searchers seem to think about knowledge. First, 'knowledge' tends to
+be understood to mean formal or codified knowledge, such as that
+contained in encyclopedias and textbooks. 'What everybody knows'
+is less likely to be treated as knowledge. This contrasts with the
+anthropological view of knowledge (including common sense) as
+cultural.46 Second, people in AI rely a good deal on introspection as a
+method of research. Faced with a statement about the nature of
+human intelligence, my informants evaluate it, not by seeking out
+empirical data (as an anthropologist would), but rather by intro-
+specting. Having found a statement to apply to them, they appear
+willing to accept that it applies to human beings in general. I have
+come to think of this style of thought as 'I am the world' reasoning.
+Knowledge engineers talk about knowledge as though it were
+something concrete. As the term 'knowledge acquisition' implies,
+they seem to view it as a straightforward, bounded entity that can
+intentionally be acquired. This is illustrated in the language with
+which knowledge acquisition is discussed, both at the Lab and in the
+literature. For example, one Lab member asserted in a lecture that
+458
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Forsythe: Engineering Knowledge
+'Extracting... knowledge from an expert's brain can be slow,
+cumbersome, and very expensive.' A textbook defines knowledge
+acquisition as 'the process of extracting, organizing, and structuring
+knowledge for use in knowledge-based systems'.47 And a journal
+survey article on the topic is entitled 'Extracting Expertise from
+Experts: Methods for Knowledge Acquisition'.48 The word common
+to these quotations is 'extraction', a word used frequently in con-
+nection with knowledge acquisition. For knowledge engineers,
+knowledge is apparently a 'thing' that can be extracted, like a min-
+eral49 or a diseased tooth.
+When we look further at the language that knowledge engineers
+use, this impression is reinforced. The survey article mentioned above
+describes a number of methods for 'getting the knowledge out of the
+expert and into the system'.50 According to the text, knowledge can be
+'acquired',5' 'uncovered',52 'revealed',53 'cloned',54 'elicited',55 and
+'stored'.56 Knowledge is portrayed here as a structured, stable entity.
+It is apparently believed to be structured in the expert's brain
+according to the same principles that structure an expert system:
+'Experts have stored rich representations of facts, objects and their
+attributes, as well as a set of inference rules that connect
+constellations of facts for use in problem-solving situations'.57
+However, getting hold of this knowledge requires effort, since it must
+be uncovered, revealed or elicited.
+Knowledge engineers, then, seem to think of knowledge elicitation
+as a sort of surgical or engineering task, in which the substrate to be
+mined or operated upon is a human brain. They understand this
+process as a matter of information transfer, not of the construction or
+translation of knowledge (as a social scientist would tend to think of
+it).
+2. Common-sense view of methodology
+Now I turn to the knowlege engineers' attitude toward knowledge
+elicitation methodology. Informants at the Lab have repeatedly
+assured me of the unproblematic nature of knowledge elicitation. As
+one said, 'Knowledge elicitation is quite a standard science'. Another
+commented, 'We know how to do knowledge acquisition'.
+People at the Lab do not seem to think of face-to-face knowledge
+elicitation as calling for any special theory or methodology.58 On the
+contrary, they view it as a simple matter of talking to experts and
+finding out what they know. Asked how he went about this process,
+459
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Social Studies of Science
+for example, one senior Lab member said, 'Oh, that's just a matter of
+common sense.' The issues of how to talk with experts, how to get
+them to articulate the knowledge that constitutes their expertise, how
+to obtain knowledge that they cannot articulate, and how to under-
+stand and record that information, do not seem to strike my
+informants as requiring discussion. Questions on these topics tend to
+produce blank stares of incomprehension. From their standpoint, it
+seems that the gathering of human expertise is both conceptually and
+methodologically straightforward.
+However, they don't necessarily enjoy the process; indeed, they
+appear to do their best to avoid it. Lab members use several tactics to
+minimize the amount of face-to-face interviewing they have to do for
+knowledge elicitation. First, it is conventional at the Lab to use only
+one expert per system. The knowledge engineers explain that it is very
+difficult to get experts to agree about anything. Since a project with
+multiple experts is bound to require the knowledge engineer to
+mediate between them, this is best avoided. The single-expert policy
+keeps the knowledge engineers from having to make contact with a
+large number of informants. Second, the more senior Lab members
+avoid doing knowledge elicitation by assigning the job to junior
+people. On the projects I have observed, much of the interviewing was
+carried out by graduate students. Third, knowledge engineers at the
+Lab prefer if possible to use themselves as experts. Rather than have
+to interview anyone, they gravitate towards expert systems projects
+that allow them to construct their own knowledge bases through
+introspection. And fourth, where systems are built that require the
+knowlege engineer to carry out knowledge elicitation using experts
+other than themselves, people at the Lab show a preference for
+subject areas that are already highly codified, such as medicine. This
+allows them to obtain a good deal of the knowledge base from written
+materials, and presumably also facilitates the communicative tasks
+involved in the knowledge elicitation itself.
+Why do the Lab members try to avoid face-to-face knowledge
+elicitation? After all, given their own view of knowledge acquisition
+as simple information transfer, the process shouldn't be a problem. I
+suggest that several factors account for this. First, as the knowledge
+engineers point out, knowledge elicitation is time-consuming. A
+social scientist would expect this to be so because of the nature of the
+task; defining the task differently, the knowledge engineers perceive
+knowledge elicitation as extremely inefficient. Second, the knowledge
+engineers' naive approach to knowledge and its elicitation seems to
+460
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Forsythe: Engineering Knowledge
+prevent them from anticipating methodological difficulties that might
+worry a social scientist. However, knowledge elicitation still requires
+a great deal of face-to-face interaction with an expert. As we saw
+earlier, knowledge engineers are computer aficionados whose range
+of communication skills sometimes seems a bit limited. I suggest that
+some may be uncomfortable at the prospect of extended interaction
+with a high-status expert - especially under conditions in which there
+is an obvious measure of their own performance (the future expert
+system).
+This line of reasoning is supported by my own observations of
+knowledge elicitation sessions. As I have discussed elsewhere,59
+knowledge engineers quite frequently encounter problems of com-
+munication in the course of their interviews. When such problems
+occur, they are not very well equipped to deal with them. Not only
+may the interactional situation be difficult for them on a personal
+level, but they have almost certainly had no training in how to
+conduct an interview. The extensive literature on the knowledge
+acquisition problem contains little mention of the fact that inter-
+viewing is a challenging task that improves with training and
+practice.60 Furthermore, the knowledge engineers seem to have no
+theoretical apparatus for usefully analyzing the conceptual puzzles
+that are bound to arise during knowledge elicitation. Given their
+technical training and orientation, and their lack of exposure to the
+social sciences, they approach the process of knowledge elicitation
+naively, expecting simply to 'acquire' the expert's knowledge. When
+this turns out to be difficult, novice knowledge engineers at least
+appear baffled. Ironically, knowledge elicitation is probably made
+more difficult by their expectation that it will be straightforward. If
+they defined it as an important problem, and devoted substantial
+effort to theoretical and methodological preparation for it, they might
+well find the actual process easier, because they would probably go
+about it differently.
+If the knowledge engineers find knowledge elicitation difficult, what
+about the domain experts? The extraction imagery certainly implies
+that experts may not enjoy the process. Both at the Lab and in reports
+from the literature,61 this expectation seems to be borne out: know-
+ledge engineers do sometimes encounter trouble persuading their
+experts to cooperate with the process. Observation suggests several
+reasons for this. Here I will mention two. First, knowledge engineers -
+expecially men - tend to define the situation in a purely task-oriented
+way: the expert is there to have his brain mined, not to engage in social
+461
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Social Studies of Science
+niceties. Asked about interactional aspects of his own knowledge
+elicitation sessions, for example, one knowledge engineer replied that
+worrying about such things was a luxury for which he was too busy.
+He characterized as 'prima donnas' people who became offended by
+'rough and ready' individuals like him.
+In the beginning I was paying attention to whether I was offending [my expert], but
+now I've stopped thinking about it. ... If I run up against someone who's a prima
+donna, I figure it's their problem, not mine.
+Experts may not enjoy this rather instrumental approach. One said of
+a young knowledge engineer, 'He treated me like a dog!'. Second, the
+knowledge engineers' common-sense approach to interviewing is
+sometimes rather haphazard. Experts as well as interviewers become
+frustrated by the sense that they don't know where the process is
+going. Convinced that the expert's interest will be rekindled when an
+actual system is produced, knowledge engineers may simply push on
+rather than taking the time to discuss the situation.
+When problems do occur during knowledge elicitation, they are
+often blamed on the expert. Knowledge engineers attribute these
+problems to such factors as presumed psychological difficulties on the
+part of the experts. According to one knowledge engineer, 'Experts
+are a cantankerous lot'. Another stated categorically that all mem-
+bers of the public are 'computerphobic'. And a textbook on
+knowledge acquisition offers the following warning:
+A more difficult problem arises if the expert develops a subconscious hostility or
+fear. This will mean that he fails to provide the correct information even when he is
+seeming to cooperate.6
+Like many aspects of the Lab members' approach to knowledge
+elicitation, these comments recall the engineering ethos described
+earlier. They reflect the knowledge engineers' emphasis on action
+rather than reflection, their definition of interesting problems as those
+involving technical matters, and their discomfort with the un-
+controllable nature of social interaction.
+Discussion
+For purposes of discussion, I turn now to some more general com-
+ments about the knowledge engineers' understanding of'knowledge'
+and its implications for the way they go about building intelligent
+systems. Star has pointed out that scientific practice is a form of
+462
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Forsythe: Engineering Knowledge
+work.63 Building upon Strauss's insight that 'work is the link between
+the visible and the invisible', she describes the work of translating
+visible, material reality into 'clean, docile' abstractions.64 As we have
+seen, knowledge acquisition involves representing complex social and
+material processes as abstract rules for the knowledge base of an
+expert system. Thus, in one sense, it constitutes straightforward work
+as described by Star - the translation of action and descriptions of
+action into abstractions encoded in the knowledge base of an expert
+system. However, this work is also illuminated by turning Star's
+conception around: in another sense, knowledge engineers try to
+make the invisible visible, by turning knowledge into computer code.
+Knowledge engineering requires that the knowledge engineer not
+only understand a body of information, but also make it so explicit
+that it can be translated into machine-executable statements. Thus,
+knowledge must quite literally be rendered visible.
+Star draws our attention to what she terms 'deletions' in scientific
+(and other) practice - that is, instances in which particular pieces or
+types of work are rendered invisible.65 Knowledge engineers' conception
+of their task as knowledge transfer represents a significant case of
+deletion, since the notion of straightforward transfer completely
+obscures their own role in the selection and interpretation of what goes
+into a knowledge base. In my view, knowledge engineering is much
+better seen as a process of construction or translation, since selection
+and interpretation are intrinsic to the task. As I try to show in this
+paper, this task both reflects and requires a particular view of knowledge.
+If you hold this view of knowledge, the idea of expert systems seems
+both possible and desirable; if you do not, it may seem to be neither.
+Meaning of 'Knowledge'
+Drawing on the ethnographic material, I want to list explicitly some
+of the assumptions that make up the knowledge engineers' (largely
+tacit) notion of knowledge. In order to characterize their perspective,
+I will set up an ideal type called 'knowledge engineer', and contrast it
+with another ideal type called 'social scientist'. Obviously, these are
+simplifications: knowledge engineers do not all think identically, nor
+do social scientists. The views I attribute to the former are a distil-
+lation of what I have seen as a participant-observer in the world of AI;
+the views I attribute to the latter clearly reflect my own perspective as
+an interpretive anthropologist.
+463
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Social Studies of Science
+1. For knowledge engineers, the nature of knowledge is apparently
+not problematic. I have never heard a knowledge engineer puzzle
+about what 'knowledge' means, and they tend to react with
+impatience when I do so. In contrast, social scientists tend to think of
+knowledge as highly problematic.
+2. To knowledge engineers, knowledge is an either/or proposition:
+it is either present or absent, right or wrong. Knowledge thus seems to
+be conceived of as an absolute. If you have it, you're an expert; if you
+lack it, you're a novice. Novices may encounter trouble because some
+knowledge that they possess is wrong, but this isn't really knowledge.
+In contrast, social scientists are more likely to believe that we are all
+experts in some areas and novices in others; and furthermore, that
+what counts as knowledge is not only highly situational, but is also a
+matter of perspective and cultural background.66 From this stand-
+point, knowledge is more usefully thought of in terms of its potential
+and negotiated relevance, rather than as being present or absent in
+any straightforward way.
+3. Knowledge engineers seems to conceive of reasoning as a matter
+of following formal rules. In contrast, social scientists - especially
+anthropologists - tend to think of it in terms of meaning, and to note
+that the logic by which people reason may differ according to social
+and cultural context.
+4. Knowledge engineers treat knowledge as a purely cognitive
+phenomenon. Knowledge, to them, is located solely in the individual
+mind; expertise, then, is a way of thinking. This contrasts with the
+social scientific view of knowledge as also being encoded in the
+cultural, social and organizational order. Given the latter view,
+contextual factors are seen to play a role in expertise, and knowledge
+appears to be a social and cultural phenomenon as well as a cognitive
+one.
+5. Knowledge engineers tend to assume that knowl
+scious - that is, that experts can tell you what they know
+will. They do not have systematic procedures for ex
+knowledge, nor do they seem aware of the inevitably par
+the retrospective reporting conventionally used fo
+elicitation. Textbooks warn knowledge engineers tha
+not tell them everything they need to know, but tend to
+lack of cooperation (or even as dishonesty) on the part
+In contrast, social scientists expect some knowledge t
+accessible, and some to be inaccessible to the conscious m
+this reason that anthropologists and qualitative soci
+464
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Forsythe: Engineering Knowledge
+extensive use of participant observation for data-gathering purposes,
+rather than relying upon interview data alone.
+6. Knowledge engineers assume that thought and action are
+isomorphic. Hearing experts' conscious models of their own be-
+haviour, they assume that their practice will always (or at least
+usually) correspond to them. This is surely one reason that they tend
+to talk to experts but rarely watch them at work. To social scientists,
+on the other hand, the relation between belief and action is highly
+problematic. If anything, anthropologists at least tend to assume that
+thought and practice are not related in a simple way.67
+7. And finally, the knowledge engineers seem to think of know-
+ledge as universal. That is, they see it as consisting of 'rules' that will
+apply across contexts. For example, Lenat and his colleagues assert
+that 'To build CYC, we must encode all the world's knowledge down
+to some level of detail; there is no way to finesse this'.68 Given this
+assumption about the universal nature of knowledge, information
+that is clearly situational in nature or is only locally applicable may
+not strike them as knowledge at all. Social scientists, in contrast, place
+much more emphasis on the significance of local and situational
+knowledge, and on the importance of combining local and global
+knowledge.69 (For example, consider the amount of knowledge one
+needs to possess beforehand in order to do anything with an expert
+system).
+In short, to knowledge engineers, 'knowledge' means explicit,
+globally-applicable rules whose relation to each other and to implied
+action is straightforward. Knowledge in this sense is a stable entity
+that can be acquired and transferred. It can be rendered machine-
+readable and manipulated by a computer program. I believe that, in
+effect, 'knowledge' has been operationally redefined in artificial intel-
+ligence to mean 'what can be programmed into the knowledge base of
+an expert system'.
+Star has commented that computer scientists 'delete the social'.70 I
+would add that they delete the cultural as well. These twin deletions
+characterize every level of knowledge engineering. Of particular
+relevance to the concerns of this paper, the social and the cultural are
+deleted from these scientists' concept of knowledge. The artificial
+intelligence community has succeeded in automating the AI con-
+ception of knowledge. In contrast, it is difficult to imagine how one
+could automate the alternative that I have called the social science
+conception of knowledge. In this view, knowledge does not remain
+465
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Social Studies of Science
+stable over time, but is both culturally contingent and reconstructed
+with changes of time, person and context. If knowledge is not a
+constant entity, but rather the outcome of ongoing processes of
+construction and interpretation, then what should go into a know-
+ledge base of an expert system?
+How this View of Knowledge Affects Expert Systems
+Traweek has shown that the values of high-energy physicists are
+embedded in the machines they construct.7' In the same way, I
+suggest, the view of knowledge shared by knowledge engineers is
+encoded in their own expert systems. I will consider four aspects of
+this.
+First, the knowledge in such systems is static. In everyday life, the
+beliefs held by individuals are modified through negotiation with
+other individuals; as ideas and expectations are expressed in action,
+they are also modified in relation to contextual factors. But the
+information encoded in a knowledge base is not modified in this way.
+Knowledge engineers do not normally seek to encode negotiated,
+situational or organizational aspects of knowledge, nor to set up
+mechanisms within systems which could themselves negotiate. Just
+how possible it would be to do such things I don't know; as far as I
+know, few people have tried. My point is that whereas an anthro-
+pologist would regard these points as significant drawbacks in the
+'knowledge' encoded in an expert system, knowledge engineers gen-
+erally do not see an omission here at all. When they do take my point
+that information is being left out, they respond that such information
+isn't 'relevant'.
+Second, the knowledge in expert systems is brittle. One cause of this
+is that knowledge engineers generally do not undertake the systematic
+comparisons between belief and action, or between the views of
+different experts, that would aid them in uncovering tacit knowledge.
+A famous example of such an omission was provided by MYCIN,
+one of the first medical diagnostic systems. Given a male patient with
+a bacterial infection, MYCIN suggested that one likely source of
+infection might be a prior amniocentesis.72 While this is absurd, no
+one had thought to build into the system's knowledge base the
+information that men don't get pregnant. Therefore, it did not prune
+'amniocentesis' from the menu of possible sources of infection in
+men. Information about where babies come from is representative of
+466
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Forsythe: Engineering Knowledge
+a large class of knowledge that experts might not think to explain to
+knowledge engineers, but which is clearly essential for correct infer-
+ence in certain areas of human activity. Without such taken-for-
+granted background knowledge about the world, expert systems tend
+to 'fall off the knowledge cliff'.73
+Third, the knowledge in expert systems is narrow, again in part
+because of the practice of interviewing only one expert. This is
+illustrated by the history of a well-known system for geological
+exploration. Initially, the system was built using one expert whose
+experience was limited to one geographical area of the world. When
+applied outside this area, the system foundered: since the expert's
+knowledge was to some extent local, the system could not be applied
+globally. Apparently this limitation had not occurred to the system
+developers, who seem to have expected 'knowledge' to apply in every
+context. When the system was later rebuilt using multiple experts with
+experience in different areas, it was more successful.74
+I have tried to show how the knowledge engineers' view of know-
+ledge affects the way they define their work, the way in which they go
+about that work, and the products of that work. Finally, I want to
+point out that this view of knowledge also shapes their plans for
+future research. The Lab members look forward to the day when
+automated knowledge acquisition will eliminate the need for them to
+interview experts in order to build knowledge-based systems. They
+believe that automation will get around the knowledge acquisition
+problem. From the perspective of knowledge engineers, 'getting the
+humans out of the loop' will increase the efficiency and precision of
+knowledge elicitation by eliminating the ambiguities of face-to-face
+communication. From a social scientific standpoint, however, this is
+highly questionable. To rely on automation to solve the knowledge
+acquisition problem is to propose a technical solution for problems
+that in my view are largely non-technical. These problems derive in
+large part from the nature of knowledge. They also stem from the
+complexities of communication in general and of communication
+about knowledge in particular; and from certain attributes of the
+knowledge engineers themselves, including the approach they take to
+knowledge elicitation, and the values and assumptions that underlie
+that approach.
+467
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Social Studies of Science
+Conclusion
+In conclusion, I will relate this ethnographic material to some
+broader issues. As we have seen, building a knowledge-based system
+necessarily involves selection and interpretation: Lenat's view not-
+withstanding (see above), one cannot encode all the world's
+knowledge. A given knowledge base can contain only some of the
+available material and encode only a small number of perspectives
+out of many possible ways of viewing a particular domain. Thus,
+selectivity is an inevitable aspect of knowledge engineering.
+I have suggested above that some of the problematic characteristics
+of current expert systems can be related to the specific notion of
+knowledge held by the knowledge engineers. This implies that the
+narrowness and brittleness of expert systems might be ameliorated to
+some extent if knowledge engineers held a different definition of
+knowledge, which might in turn lead them to change the methods by
+which they design and build such systems. Given the overlap between
+the work of knowledge elicitation and the data-gathering goals of
+cultural anthropology and qualitative sociology, I believe that it
+would be helpful to knowledge engineers if their education routinely
+included some training in the theory and methodology of qualitative
+social science. By providing them with additional ways of thinking
+about and carrying out knowledge elicitation, this might assist
+knowledge engineers to meet their own goal of system-building.
+However, teaching social science to knowledge engineers would
+not eliminate the problem of the selectivity of the knowledge in expert
+systems. No matter how many experts are used, no matter how
+expertly they are interviewed and their work practice analyzed,
+building an expert system still requires human beings to look at a
+piece of the world, interpret it and represent their interpretation in the
+system. I offer three concluding points about this state of affairs.
+First, as Bourdieu has pointed out, the ability to decide what will
+count as knowledge in a particular case is a form of power.75 In
+undertaking the selection and interpretation involved in designing
+and constructing expert systems, knowledge engineers exercise this
+type of power. Some decisions concerning knowledge base con-
+struction take place quite explicitly: knowledge engineers are aware
+that they have to make choices about what to include in their systems.
+However, I argue that decisions about what goes into a knowledge
+base also occur implicitly, through the application of the knowledge
+engineers' own tacit values and assumptions. The factor I have
+468
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Forsythe: Engineering Knowledge
+focused upon here is their concept of knowledge. The knowledge
+engineers' particular understanding of knowledge contributes to the
+selectivity of their knowledge bases in a variety of ways, through such
+conventions as the practice of interviewing only one expert per
+system, or that of structuring knowledge elicitation around the search
+for formal rules. Such implicit consequences of taken-for-granted
+meanings illustrate the cultural nature of scientific practice.
+Second, the exercise of this power is to some extent invisible. To
+begin with, it is clearly invisible to many users of such systems. Design
+decisions taken by individual knowledge engineers are encoded in
+computer languages that most people cannot read, and embedded in
+tools that function as (and in some cases quite literally are) black
+boxes.76 Once an expert system is built, it is all too easy for the user to
+take it at face value, assuming that what the system says must be
+correct. Since most people who use such systems in business, medicine
+or the military know little about how they are produced, they may not
+question the nature of the knowledge they contain. In addition, the
+power they exercise is at least to some extent invisible to knowledge
+engineers themselves. Because knowledge-based systems in a sense
+replicate their makers' perspective, system-builders may not them-
+selves recognize everything that has been tacitly built into a system, or
+what has been excluded from it. This is a small version of the problem
+of 'seeing' one's own culture. Furthermore, while system-builders
+know that every knowledge base has its limitations, they do not
+appear to be aware that members of the public may not know this.
+Possible misunderstandings on the part of future users are not viewed
+as their problem.
+And third, although the knowledge engineers do not think of it this
+way, the power they exercise has a political aspect.77 The design
+process raises numerous questions about the relationship between
+technology and society that are routinely deleted from discussion.
+While the knowledge engineers would probably label such questions
+philosophical, they have important cultural and political dimensions.
+For example, when an expert system is built, whose interpretation of
+reality should it encode? Whose 'knowledge' should constitute the
+'knowledge base'; whose practice should be enshrined as 'expertise'?
+Only a small number of training cases and/or a finite amount of
+knowledge can be accommodated by an individual system. So who
+should select the cases or the 'knowledge' that will stand for 'reality'?
+How representative are these selections, and what do they represent?
+Whose interests are embedded in that 'knowledge'? And what will be
+469
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Social Studies of Science
+done with the 'knowledge' in the system? The development of very
+large knowledge bases designed to be accessed by large numbers of
+systems makes such questions even more pertinent from a political
+standpoint, but I have never heard a knowledge engineer raise them.
+Perhaps because they view knowledge as absolute rather than as
+representing particular interests and perspectives, such questions
+tend to be swept under the rug in AI.
+These deleted questions relate to major political issues concerning
+differences in culture, race, class and gender. Many knowledge
+engineers are white, middle-class, Western men; most designated
+'experts' come from the same background.78 The knowledge in expert
+systems inevitably reflects the interests and perspectives of these
+individuals. It is much less likely to represent the interests and
+perspectives of individuals from other backgrounds in our
+increasingly diverse society. Those whose ways of knowing and doing
+are classified as 'knowledge' and 'expertise' by the builders of expert
+systems will find their view of the world reinforced and empowered by
+this powerful emerging technology. Those whose perspectives and
+practice are not so classified are likely to find their voices muted79 still
+further as the world increasingly relies upon intelligent machines.
+Thus, Feigenbaum's assertion that 'In the knowledge is the power'
+may apply most strongly in a sense in which he did not intend it - with
+reference to the power to 'engineer' the knowledge that confers the
+power of expert systems.
+NOTES
+I wish to express my gratitude and respect to the knowledge en
+well as other members of the AI community, for their patience a
+that I do not always agree with them, they have continued to sup
+of Al, I thank D. Edge, P. Edwards, J. Fujimura, L. Gasser, D. H
+Layne, T. Pinch, B. Shen, J. Singleton, P. Slezak, S.L. Star, A. St
+Taylor, D. Turnbull, S. Zabusky and the anonymous reviewers
+and suggestions. Earlier versions of this paper were present
+meeting of the Society for Social Studies of Science, Worces
+1987; at the Department of Science and Technology Studies, Re
+Institute, in 1990; and at the Program in Science, Technology
+University, in 1991. This research is supported by NLM grant
+National Institutes of Health.
+1. For example, see E. Feigenbaum and P. McCorduck, The Fifth Generation
+(New York: Signet, 1984); and Feigenbaum, McCorduck and H.P. Nii, The Rise of the
+470
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Forsythe: Engineering Knowledge
+Expert Company: How Visionary Companies are Using Artificial Intelligence to Achieve
+Higher Productivity and Profits (New York: Random House, 1988).
+2. For example, see H.M. Collins, Artificial Experts: Social Knowledge and
+Intelligent Machines (Cambridge, MA: MIT Press, 1990); Collins, 'Expert Systems,
+Artificial Intelligence and the Co-ordinates of Action', in B. Bloomfield (ed.), The
+Question of Artificial Intelligence: Philosophical and Sociological Perspectives
+(London: Croom Helm, 1987), 258-82; H.L. Dreyfus, What Computers Can't Do: The
+Limits of Artificial Intelligence (New York: Harper & Row, rev. edn, 1979); H.L.
+Dreyfus and S. Dreyfus, 'Why Computers May Never Think Like People', Technology
+Review, Vol. 4, No. 11 (January 1986), 42-61; J. Weizenbaum, Computer Power and
+Human Reason (San Francisco, CA: W.H. Freeman, 1976); and T. Winograd and F.
+Flores, Understanding Computers and Cognition: A New Foundation for Design
+(Norwood, NJ: Ablex, 1986).
+3. Further information on expert systems is provided in: P. Harmon and D. King,
+Expert Systems (New York: John Wiley, 1985); F. Hayes-Roth, D.A. Waterman and
+D.B. Lenat (eds), Building Expert Systems (Reading, MA: Addison-Wesley, 1983);
+G. Johnson, Machinery of the Mind: Inside the New Science of Artificial Intelligence
+(New York: Times Books, 1986); and A.C. Scott, J.E. Clayton and E.L. Gibson, A
+Practical Guide to Knowledge Acquisition (Reading, MA: Addison-Wesley, 1991).
+4. See C. Geertz, The Interpretation of Cultures (New York: Basic Books, 1973);
+Geertz, Local Knowledge (New York: Basic Books, 1983).
+5. See R. Ellen, Ethnographic Research (London: Academic Press, 1984); 0.
+Werner and G. Schoepfle, Systematic Fieldwork (Newbury Park, CA: Sage
+Publications, 1987).
+6. For an ethnographic example of this, see C. Geertz, 'Ritual and Social Change:
+A Javanese Example', in Geertz (1973), op. cit. note 4, 142-69.
+7. See S. Traweek, Beamtimes and Lifetimes: The World of High Energy Physicists
+(Cambridge, MA: Harvard University Press, 1988); B. Latour and S. Woolgar,
+Laboratory Life: The Social Construction of Scientific Facts (Beverly Hills, CA: Sage,
+1979); K. Knorr-Cetina, The Manufacture of Knowledge: An Essay on the
+Constructivist and Contextual Nature of Science (Oxford: Pergamon, 1981); and M.
+Lynch, Art and Artifact in Laboratory Science: A Study of Shop Work and Shop Talk in
+a Research Laboratory (Boston, MA: Routledge & Kegan Paul, 1985).
+8. This parallel has also been noted by others within the social science community:
+see H.M. Collins, 'Expert Systems and the Science of Knowledge', in W. Bijker, T.
+Hughes and T. Pinch (eds), The Social Construction of Technological Systems: New
+Directions in the Sociology and History of Technology (Cambridge, MA: MIT Press,
+1987), 329-48; 0. Werner, 'How to Teach a Network: Minimal Design Features for a
+Cultural Knowledge Acquisition Device or C-KAD', in M. Evens (ed.), Relational
+Models of the Lexicon: Representing Knowledge in Semantic Networks (Cambridge:
+Cambridge University Press, 1988), 141-66; and R.A. Benfer and L. Furbee,
+'Knowledge Acquisition in the Peruvian Andes', AI Expert, Vol. 4, No. 11 (January
+1989), 22-29.
+9. For example, see J. Cassell and S. Jacobs (eds), Handbook on Ethical Issues in
+Anthropology, Special publication 23 of the American Anthropological Association
+(Washington, DC: American Anthropological Association, 1987); C. Geertz, Works
+and Lives: The Anthropologist as Author (Stanford, CA: Stanford University Press,
+1988); and G.E. Marcus and M.M.J. Fischer, Anthropology as Cultural Critique
+(Chicago, IL: The University of Chicago Press, 1986).
+471
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Social Studies of Science
+10. Rule-based expert systems and knowledge engineering do not constitute the
+entire field of artificial intelligence. However, since my participant observation has
+taken place mainly within that world, my generalizations should be understood in that
+context. The major alternative approach to system-building within AI (as opposed to
+such other research areas as robotics) is defined by the system architecture known
+variously as connectionism, neural nets or PDP (parallel and distributed processing).
+Adherents of these two approaches compete for funding and for the power to define
+what should count as 'real AI': see D.E. Forsythe, 'Artificial Intelligence Invents Itself:
+Collective Identity and Boundary Maintenance in an Emergent Scientific Discipline'
+(Technical Report No. CS-90-8, Computer Science Department, University of
+Pittsburgh, 1990).
+11. The material in this sub-section appears in D.E. Forsythe, 'Blaming the User in
+Medical Informatics: The Cultural Nature of Scientific Practice', in D. Hess and
+L. Layne (eds), Knowledge and Society, Vol. 9 (1992), 95-111.
+12. See Geertz, op. cit. note 4.
+13. Forsythe, op. cit. notes 10 & 11; D.E. Forsythe, 'The Construction of Work in
+Artificial Intelligence', to appear in Science, Technology & Human Values (in press).
+14. J. Fujimura, 'Constructing "Do-able" Problems in Cancer Research:
+Articulating Alignment', Social Studies of Science, Vol. 17 (1987), 257-93.
+15. K. Knorr-Cetina and K. Amann, 'Image Dissection in Natural Scientific
+Inquiry', Science, Technology and Human Values, Vol, 15, No. 3 (Summer 1990), 259-
+83.
+16. A Clarke and M. Casper, 'Making the Wrong Tool for the Job the Right One:
+Pap Smear Screening c. 1940-1990', paper presented to the Society for Social Studies
+of Science, Cambridge, MA, November 1991; Clarke and J. Fujimura (eds), The Right
+Tools for the Job. At Work in 20th Century Life Sciences (Princeton, NJ: Princeton
+University Press, 1992).
+17. For local-level studies, see Latour & Woolgar, op. cit. note 7 and Lynch, op. cit.
+note 7; for a broader study, see B. Latour, Science in Action (Milton Keynes, Bucks. &
+Philadelphia, PA: Open University Press, 1987).
+18. For example, see Traweek, op. cit. note 7; G. Downey, 'Structure and Practice in
+the Cultural Identities of Scientists: Negotiating Nuclear Wastes in New Mexico',
+Anthropological Quarterly, Vol. 61, No. 1 (January 1988), 26-38; B. Pfaffenberger,
+'Fetishised Objects and Humanised Nature: Towards an Anthropology of
+Technology', Man, Vol. 23, No. 2 (June 1988) 236-52; D. Hess, Spirits and Scientists.
+Ideology, Spiritism, and Brazilian Culture (University Park, PA: The Pennsylvania
+State University Press, 1991); and the papers in Hess & Layne (eds), op. cit. note 11.
+19. See the Symposium on 'Computer Discovery and the Sociology of Scientific
+Knowledge', Social Studies of Science, Vol. 19, No. 4 (November 1989), 563-694
+(containing contributions by P. Slezak, A. Brannigan, H.M. Collins, S. Fuller,
+R. Giere, M. Gorman, P. Thagard, S. Woolgar and G. Myers); 'Responses and
+Replies' to this Symposium (containing contributions by H. Simon, H.M. Collins,
+S. Fuller, R. Giere, M. Gorman, and P. Slezak), ibid., Vol. 21, No. 1 (February 1991),
+143-56; Collins (1990), op. cit. note 2; Slezak, 'Artificial Experts (Review of Collins)',
+Social Studies of Science, Vol. 22, No.1 (February 1992), 175-201; and Collins, 'AI-
+VEY!: Response to Slezak', ibid., 201-03. The debate continued face-to-face in the
+course of contributions by H.M. Collins, H. Dreyfus, S. Fuller, M. Gorman and P.
+Slezak during sessions of the Society for Social Studies of Science, Boston, MA, 14-17
+November 1991: for the exchanges between Dreyfus and Collins, see Social Studies of
+472
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Forsythe: Engineering Knowledge
+Science, Vol. 22, No. 4 (November 1992), 717-39.
+20. In his 1990 book (op. cit. note 2), Collins uses the word 'culture', but does not
+define the concept. In contrast to the anthropological usage adopted in this paper, he
+seems to view culture as an invariant part of the general surround, like air. Thus, he
+treats 'cultural skills' as simply present or absent, rather than considering which
+cultural tradition defines what will be taken as skill in a particular context (for
+example, see 109). In general, Collins overlooks cultural issues, often supporting his
+generalizations with convenient fictional examples (for example, 'data' from 'laser
+society' with its 'culture of lasers and electricity' [113]) rather than examples from the
+real world. When he does offer real-world examples, they tend to involve his own
+experience, from which he generalizes broadly. The resultant acultural perspective is
+illustrated by the assertion that 'Nowadays, everyone knows how to put money in a
+pinball machine and how to make the balls run' (107). Such statements ignore the
+differences in knowledge and experience (contingent upon gender, social class,
+ethnicity, and the like) that contribute to cultural variation within Collins's own
+society, let alone the vast cultural diversity within the universal framework of human
+experience implied by the word 'everyone'. What one suspects the statement to mean is
+that Collins knows how to operate a pinball machine. This approach resembles the 'I
+am the world' reasoning characteristic of the knowledge engineers described in this
+paper (see below).
+21. Collins's detailed account of his own attempt to build an expert system sheds
+little light on the everyday work practices of professional knowledge engineers: see
+Collins (1990), op. cit. note 2, 135-78. Note that Slezak and Collins each mention my
+name in disputing each other's arguments: see the 1992 exchanges, op. cit. note 19.
+22. These and many other expert systems are described in Waterman's extensive
+Catalog of Expert Systems, which also provides citations to the AI literature for each
+system: see D. Waterman, A Guide to Expert Systems (Reading, MA: Addison-Wesley,
+1986), 244-99.
+23. J. Olson and H. Rueter, 'Extracting Expertise from Experts: Methods for
+Knowledge Acquisition', Expert Systems, Vol. 4, No. 3 (August 1987), 152-68, at 153
+& 166.
+24. B. Buchanan, D. Barstow, R. Bechtal, J. Bennett, W. Clancey, C. Kulikowski,
+T. Mitchell and D. Waterman, 'Constructing an Expert System', in Hayes-Roth,
+Waterman and Lenat (eds), op. cit. note 3, 127-67, at 129.
+25. M. Stefik and L. Conway, 'Toward the Principled Engineering of Knowledge',
+AI Magazine, Vol. 3, No. 3 (Summer 1982), 4-16, at 4.
+26. J. Miller, 'The Role of Human-Computer Interaction in Intelligent Tutoring
+Systems', in M. Polson and J. Richardson (eds), Foundations of Intelligent Tutoring
+Systems (Hillsdale, NJ: Lawrence Erlbaum Associates, 1988), 143-89, at 180.
+27. For example, see H.M. Collins, R. Green and R. Draper, 'Where's the
+Expertise? Expert Systems as a Medium of Knowledge Transfer', in M. Merry (ed.),
+Expert Systems 85 (Cambridge: Cambridge University Press, 1985), 323-34; Collins,
+op. cit. notes 2 & 8; and L. Suchman, Plans and Situated Actions: The Problem of
+Human-Machine Communication (New York: Cambridge University Press, 1987). Not
+every social scientist has reacted in this way, however. For example, Werner has long
+been enthusiastic about the idea of developing expert systems to facilitate research in
+ethnoscience (a branch of linguistic anthropology), noting that '.. . cultural
+knowledge is so vast that work in this area is unrealistic without machine aid': see
+0. Werner, 'Ethnoscience 1972', in B. Siegel (ed.), Annual Review of Anthropology
+473
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Social Studies of Science
+(Palo Alto, CA: Annual Reviews, Inc., 1972), 271-308, at 272. See also Werner, 'The
+Synthetic Informant Model on the Simulation of Large Lexical/Semantic Fields', in
+M. Loflin and J. Silverberg (eds), Discourse and Inference in Cognitive Anthropology:
+An Approach to Psychic Unity (The Hague: Mouton Publishers, 1978), 48-82; and
+Werner, op. cit. note 8.
+28. Although Suchman and Collins address the problem of knowledge, they have
+not analyzed the knowledge acquisition problem per se. Collins's account of his own
+problems with knowledge elicitation is not an analysis of the problem: see Collins
+(1990), op. cit. note 2, 135-78. Thus, I am inferring a bit from their writing.
+29. Geertz, op. cit. note 4.
+30. Collins et al., op. cit. note 27; Suchman, op. cit. note 27.
+31. M. Polanyi, The Tacit Dimension (New York: Doubleday, 1965).
+32. E. Gerson, personal communication (6 September 1987).
+33. H.M. Collins, Changing Order: Replication and Induction in Scientific Practice
+(London & Beverly Hills, CA: Sage, 1985); Geertz, op. cit. notes 4 & 6.
+34. Collins, op. cit. notes 8 & 33; Suchman, op. cit. note 27.
+35. Both Collins, and Buchanan and I have suggested that knowledge elicitation
+would benefit if knowledge engineers made use of participant observation as well as
+interviews: see Collins (1987), op. cit. note 2; and D. Forsythe and B.G. Buchanan,
+'Knowledge Acquisition for Expert Systems: Some Pitfalls and Suggestions', IEEE
+Transactions on Systems, Man and Cybernetics, Vol. 19, No. 3 (May/June 1989), 435-
+42.
+36. Quotations for which no citation is provided are verbatim quotations from
+informants in the Lab.
+37. Feigenbaum & McCorduck, op. cit. note 1, 85.
+38. From the text of an advertisement for a video course entitled 'Expert Systems:
+Automating Knowledge Acquisition', distributed by Addison-Wesley at the annual
+meeting of the American Association for Artificial Intelligence, Seattle, WA (July
+1987).
+39. D. Partridge, 'Workshop on the Foundations of AI: Final Report', AI
+Magazine, Vol. 8, No. I (Spring 1987), 55-59; Forsythe, op. cit. note 10.
+40. Forsythe, op. cit. note 10.
+41. See P.N. Edwards, 'The Army and the Microworld: Computers and the Politics
+of Gender Identity', Signs, Vol. 16, No. 1 (Autumn 1990), 102-27, at 109-
+10.
+42. Feigenbaum & McCorduck, op. cit. note 1.
+43. D. Lenat and E. Feigenbaum, 'On the Thresholds of Knowledge', in
+Proceedings of the Tenth International Joint Conference on Artificial Intelligence
+(IJCAI) (Milan, 23-28 August 1987), 1173-82, at 1173-74.
+44. Lenat & Feigenbaum, op. cit. note 43; J. McCarthy, 'Some Expert Systems
+Need Common Sense', Annals of the New York Academy of Science, Vol. 426 (1984),
+817-25.
+45. R.V. Guha and D.G. Lenat, 'Cyc: A Midterm Report', AI Magazine, Vol. 11,
+No. 3 (Fall 1990), 32-59; Lenat and Guha, Building Large Knowledge-Based Systems.
+Representation and Inference in the CYC Project (Reading, MA: Addison-Wesley,
+1990); Lenat, M. Prakash and M. Shepherd, 'Cyc: Using Common-Sense Knowledge
+to Overcome Brittleness and Knowledge Acquisition Bottlenecks', AI Magazine, Vol.
+6, No. 4 (Fall 1986), 65-85.
+46. Geertz, op. cit. note 4.
+474
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Forsythe: Engineering Knowledge 475
+47. J. Boose, Expertise Transfer for Expert System Design (New
+1986), 23.
+48. Olson & Rueter, op. cit. note 23.
+49. Kidd comments critically on the 'mining analogy' used by Feigenbaum and
+McCorduck: see A. Kidd, 'Knowledge Acquisition - An Introductory Framework', in
+Kidd (ed.), Knowledge Acquisition for Expert Systems: A Practical Handbook (New
+York: Plenum Press, 1987), 1-16, at 2-3.
+50. Olson & Rueter, op. cit. note 23, 152.
+51. Ibid., 153.
+52. Ibid., 153 & 167.
+53. Ibid., 153.
+54. Ibid.
+55. Ibid., 154.
+56. Ibid., 166.
+57. Ibid.
+58. By 'methodology' I refer here not to the use of specific interviewing techniques.
+(for example the repertory grid technique described by Shaw & Gaines), but rather to
+the recognition that interviewing requires a systematic approach to factors - such as
+planning, organization, question formulation, cross-checking, data-recording and
+post-interview evaluation - that are not part of everyday conversation. This
+information is contained in any good introductory textbook on interviewing, and may
+well be common sense to a social scientist. However, the knowledge engineers'
+common-sense approach does not include systematic attention to such factors. For the
+repertory grid technique, see M. Shaw and B. Gaines, 'An Interactive Knowledge-
+Elicitation Technique Using Personal Construct Technology', in Kidd (ed.), op. cit.
+note 49, 109-36. For introductory material on interviewing, see R. Gordon,
+Interviewing (Homewood, IL: Dorsey Press, rev. edn, 1987); R. Kahn and D. Cannell,
+The Dynamics of Interviewing (London: Wiley, 1961); or Werner & Schoepfle, op. cit.
+note 5.
+59. Forsythe & Buchanan, op. cit. note 35.
+60. Ibid.
+61. For example, see R. Hill, 'Automating Knowledge Acquisition from Experts',
+MCC Technical Report No. AI-082-86 (Austin, TX: Microelectronics and Computer
+Technology Corporation, March 1986).
+62. A. Hart, Knowledge Acquisition for Expert Systems (New York: McGraw-Hill,
+1986), 46.
+63. S.L. Star, Regions of the Mind (Stanford, CA: Stanford University Press, 1989).
+64. S.L. Star, 'The Sociology of the Invisible: The Primacy of Work in the Writings
+of Anselm Strauss', in D.R. Maines (ed.), Social Organization and Social Process (New
+York: Aldine de Gruyter, 1991), 265-83, quotes at 265.
+65. Ibid.
+66. Geertz, op. cit. note 4, esp. Chapter 1 (1973), 3-30, and Chapter 4 (1983), 73-93.
+67. Ibid.
+68. Lenat, Prakash & Shepherd, op. cit. note 45, 75.
+69. For an attempt to convey this point with reference to some issues in medical
+informatics, a major application area of artificial intelligence, see D.E. Forsythe,
+B.G. Buchanan, J.A. Osheroff and R.A. Miller, 'Expanding the Concept of Medical
+Information: An Observational Study of Physicians' Information Needs', Computers
+and Biomedical Research, Vol. 25 No. 2 (April 1992), 181-200.
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Social Studies of Science
+70. S.L. Star, personal communication: I have heard Leigh Star make this point in
+many discussions.
+71. Traweek, op. cit. note 7.
+72. B.G. Buchanan and E.H. Shortliffe, Rule-Based Expert Systems (Reading, MA:
+Addison-Wesley, 1984), 692.
+73. R. Davis, 'Expert Systems: How Far Can They Go?' (2-part article), The AI
+Magazine, Vol. 10, No. 1 (Spring 1989), 61-67, and Vol. 10, No.2 (Summer 1989), 65-
+77.
+74. Turkle has argued that AI based upon neural net architecture (to which she
+refers as 'emergent AI') is not subject to the limitations of Al based upon the rule-based
+systems approach (to which she refers as the 'information-processing model'); see:
+S. Turkle, 'Artificial Intelligence and Psychoanalysis: A New Alliance', Daedalus, Vol.
+117, No. 1 (Winter 1988), 241-68 at 252 (both quotations); and Turkle, 'Changing the
+Subject and Finding the Object: Computation, Gender, and A Sociology of the
+Concrete', keynote address presented to the annual conference of the Society for Social
+Studies of Science, Costa Mesa, CA, 18 November 1989. I differ with Turkle on this
+point; in my view the selectivity of the knowledge represented in a system remains
+problematic, no matter which architecture is used to represent that knowledge: see
+D.E. Forsythe, 'Comments on Sherry Turkle's Keynote Address', presented in
+discussion at that meeting.
+75. See P. Bourdieu, Outline of a Theory of Practice (Cambridge: Cambridge
+University Press, 1977), 165.
+76. Latour & Woolgar, op. cit. note 7, 242 and 259-60.
+77. See Bourdieu, loc. cit. note 75.
+78. The class, gender, ethnic and political biases of AI and the computing world in
+general have been addressed from both within and without. See: R. Perry and
+L. Greber, 'Women and Computers: An Introduction', Signs, Vol. 16, No. 1 (Autumn
+1990), 74-101; S. Turkle and S. Papert, 'Epistemological Pluralism: Styles and Voices
+within the Computer Culture', ibid., 128-57; P.E. Kramer and S. Lehman,
+'Mismeasuring Women: A critique of Research on Computer Ability and Avoidance',
+ibid., 158-72; A. Pearl, M.E. Pollack, E.A. Riskin, B. Thomas, E. Wolf and A. Wu,
+'Becoming a Computer Scientist: A Report by the ACM Committee on the Status of
+Women in Computer Science', Communications of the ACM, Vol. 33, No. 11
+(November 1990), 47-57; Female Graduate Students and Research Staff in the
+Laboratory for Computer Science and the Artificial Intelligence Laboratory at MIT,
+Barriers to Equality in Academia: Women in Computer Science at MIT (Cambridge,
+MA: internal report, Laboratory for Computer Science and Artificial Intelligence
+Laboratory, MIT, February 1983); and Edwards, op. cit. note 41.
+79. This term is borrowed from Shirley Ardener's discussion of the muting of
+women's voices: see S. Ardener, 'Introduction' to Ardener (ed.), Perceiving Women
+(New York: Wiley, 1975), vii-xxiii.
+Diana E. Forsythe is Research Associate Professor of Computer
+Science and Anthropology at the University of Pittsburgh. A
+cultural anthropologist, she has been a participant observer in
+artificial intelligence and medical informatics since 1986. Her
+476
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
+Forsythe: Engineering Knowledge 477
+research investigates cultural aspects of scientifi
+particular attention to the ways in which scien
+and assumptions become embedded in technolo
+has published recently in Knowledge and Societ
+and Biomedical Research, IEEE Transactions on S
+and Cybernetics, and Annals of Internal
+Author's address: Intelligent Systems Lab, D
+Computer Science, MIB 205, University of
+Pittsburgh, Pennsylvania 15260,
+This content downloaded from
+128.252.67.66 on Fri, 01 Mar 2024 12:51:53 +00:00
+All use subject to https://about.jstor.org/terms
