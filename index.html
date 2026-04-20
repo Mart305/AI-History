@@ -3,102 +3,21 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Histories of Intelligence — AI in Context</title>
+    <title>What intelligence became</title>
     <meta
       name="description"
-      content="Interactive timeline for a history-of-AI course: cybernetics, symbolic AI, machine learning, and critical data studies, grounded in assigned readings."
+      content="A long view of how machines, institutions, and desires reshaped what counts as intelligence."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;1,9..40,400&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#timeline-root">Skip to timeline</a>
-    <header class="site-header">
-      <h1>Histories of intelligence</h1>
-      <p class="lede">
-        This site is a course-facing timeline: not a single “great men” line from Babbage to ChatGPT, but a braid of
-        institutions, wars, labor, and contested meanings of “intelligence.” Each entry links to a plain-text or RTF
-        file in the <code>Readings/</code> folder next to this page. Serve the repository root—for example
-        <code>python3 -m http.server</code> from the <code>AI-History</code> directory—so those links resolve, then open
-        <code>/</code> (or <code>http://localhost:PORT/</code>).
-      </p>
-      <div class="filters" id="filter-bar" role="toolbar" aria-label="Filter timeline by theme">
-        <button type="button" class="filter-btn" data-tag="all" aria-pressed="true">All</button>
-        <button type="button" class="filter-btn" data-tag="labor" aria-pressed="false">Labor &amp; testing</button>
-        <button type="button" class="filter-btn" data-tag="military" aria-pressed="false">Military &amp; institutions</button>
-        <button type="button" class="filter-btn" data-tag="symbolic-ai" aria-pressed="false">Symbolic AI &amp; software</button>
-        <button type="button" class="filter-btn" data-tag="data-ml" aria-pressed="false">Data &amp; machine learning</button>
-        <button type="button" class="filter-btn" data-tag="critique" aria-pressed="false">Critique &amp; justice</button>
-        <button type="button" class="filter-btn" data-tag="global" aria-pressed="false">Global programs</button>
-      </div>
-    </header>
-
-    <div class="layout">
-      <aside class="toc" aria-label="Era navigation">
-        <p class="toc-title">On this page</p>
-        <nav id="toc-nav"></nav>
-      </aside>
-      <main>
-        <div id="timeline-root" class="timeline" tabindex="-1"></div>
-      </main>
-    </div>
-
-    <footer class="site-footer">
-      <h2>Readings index</h2>
-      <p>
-        Files below live in <code>Readings/</code> at the repository root. RTF files may download or open in an
-        external viewer depending on your browser.
-      </p>
-      <ul class="biblio">
-        <li><a href="Readings/AdamThierer-JapanInc.txt">AdamThierer-JapanInc.txt</a></li>
-        <li><a href="Readings/AlanTuring-ComputingMachineryandIntelligence.rtf">AlanTuring-ComputingMachineryandIntelligence.rtf</a></li>
-        <li><a href="Readings/AlexCampolo-EnchantedDeterminism.txt">AlexCampolo-EnchantedDeterminism.txt</a></li>
-        <li><a href="Readings/BabbageCharles-OnTheEconomyOfMachineryAndManufacturers.rtf">BabbageCharles-OnTheEconomyOfMachineryAndManufacturers.rtf</a></li>
-        <li><a href="Readings/ChrisWiggins-TheStatisticsOfTheDeviant.txt">ChrisWiggins-TheStatisticsOfTheDeviant.txt</a></li>
-        <li><a href="Readings/DataIntelligenceAndPolicy.txt">DataIntelligenceAndPolicy.txt</a></li>
-        <li><a href="Readings/DianaForsythe-EngineeringKnowledge.txt">DianaForsythe-EngineeringKnowledge.txt</a></li>
-        <li><a href="Readings/DylanLeviKing-ABriefHistoryOfChineseCybernetics.txt">DylanLeviKing-ABriefHistoryOfChineseCybernetics.txt</a></li>
-        <li><a href="Readings/EdenMedina-CyberneticRevolutionaries.txt">EdenMedina-CyberneticRevolutionaries.txt</a></li>
-        <li><a href="Readings/EdwardFeigenbaum-KnowledgeEngineering.txt">EdwardFeigenbaum-KnowledgeEngineering.txt</a></li>
-        <li><a href="Readings/Edwards-ConstructingArtificialIntelligence.txt">Edwards-ConstructingArtificialIntelligence.txt</a></li>
-        <li><a href="Readings/EmileTorres-TheAcronymBehindOurWildestAIDreams.txt">EmileTorres-TheAcronymBehindOurWildestAIDreams.txt</a></li>
-        <li><a href="Readings/EvgenyMorozov-ThePlanningMachine.txt">EvgenyMorozov-ThePlanningMachine.txt</a></li>
-        <li><a href="Readings/FrancisGalton-HeredityTalentAndCharacter.txt">FrancisGalton-HeredityTalentAndCharacter.txt</a></li>
-        <li><a href="Readings/HansunHsiung-JapanesePioneersOfAI.txt">HansunHsiung-JapanesePioneersOfAI.txt</a></li>
-        <li><a href="Readings/HeartSutra-RedPine.rtf">HeartSutra-RedPine.rtf</a></li>
-        <li><a href="Readings/HubertDreyfus-WhyComputersMustHaveBodies.txt">HubertDreyfus-WhyComputersMustHaveBodies.txt</a></li>
-        <li><a href="Readings/JacobGaboury-QueerAffectsAtTheOriginsOfComputation.rtf">JacobGaboury-QueerAffectsAtTheOriginsOfComputation.rtf</a></li>
-        <li><a href="Readings/JenniferLight-WhenComputersWereWomen.rtf">JenniferLight-WhenComputersWereWomen.rtf</a></li>
-        <li><a href="Readings/JessicaRiskin-TheDefecatingDuck.rtf">JessicaRiskin-TheDefecatingDuck.rtf</a></li>
-        <li><a href="Readings/JIPDECReport.rtf">JIPDECReport.rtf</a></li>
-        <li><a href="Readings/KateCrawford-Data.txt">KateCrawford-Data.txt</a></li>
-        <li><a href="Readings/KateCrawford-Earth.txt">KateCrawford-Earth.txt</a></li>
-        <li><a href="Readings/LewisTerman-UsesOfIntelligenceTests.txt">LewisTerman-UsesOfIntelligenceTests.txt</a></li>
-        <li><a href="Readings/Marx-CapitalVolumeI.rtf">Marx-CapitalVolumeI.rtf</a></li>
-        <li><a href="Readings/McCarthy-AProposalForTheDartmouthSummerResearchProject.txt">McCarthy-AProposalForTheDartmouthSummerResearchProject.txt</a></li>
-        <li><a href="Readings/NickCouldry-TheColonialityOfDataRelations.txt">NickCouldry-TheColonialityOfDataRelations.txt</a></li>
-        <li><a href="Readings/NobertWiener-TheHumanUseOfHumanBeings.txt">NobertWiener-TheHumanUseOfHumanBeings.txt</a></li>
-        <li><a href="Readings/OlessiaKirtchik-TheSovietScientificProgrammeOnAI.txt">OlessiaKirtchik-TheSovietScientificProgrammeOnAI.txt</a></li>
-        <li><a href="Readings/PaulEdwards-TheMachineInTheMiddle.txt">PaulEdwards-TheMachineInTheMiddle.txt</a></li>
-        <li><a href="Readings/PaulErickson-EnlightenmentReason.txt">PaulErickson-EnlightenmentReason.txt</a></li>
-        <li><a href="Readings/RuhaBenjamin-RaceAfterTechnology.txt">RuhaBenjamin-RaceAfterTechnology.txt</a></li>
-        <li><a href="Readings/SimonSchaffer-BabbagesIntelligence.rtf">SimonSchaffer-BabbagesIntelligence.rtf</a></li>
-        <li><a href="Readings/TegaBrain-TheEnvironmentIsNotASystem.txt">TegaBrain-TheEnvironmentIsNotASystem.txt</a></li>
-        <li><a href="Readings/TeresaMorris-BeyondComputopia.txt">TeresaMorris-BeyondComputopia.txt</a></li>
-        <li><a href="Readings/Weizenbaum-ComputerPowerAndHumanReason.txt">Weizenbaum-ComputerPowerAndHumanReason.txt</a></li>
-        <li><a href="Readings/Wiggins-MachinesLearning.txt">Wiggins-MachinesLearning.txt</a></li>
-      </ul>
-      <p style="margin-top: 2rem; font-size: 0.85rem">
-        Built for a historically framed final project. Generative tools assisted layout and scaffolding; all claims are
-        meant to track the assigned readings—verify against the sources before citing in coursework.
-      </p>
-    </footer>
-
+    <main id="timeline-root" class="timeline" tabindex="-1"></main>
     <script src="data/timeline.js"></script>
     <script src="js/app.js"></script>
   </body>
