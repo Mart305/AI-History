@@ -1,12 +1,13 @@
 :root {
-  --paper: #f4efe6;
-  --paper-2: #ebe4d8;
-  --ink: #161411;
-  --muted: #4d463c;
-  --accent: #7a3418;
-  --accent-soft: rgba(122, 52, 24, 0.12);
-  --rule: #c4b49a;
-  --glow: rgba(122, 52, 24, 0.35);
+  --paper: #eef2f8;
+  --paper-2: #e2e9f4;
+  --ink: #0a0f1a;
+  --muted: #475569;
+  --accent: #1565ff;
+  --accent-2: #00b4d8;
+  --accent-soft: rgba(21, 101, 255, 0.12);
+  --rule: #c5d0e3;
+  --glow: rgba(0, 180, 216, 0.45);
   --rail-width: 17.5rem;
   --max-prose: 40rem;
   --head-h: 4.25rem;
@@ -14,20 +15,25 @@
   --font-sans: "Source Sans 3", system-ui, sans-serif;
   --font-serif: "Crimson Pro", Georgia, serif;
   --radius: 12px;
-  --shadow: 0 18px 50px rgba(22, 20, 17, 0.08);
+  --shadow: 0 18px 48px rgba(15, 23, 42, 0.1);
   --dock-h: 4.75rem;
 }
 
 html.theme-dark {
-  --paper: #11100e;
-  --paper-2: #1a1815;
-  --ink: #ebe6dc;
-  --muted: #a39a8c;
-  --accent: #c17f5c;
-  --accent-soft: rgba(193, 127, 92, 0.15);
-  --rule: #3d3830;
-  --glow: rgba(193, 127, 92, 0.45);
-  --shadow: 0 22px 60px rgba(0, 0, 0, 0.45);
+  --paper: #050810;
+  --paper-2: #0c1220;
+  --ink: #e8f1ff;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --accent-2: #818cf8;
+  --accent-soft: rgba(56, 189, 248, 0.14);
+  --rule: #1e293b;
+  --glow: rgba(129, 140, 248, 0.5);
+  --shadow: 0 22px 60px rgba(0, 0, 0, 0.55);
+}
+
+html.theme-dark body::after {
+  opacity: 0.22;
 }
 
 *,
@@ -62,9 +68,30 @@ body::before {
   position: fixed;
   inset: 0;
   pointer-events: none;
-  opacity: 0.045;
+  opacity: 0.028;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   z-index: 0;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.35;
+  z-index: 0;
+  background-image: linear-gradient(
+      color-mix(in srgb, var(--rule) 22%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--rule) 22%, transparent) 1px,
+      transparent 1px
+    );
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(ellipse 85% 70% at 50% 0%, black 0%, transparent 75%);
+  mask-image: radial-gradient(ellipse 85% 70% at 50% 0%, black 0%, transparent 75%);
 }
 
 .visually-hidden {
@@ -120,7 +147,7 @@ body::before {
 .read-progress__bar {
   height: 100%;
   width: 100%;
-  background: linear-gradient(90deg, var(--accent), #c94a2a);
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
   transform: scaleX(0);
   transform-origin: 0 50%;
   will-change: transform;
@@ -128,7 +155,7 @@ body::before {
 }
 
 html.theme-dark .read-progress__bar {
-  background: linear-gradient(90deg, var(--accent), #e8a882);
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
 }
 
 .timeline-app {
@@ -176,10 +203,10 @@ html.theme-dark .read-progress__bar {
   font-size: 0.82em;
   font-family: var(--font-sans);
   font-weight: 600;
-  background: var(--paper-2);
-  border: 1px solid var(--rule);
+  background: color-mix(in srgb, var(--paper-2) 92%, var(--accent) 8%);
+  border: 1px solid color-mix(in srgb, var(--rule) 70%, var(--accent) 30%);
   border-radius: 4px;
-  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.06);
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--accent) 12%, transparent);
 }
 
 .theme-toggle {
@@ -640,6 +667,10 @@ html.theme-dark .theme-toggle__svg--moon {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  body::after {
+    opacity: 0;
+  }
+
   .reveal-p {
     opacity: 1;
     transform: none;
