@@ -24,31 +24,37 @@ git add -A
 git commit -m "Initial commit: readings and course timeline site"
 ```
 
-## Publish on GitHub Pages
+## GitHub remote and push
 
-1. Create a new empty repository on GitHub (for example `AI-History`).
-2. Add this folder as the remote and push:
+Repository: [Mart305/AI-History](https://github.com/Mart305/AI-History).
 
 ```bash
 cd /path/to/AI-History
 git branch -M main
-git remote add origin https://github.com/YOUR_USER/AI-History.git
+git remote add origin https://github.com/Mart305/AI-History.git
 git push -u origin main
 ```
 
-3. In the GitHub repo: **Settings → Pages → Build and deployment → Branch**: choose `main`, folder **`/` (root)**, save.
-4. After Pages builds, the site will be at `https://YOUR_USER.github.io/AI-History/` with `index.html`, `Readings/`, and assets together.
-5. Optional: in `index.html`, add `<meta property="og:url" content="https://YOUR_USER.github.io/AI-History/" />` so link previews resolve a canonical URL.
-
-## Push from a machine that already has commits
+If `.git/config` cannot be edited in your environment, push once without saving the remote:
 
 ```bash
-cd /path/to/AI-History
-git remote add origin https://github.com/YOUR_USER/AI-History.git
+git push https://github.com/Mart305/AI-History.git main:main
+```
+
+### If GitHub already has a first commit (README only)
+
+```bash
+git fetch origin
+git merge origin/main --allow-unrelated-histories -X ours --no-edit
 git push -u origin main
 ```
 
-If `origin` already exists, use `git push -u origin main` only.
+## Publish on GitHub Pages
+
+1. In the repo: **Settings → Pages → Build and deployment → Branch**: choose **`main`**, folder **`/` (root)**, save.
+2. After the workflow or Pages build finishes, the site is at **https://mart305.github.io/AI-History/** (project Pages URL for this repo).
+
+`index.html` already includes `og:url` and `rel="canonical"` for that URL. If you rename the repo or user, update those two tags to match.
 
 ## Layout
 
